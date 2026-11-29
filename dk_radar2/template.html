@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b0f17">
+<title>多空雷达 · 双模</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+:root{
+--bg:#0b0f17;--card:#141b26;--card2:#1a2331;--line:#243044;
+--txt:#e8edf4;--dim:#8595aa;--dim2:#5d6b7f;
+--bull:#ff4d4f;--bear:#0ecb81;--mid:#8b95a7;--gold:#f5c542;--blue:#3b82f6;
+}
+body{background:var(--bg);color:var(--txt);
+font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);overflow-x:hidden}
+.wrap{max-width:520px;margin:0 auto;padding:0 14px 96px}
+
+/* 顶栏 */
+header{position:sticky;top:0;z-index:50;background:rgba(11,15,23,.93);
+backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:10px 14px 8px}
+.hrow{max-width:520px;margin:0 auto;display:flex;align-items:center;gap:8px}
+.logo{font-size:17px;font-weight:700;letter-spacing:.5px}
+.logo em{color:var(--gold);font-style:normal}
+.badges{display:flex;gap:5px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+.bd{font-size:9.5px;font-weight:700;padding:2.5px 6px;border-radius:5px;letter-spacing:.3px;white-space:nowrap}
+.bd.free{background:#1e293b;color:#94a3b8;border:1px solid #334155}
+.bd.paid{background:linear-gradient(135deg,#f5c542,#e0a500);color:#1a1200}
+.bd.warn{background:#3b2417;color:#fbbf24;border:1px solid #7c4a1e}
+.sub{max-width:520px;margin:5px auto 0;font-size:10.5px;color:var(--dim2);
+display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.dot{width:5px;height:5px;border-radius:50%;background:var(--bear);display:inline-block;
+animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+
+/* 升级横幅 */
+#upgrade{margin:12px 0;background:linear-gradient(135deg,#1c2536,#182030);
+border:1px solid #2c3a52;border-radius:12px;padding:12px 13px;cursor:pointer}
+#upgrade h4{font-size:12.5px;color:var(--gold);margin-bottom:5px;display:flex;align-items:center;gap:6px}
+#upgrade li{font-size:11px;color:var(--dim);list-style:none;padding-left:13px;position:relative;margin-top:3px}
+#upgrade li:before{content:'→';position:absolute;left:0;color:var(--dim2)}
+#upgrade .go{font-size:11px;color:var(--blue);margin-top:8px;font-weight:600}
+
+/* 品种切换 */
+.tabs{display:flex;gap:6px;margin:14px 0 12px;background:var(--card);padding:4px;border-radius:12px}
+.tab{flex:1;text-align:center;padding:9px 0;border-radius:9px;font-size:13.5px;font-weight:600;
+color:var(--dim);cursor:pointer;transition:.18s}
+.tab.on{background:var(--card2);color:var(--txt);box-shadow:0 2px 8px rgba(0,0,0,.35)}
+.tab small{display:block;font-size:9.5px;font-weight:400;opacity:.7;margin-top:1px}
+
+/* 评分环 */
+.hero{background:var(--card);border-radius:16px;padding:18px 16px;text-align:center;
+border:1px solid var(--line);position:relative;overflow:hidden}
+.hero:before{content:'';position:absolute;inset:-40% 20% auto;height:120px;
+background:radial-gradient(ellipse,rgba(245,197,66,.13),transparent 70%);pointer-events:none}
+.ring{width:150px;height:150px;margin:2px auto 8px;position:relative}
+.ring svg{transform:rotate(-90deg)}
+.ring .val{position:absolute;inset:0;display:flex;flex-direction:column;
+align-items:center;justify-content:center}
+.ring .num{font-size:35px;font-weight:800;line-height:1;letter-spacing:-1px}
+.ring .lb{font-size:12.5px;font-weight:700;margin-top:5px}
+.ring .lv{font-size:10px;color:var(--dim2);margin-top:2px}
+.verdict{font-size:13px;color:var(--dim);margin-bottom:14px}
+.verdict b{color:var(--txt)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);
+border-radius:10px;overflow:hidden}
+.kpi{background:var(--card2);padding:9px 4px}
+.kpi i{display:block;font-size:9.5px;color:var(--dim2);font-style:normal;margin-bottom:2px}
+.kpi b{font-size:13px;font-weight:700}
+.riskbar{margin-top:11px;display:flex;align-items:center;gap:7px;font-size:10.5px;color:var(--dim)}
+.risktrack{flex:1;height:4px;background:#22304a;border-radius:3px;overflow:hidden}
+.riskfill{height:100%;border-radius:3px}
+
+/* 驱动因子 */
+.sec{margin:18px 0 9px;font-size:12px;font-weight:700;color:var(--dim);
+display:flex;align-items:center;gap:7px}
+.sec:before{content:'';width:3px;height:12px;background:var(--gold);border-radius:2px}
+.sec span{font-weight:400;color:var(--dim2);font-size:10px;margin-left:auto}
+.drv{background:var(--card);border-radius:12px;padding:12px 13px;border:1px solid var(--line)}
+.drvrow{margin-bottom:11px}
+.drvrow:last-child{margin-bottom:0}
+.drvtop{display:flex;align-items:center;gap:7px;font-size:12.5px;margin-bottom:5px}
+.drvtop .nm{font-weight:600}
+.drvtop .vv{margin-left:auto;font-weight:700;font-size:12px;font-variant-numeric:tabular-nums}
+.track{height:6px;background:#1e2836;border-radius:4px;overflow:hidden;position:relative}
+.track:before{content:'';position:absolute;left:50%;top:0;bottom:0;width:1px;background:#334155}
+.fill{height:100%;border-radius:4px;transition:width .5s}
+
+/* 新闻卡 */
+.filters{display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap}
+.fbtn{font-size:11px;padding:5px 10px;border-radius:20px;background:var(--card);
+border:1px solid var(--line);color:var(--dim);cursor:pointer}
+.fbtn.on{background:var(--gold);color:#1a1200;border-color:var(--gold);font-weight:700}
+.news{display:flex;flex-direction:column;gap:10px}
+.nc{background:var(--card);border-radius:13px;border:1px solid var(--line);
+padding:12px 13px;cursor:pointer;transition:.15s}
+.nc:active{transform:scale(.99);background:var(--card2)}
+.nchead{display:flex;align-items:center;gap:7px;margin-bottom:7px;flex-wrap:wrap}
+.src{font-size:10.5px;color:var(--dim2)}
+.tm{font-size:10.5px;color:var(--dim2);margin-left:auto;font-variant-numeric:tabular-nums}
+.eng{font-size:9px;padding:1.5px 5px;border-radius:4px;background:#1e293b;color:#94a3b8;border:1px solid #334155}
+.eng.AI{background:#1a2b4a;color:#93c5fd;border-color:#2d4a7d}
+.ttl{font-size:14px;font-weight:600;line-height:1.5;margin-bottom:9px}
+.chips{display:flex;gap:6px}
+.chip{flex:1;text-align:center;border-radius:8px;padding:6px 2px;font-size:10px;font-weight:700;
+border:1px solid transparent}
+.chip i{display:block;font-style:normal;font-size:8.5px;opacity:.75;font-weight:400;margin-top:1px}
+.c-bull{background:rgba(255,77,79,.13);color:#ff7875;border-color:rgba(255,77,79,.3)}
+.c-bear{background:rgba(14,203,129,.13);color:#3ddc9c;border-color:rgba(14,203,129,.3)}
+.c-mid{background:#1a2331;color:var(--dim);border-color:var(--line)}
+.detail{margin-top:11px;padding-top:11px;border-top:1px dashed var(--line);display:none}
+.nc.open .detail{display:block}
+.dblk{margin-bottom:10px}
+.dblk:last-child{margin-bottom:0}
+.dblk h5{font-size:10.5px;color:var(--gold);margin-bottom:4px;font-weight:700;
+display:flex;align-items:center;gap:5px}
+.dblk p{font-size:12px;color:#c3cdda;line-height:1.65}
+.chain{background:#111826;border-radius:8px;padding:8px 10px;font-size:11.5px;color:#a9b6c8;
+font-family:ui-monospace,Menlo,monospace;line-height:1.7;border-left:2px solid var(--gold)}
+.risks{background:rgba(255,77,79,.07);border-left:2px solid var(--bull)}
+.risks h5{color:#ff7875}
+.conf{display:flex;align-items:center;gap:8px;font-size:10.5px;color:var(--dim2);margin-top:9px}
+.confbar{flex:1;height:3px;background:#22304a;border-radius:2px;overflow:hidden}
+.confbar i{display:block;height:100%;background:var(--blue);border-radius:2px}
+.alink{display:inline-block;margin-top:9px;font-size:11px;color:var(--blue)}
+
+/* 外汇表 */
+.fxgroup{font-size:11px;color:var(--dim2);margin:14px 0 7px;font-weight:700}
+.fxtable{background:var(--card);border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.fxrow{display:flex;align-items:center;padding:10px 12px;border-bottom:1px solid rgba(36,48,68,.6);gap:8px}
+.fxrow:last-child{border-bottom:none}
+.fxnm{font-size:13px;font-weight:600}
+.fxcd{font-size:9.5px;color:var(--dim2);margin-top:1px;font-family:ui-monospace,Menlo,monospace}
+.fxpx{font-size:13.5px;font-weight:700;font-variant-numeric:tabular-nums;text-align:right}
+.fxchg{font-size:11.5px;font-weight:700;font-variant-numeric:tabular-nums;width:62px;text-align:right}
+.fxtag{font-size:9.5px;padding:2.5px 6px;border-radius:5px;white-space:nowrap;min-width:56px;text-align:center}
+.up{color:#ff7875}.down{color:#3ddc9c}.flat{color:var(--dim)}
+.t-bull{background:rgba(255,77,79,.14);color:#ff7875}
+.t-bear{background:rgba(14,203,129,.14);color:#3ddc9c}
+.t-mid{background:#1e2836;color:var(--dim)}
+.mini{width:44px;height:16px;flex-shrink:0}
+
+/* 设置弹层 */
+.mask{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:80;display:none;
+align-items:flex-end;backdrop-filter:blur(3px)}
+.mask.on{display:flex}
+.sheet{background:#111825;width:100%;max-width:520px;margin:0 auto;border-radius:18px 18px 0 0;
+padding:18px 16px calc(20px + env(safe-area-inset-bottom));max-height:86vh;overflow:auto;
+border-top:1px solid var(--line)}
+.sheet h3{font-size:16px;margin-bottom:4px}
+.sheet .lead{font-size:11.5px;color:var(--dim);margin-bottom:15px;line-height:1.6}
+.fld{margin-bottom:13px}
+.fld label{display:block;font-size:11.5px;font-weight:600;margin-bottom:4px}
+.fld label em{font-style:normal;color:var(--gold);font-weight:400;font-size:10px}
+.fld input{width:100%;background:#0c121c;border:1px solid #2a3746;border-radius:9px;
+padding:10px 11px;color:var(--txt);font-size:13px;font-family:ui-monospace,Menlo,monospace}
+.fld input:focus{outline:none;border-color:var(--gold)}
+.fld .hint{font-size:10px;color:var(--dim2);margin-top:4px;line-height:1.5}
+.btn{width:100%;padding:12px;border:none;border-radius:10px;font-size:13.5px;font-weight:700;
+cursor:pointer;background:var(--gold);color:#1a1200;margin-top:4px}
+.btn.ghost{background:#1e2836;color:var(--dim);border:1px solid var(--line)}
+.cost{background:#0c121c;border-radius:10px;padding:11px 12px;margin:13px 0;font-size:11px;
+color:var(--dim);line-height:1.75}
+.cost b{color:var(--gold)}
+.pill{display:inline-block;font-size:9px;padding:1px 5px;border-radius:4px;margin-right:5px;font-weight:700}
+.pill.f{background:#1e293b;color:#94a3b8}
+.pill.p{background:#f5c542;color:#1a1200}
+
+/* 底部导航 */
+nav{position:fixed;bottom:0;left:0;right:0;z-index:60;background:rgba(11,15,23,.96);
+backdrop-filter:blur(14px);border-top:1px solid var(--line);
+padding:7px 0 calc(7px + env(safe-area-inset-bottom))}
+.navi{max-width:520px;margin:0 auto;display:flex}
+.nvb{flex:1;text-align:center;font-size:10px;color:var(--dim2);cursor:pointer}
+.nvb svg{display:block;margin:0 auto 3px;opacity:.55}
+.nvb.on{color:var(--gold)}.nvb.on svg{opacity:1}
+.page{display:none}.page.on{display:block}
+.empty{text-align:center;padding:34px 16px;color:var(--dim2);font-size:12.5px;line-height:1.7}
+.warnbox{background:#2a1c12;border:1px solid #6b431f;border-radius:10px;padding:10px 12px;
+font-size:11px;color:#fbbf24;margin:12px 0;line-height:1.6}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="hrow">
+    <div class="logo">多空<em>雷达</em></div>
+    <div class="badges" id="badges"></div>
+  </div>
+  <div class="sub"><span class="dot"></span><span id="upd">加载中…</span><span id="srcinfo"></span></div>
+</header>
+
+<div class="wrap">
+
+  <div id="upgrade" onclick="openSet()">
+    <h4>⚡ 现在跑的是免费档 · 点此升级稳定源</h4>
+    <ul id="upgradeList"></ul>
+    <div class="go">填入 API Key 即可升级 →　不填也能一直用</div>
+  </div>
+
+  <!-- 首页 -->
+  <div class="page on" id="p-home">
+    <div class="tabs" id="tabs"></div>
+    <div class="hero">
+      <div class="ring">
+        <svg width="150" height="150" viewBox="0 0 150 150">
+          <circle cx="75" cy="75" r="63" stroke="#1e2836" stroke-width="11" fill="none"/>
+          <circle id="ringFill" cx="75" cy="75" r="63" stroke="#f5c542" stroke-width="11"
+                  fill="none" stroke-linecap="round" stroke-dasharray="396" stroke-dashoffset="396"
+                  style="transition:stroke-dashoffset .9s ease,stroke .4s"/>
+        </svg>
+        <div class="val">
+          <div class="num" id="vNum">—</div>
+          <div class="lb" id="vLb">—</div>
+          <div class="lv" id="vLv"></div>
+        </div>
+      </div>
+      <div class="verdict" id="verdict"></div>
+      <div class="kpis">
+        <div class="kpi"><i>多空强度</i><b id="kStr">—</b></div>
+        <div class="kpi"><i>多/空</i><b id="kBull">—</b></div>
+        <div class="kpi"><i>一致性</i><b id="kCon">—</b></div>
+        <div class="kpi"><i>有效新闻</i><b id="kNum">—</b></div>
+      </div>
+      <div class="riskbar">波动风险
+        <div class="risktrack"><div class="riskfill" id="riskFill" style="width:0"></div></div>
+        <span id="riskTxt">—</span>
+      </div>
+    </div>
+
+    <div class="sec">驱动因子拆解<span>正=利多　负=利空</span></div>
+    <div class="drv" id="drivers"></div>
+
+    <div class="sec">实时报价<span id="quoteTime"></span></div>
+    <div class="fxtable" id="heroQuote"></div>
+  </div>
+
+  <!-- 新闻 -->
+  <div class="page" id="p-news">
+    <div class="sec" style="margin-top:14px">全球新闻研判<span id="newsCnt"></span></div>
+    <div class="filters" id="nfilters">
+      <div class="fbtn on" data-f="all">全部</div>
+      <div class="fbtn" data-f="bull">利多</div>
+      <div class="fbtn" data-f="bear">利空</div>
+      <div class="fbtn" data-f="gold">黄金</div>
+      <div class="fbtn" data-f="oil">原油</div>
+      <div class="fbtn" data-f="fx">外汇</div>
+    </div>
+    <div class="news" id="news"></div>
+  </div>
+
+  <!-- 外汇 -->
+  <div class="page" id="p-fx">
+    <div class="sec" style="margin-top:14px">外汇多空全景<span id="fxNote"></span></div>
+    <div id="fxTables"></div>
+    <div class="warnbox">
+      <b>口径说明</b>：标签是「对本币的影响」。<code>USD/xxx</code> 下跌 = 非美货币走强 = 美元承压。
+      免费档汇率为<b>日频</b>（每日更新一次），只反映隔夜变化；升级付费源后为分钟级实时。
+    </div>
+  </div>
+
+  <!-- 设置 -->
+  <div class="page" id="p-set">
+    <div class="sec" style="margin-top:14px">数据源与 Key</div>
+    <div class="cost">
+      <b>双模式怎么工作</b>：Key 全部留空 = 纯免费档，公开源 + 本地规则引擎，<b>一分不花</b>。
+      填哪个 Key 就升级哪项能力，没填或调用失败会<b>自动回落</b>到免费源，永远不会白屏。
+    </div>
+    <div class="fld"><label>新闻 API Key <em>可选 · 聚合数据</em></label>
+      <input id="k_juhe" type="password" placeholder="留空 = 免费公开源（美联储/欧央行/EIA/中新/央视）">
+      <div class="hint">免费额度很小，稳定快讯需付费。留空即可正常使用。</div></div>
+    <div class="fld"><label>行情 API Key <em>可选 · iTick</em></label>
+      <input id="k_itick" type="password" placeholder="留空 = 新浪外盘 + 公开汇率（日频）">
+      <div class="hint">填了升级为分钟级实时外汇报价。免费套餐每分钟 5 次请求。</div></div>
+    <div class="fld"><label>大模型 Key <em>可选 · OpenAI 兼容</em></label>
+      <input id="k_llm" type="password" placeholder="sk-…　留空 = 本地规则引擎（0 成本）">
+      <div class="hint">填了才用 AI 做语义研判；调用失败/超时会自动用规则引擎兜底。</div></div>
+    <div class="fld"><label>大模型接口地址 <em>可选</em></label>
+      <input id="k_base" placeholder="https://api.openai.com/v1　（可换任意兼容网关）"></div>
+    <div class="fld"><label>模型名 <em>可选</em></label>
+      <input id="k_model" placeholder="gpt-4o-mini　（建议用便宜的小模型做批量打标）"></div>
+    <div class="cost">
+      <b>大概花多少钱</b>（只有你填了 Key 才产生）<br>
+      · 新闻 API：免费额度用完才收费，个人量级通常 <b>0～几十元/月</b><br>
+      · AI 研判：一条新闻约几百 token，一天 500 条约 <b>几元～十几元/月</b><br>
+      · 行情：iTick 免费版够用，升级后 <b>几十元/月</b><br>
+      · 托管/数据库/云函数：个人用量在免费额度内，<b>0 元</b>
+    </div>
+    <button class="btn" onclick="saveSet()">保存并刷新数据</button>
+    <button class="btn ghost" onclick="clearSet()">清空全部 Key（回到纯免费档）</button>
+    <div class="cost" style="margin-top:14px">
+      <b>关于 Key 的安全</b>：这份原型把 Key 存在浏览器本地、由你自己的后端中转时才安全。
+      <b>纯静态部署时不要把 Key 直接写进前端代码</b>，否则别人扒开页面就能白嫖你的额度。
+      正式上线请把 Key 放云函数环境变量，前端只调你的网关。
+    </div>
+    <div class="warnbox">
+      <b>风险提示</b>：本工具的「利多/利空」是基于新闻文本的<b>概率判断</b>，不是投资建议。
+      每条都附了反向风险与置信度，请一并阅读。外汇、黄金、原油保证金交易杠杆高，可能损失全部本金。
+    </div>
+  </div>
+</div>
+
+<nav><div class="navi">
+  <div class="nvb on" data-p="home" onclick="go('home',this)">
+    <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 2 22h20L12 2zm0 6.5 5.2 10.5H6.8L12 8.5z"/></svg>雷达</div>
+  <div class="nvb" data-p="news" onclick="go('news',this)">
+    <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h16v2H4V4zm0 5h16v2H4V9zm0 5h10v2H4v-2zm0 5h16v2H4v-2z"/></svg>新闻研判</div>
+  <div class="nvb" data-p="fx" onclick="go('fx',this)">
+    <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M3 17l4-6 4 4 4-8 6 10H3z" opacity=".9"/></svg>外汇</div>
+  <div class="nvb" data-p="set" onclick="go('set',this)">
+    <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 8a4 4 0 100 8 4 4 0 000-8zm9 4-2.1-.5a7 7 0 00-.5-1.2l1.1-1.8-1.9-1.9-1.8 1.1a7 7 0 00-1.2-.5L15 3h-3l-.5 2.1a7 7 0 00-1.2.5L8.5 2.5 6.6 4.4l1.1 1.8a7 7 0 00-.5 1.2L5 7.9v3l2.1.5c.1.4.3.8.5 1.2l-1.1 1.8 1.9 1.9 1.8-1.1c.4.2.8.4 1.2.5l.5 2.1h3l.5-2.1c.4-.1.8-.3 1.2-.5l1.8 1.1 1.9-1.9-1.1-1.8c.2-.4.4-.8.5-1.2L21 12z"/></svg>数据源</div>
+</div></nav>
+
+<div class="mask" id="mask" onclick="if(event.target===this)closeSet()">
+  <div class="sheet" onclick="event.stopPropagation()">
+    <h3>⚡ 升级到稳定源</h3>
+    <div class="lead">三个能力各自独立，填哪个升哪个，其余继续走免费源。所有 Key 只存在你自己的浏览器里。</div>
+    <div class="fld"><label>新闻 API Key <em>聚合数据</em></label>
+      <input id="m_juhe" type="password" placeholder="留空 = 免费公开源">
+      <div class="hint"><span class="pill f">免费</span>美联储/欧央行/EIA/中新网/央视 RSS
+        <br><span class="pill p">付费</span>7×24 全量财经快讯，稳定不断流</div></div>
+    <div class="fld"><label>行情 API Key <em>iTick</em></label>
+      <input id="m_itick" type="password" placeholder="留空 = 新浪外盘 + 公开汇率(日频)">
+      <div class="hint"><span class="pill f">免费</span>黄金/原油实时 + 16 币种日频
+        <br><span class="pill p">付费</span>分钟级实时外汇、更深历史 K 线</div></div>
+    <div class="fld"><label>大模型 Key <em>AI 语义研判</em></label>
+      <input id="m_llm" type="password" placeholder="sk-…　留空 = 本地规则引擎">
+      <div class="hint"><span class="pill f">免费</span>关键词+传导链规则引擎，0 成本、可解释
+        <br><span class="pill p">付费</span>大模型读懂正文语义，能处理规则覆盖不到的新闻</div></div>
+    <div class="fld"><label>接口地址 / 模型名</label>
+      <input id="m_base" placeholder="https://api.openai.com/v1" style="margin-bottom:7px">
+      <input id="m_model" placeholder="gpt-4o-mini"></div>
+    <button class="btn" onclick="saveSet()">保存并重新拉取</button>
+    <button class="btn ghost" onclick="clearSet()" style="margin-top:8px">清空 Key，回到纯免费档</button>
+  </div>
+</div>
+
+<script>
+/*__DATA__*/
+const $ = s => document.querySelector(s);
+let CUR = 'gold', NFILTER = 'all', NEWS = [];
+
+const fmt = (n,d=2) => (n>0?'+':'') + Number(n).toFixed(d);
+const cls = n => n > 0.5 ? 'up' : (n < -0.5 ? 'down' : 'flat');
+const COL = {bull:'#ff4d4f', bear:'#0ecb81', mid:'#8b95a7'};
+const colOf = s => s > 5 ? COL.bull : (s < -5 ? COL.bear : COL.mid);
+const LBL = {gold:'黄金 XAU', oil:'原油 CL', fx:'外汇 / 美元'};
+
+/* ---------- 顶栏徽标 ---------- */
+function badges(){
+  const m = DATA.mode || {}, box = $('#badges');
+  const NM = {news:'新闻', quote:'行情', llm:'研判'};
+  const it = (k,v) => { const paid = v==='PAID';
+    return `<span class="bd ${paid?'paid':'free'}">${NM[k]}·${paid?'稳定':'免费'}</span>`; };
+  box.innerHTML = Object.entries(m).map(([k,v]) => it(k,v)).join('');
+  $('#upd').textContent = '更新 ' + (DATA.updated||'').slice(5,16);
+  $('#srcinfo').textContent = `新闻 ${DATA.stats?.news||0} 条 · 行情 ${DATA.stats?.quotes||0} 个` +
+    (DATA.mode?.llm==='PAID' ? ' · AI研判' : ' · 规则引擎');
+  const tips = DATA.tips || [];
+  $('#upgrade').style.display = tips.length ? 'block' : 'none';
+  $('#upgradeList').innerHTML = tips.map(t => `<li>${t}</li>`).join('');
+}
+
+/* ---------- 首页 ---------- */
+function renderHero(){
+  const a = DATA.agg?.[CUR];
+  if(!a){ $('#vNum').textContent='—'; return; }
+  const v = a.score, c = colOf(v);
+  $('#ringFill').setAttribute('stroke', c);
+  const off = 396 - 396 * Math.min(100, Math.abs(v)) / 100;
+  $('#ringFill').setAttribute('stroke-dashoffset', off);
+  $('#vNum').textContent = v.toFixed(1);
+  $('#vNum').style.color = c;
+  $('#vLb').textContent = a.label + (a.level!=='—' ? '·'+a.level : '');
+  $('#vLb').style.color = c;
+  $('#vLv').textContent = `多空评分 · ${LBL[CUR]}`;
+  const momTxt = a.momentum ? `日内位置 ${fmt(a.momentum)}%（相对当日振幅）　${v*a.momentum>0?'与新闻同向（增强）':'与新闻背离（已打折）'}` : '暂无行情确认';
+  $('#verdict').innerHTML = `<b>${a.label==='中性'?'暂无明确方向':a.label+a.level}</b>　基于 ${a.n} 条有效新闻加权<br><span style="font-size:11px">${momTxt}</span>`;
+  $('#kStr').textContent = Math.abs(v).toFixed(0);
+  $('#kStr').style.color = c;
+  $('#kBull').innerHTML = `<span class="up">${a.bull}</span>/<span class="down">${a.bear}</span>`;
+  $('#kCon').textContent = (a.consist*100).toFixed(0)+'%';
+  $('#kNum').textContent = DATA.stats?.judged||0;
+  const riskN = {高:3,中:2,低:1}[a.risk]||1;
+  $('#riskFill').style.width = (riskN/3*100)+'%';
+  $('#riskFill').style.background = riskN>=3?'#ff4d4f':(riskN==2?'#f5c542':'#0ecb81');
+  $('#riskTxt').textContent = a.risk + (a.volatility?`（振幅 ${a.volatility}%）`:'');
+  // 驱动因子
+  const dv = a.drivers||[];
+  $('#drivers').innerHTML = dv.length ? dv.map(d => {
+    const pos = d.v>0, w = Math.min(100, Math.abs(d.pct));
+    return `<div class="drvrow"><div class="drvtop">
+      <span class="nm">${d.name}</span>
+      <span class="vv" style="color:${pos?COL.bull:COL.bear}">${pos?'+':''}${d.v}</span></div>
+      <div class="track"><div class="fill" style="width:${w}%;
+        background:${pos?COL.bull:COL.bear};${pos?'left:50%':'right:50%'}"></div></div></div>`;
+  }).join('') : '<div style="font-size:12px;color:var(--dim2)">当前没有足够的驱动信号</div>';
+}
+
+/* 首页报价 */
+function renderHeroQuote(){
+  const map = {gold:['XAU','XAU_DAILY'], oil:['CL','OIL'], fx:['EURUSD','USDJPY','USDCNY']};
+  const rows = [];
+  (map[CUR]||[]).forEach(code => {
+    const q = DATA.quotes?.[code]; if(!q) return;
+    const chg = (q.price - q.prev_close)/(q.prev_close||1)*100;
+    rows.push({nm:{'XAU':'伦敦金','XAU_DAILY':'黄金(日)','CL':'WTI原油','OIL':'布伦特',
+      EURUSD:'欧元/美元',USDJPY:'美元/日元',USDCNY:'美元/人民币'}[code]||code,
+      px:q.price, chg, dec:code==='USDJPY'||code==='USDCNY'?3:2, src:q.src||''});
+  });
+  $('#quoteTime').textContent = DATA.source?.quote||'';
+  $('#heroQuote').innerHTML = rows.length ? rows.map(r => `
+    <div class="fxrow"><div><div class="fxnm">${r.nm}</div>
+      <div class="fxcd">${r.src}</div></div>
+      <div style="margin-left:auto;text-align:right">
+        <div class="fxpx">${r.px.toFixed(r.dec)}</div>
+        <div class="fxchg ${cls(r.chg)}">${fmt(r.chg)}%</div></div></div>`).join('')
+    : '<div class="fxrow" style="font-size:12px;color:var(--dim2)">该品种暂无报价</div>';
+}
+
+/* ---------- 新闻 ---------- */
+function chip(kind, j){
+  const c = colOf(j.score);
+  const bg = j.score>5?'c-bull':(j.score<-5?'c-bear':'c-mid');
+  const KN = {gold:'黄金', oil:'原油', fx:'外汇'};
+  const st = (j.strength && j.strength !== '—') ? j.strength + '·' : '';
+  return `<div class="chip ${bg}">${KN[kind]} ${j.label}
+    <i>${st}${(j.score || 0).toFixed(0)}</i></div>`;
+}
+function renderNews(){
+  NEWS = (DATA.news||[]).filter(n => {
+    if(NFILTER==='all') return true;
+    if(NFILTER==='bull') return n.gold.score>5||n.oil.score>5||n.fx.score>5;
+    if(NFILTER==='bear') return n.gold.score<-5||n.oil.score<-5||n.fx.score<-5;
+    return n[NFILTER].dir!==0;
+  });
+  $('#newsCnt').textContent = `共 ${NEWS.length} 条`;
+  if(!NEWS.length){ $('#news').innerHTML =
+    '<div class="empty">当前筛选下没有新闻<br>换个标签看看，或稍后刷新数据</div>'; return; }
+  $('#news').innerHTML = NEWS.map((n,i) => {
+    const abs = k => Math.abs(n[k].score);
+    const main = ['gold','oil','fx'].slice().sort((a,b)=>abs(b)-abs(a))[0];
+    const d = n[main];
+    return `<div class="nc" id="nc${i}" onclick="this.classList.toggle('open')">
+      <div class="nchead">
+        <span class="src">${n.source}</span>
+        <span class="eng ${n.engine==='AI'?'AI':''}">${n.engine==='AI'?'AI研判':'规则引擎'}</span>
+        ${n.lang==='en'?'<span class="eng">EN</span>':''}
+        <span class="tm">${n.time}</span></div>
+      <div class="ttl">${n.title}</div>
+      <div class="chips">${chip('gold',n.gold)}${chip('oil',n.oil)}${chip('fx',n.fx)}</div>
+      <div class="detail">
+        <div class="dblk"><h5>📌 核心判断</h5>
+          <p>对<b>${LBL[main]}</b>${d.label}（${d.strength}，分值 ${d.score}）。
+          ${d.drivers?.length?'驱动因子：'+d.drivers.join('、')+'。':''}</p></div>
+        ${d.chain?`<div class="dblk"><h5>🔗 传导链条</h5><div class="chain">${d.chain}</div></div>`:''}
+        <div class="dblk"><h5>🎯 对各品种影响</h5>
+          <p>黄金 ${n.gold.label} ${n.gold.score}　·　原油 ${n.oil.label} ${n.oil.score}
+            　·　外汇 ${n.fx.label} ${n.fx.score}</p></div>
+        ${d.reverse_risk?`<div class="dblk risks"><h5>⚠️ 反向风险</h5><p>${d.reverse_risk}</p></div>`:''}
+        <div class="dblk"><h5>🔍 命中的关键词</h5>
+          <p style="color:var(--dim2);font-size:11px">${(n.hits||[]).join(' / ')||'—'}</p></div>
+        <div class="conf">置信度
+          <div class="confbar"><i style="width:${(n.confidence||0)*100}%"></i></div>
+          ${((n.confidence||0)*100).toFixed(0)}%
+          <span style="margin-left:auto">${(n.confidence||0)<0.6?'偏低，仅供参考':((n.confidence||0)>0.8?'多源交叉印证':'中等')}</span></div>
+        ${n.link?`<a class="alink" href="${n.link}" target="_blank" rel="noopener">查看原文 →</a>`:''}
+      </div></div>`;
+  }).join('');
+}
+
+/* ---------- 外汇表 ---------- */
+function spark(pair){
+  const s = (DATA.series||{})[pair]; if(!s || s.length<2) return '';
+  const mn = Math.min(...s), mx = Math.max(...s), rg = mx-mn || 1;
+  const pts = s.map((v,i)=>`${i*(44/(s.length-1))},${16-(v-mn)/rg*14}`).join(' ');
+  const up = s[s.length-1] >= s[0];
+  return `<svg class="mini" viewBox="0 0 44 16" preserveAspectRatio="none">
+    <polyline points="${pts}" fill="none" stroke="${up?'#ff4d4f':'#0ecb81'}" stroke-width="1.4"/></svg>`;
+}
+function renderFx(){
+  const rows = DATA.fx||[], groups = [...new Set(rows.map(r=>r.group))];
+  $('#fxNote').textContent = `${rows.length} 个币种 · ${DATA.source?.quote||''}`;
+  $('#fxTables').innerHTML = groups.map(g => {
+    const rs = rows.filter(r=>r.group===g);
+    return `<div class="fxgroup">${g}</div><div class="fxtable">${rs.map(r => {
+      const t = r.tag==='美元承压'?'t-bull':(r.tag==='美元偏强'?'t-bear':'t-mid'); /* '—'=非美元交叉盘 */
+      return `<div class="fxrow">
+        ${spark(r.code)}
+        <div><div class="fxnm">${r.name}</div><div class="fxcd">${r.code} · ${r.src||''}</div></div>
+        <div style="margin-left:auto;text-align:right">
+          <div class="fxpx">${r.price.toFixed(r.code==='USDJPY'||r.code==='USDKRW'||r.code==='USDINR'?3:4)}</div>
+          <div class="fxchg ${cls(r.chg)}">${fmt(r.chg)}%</div></div>
+        <div class="fxtag ${t}">${r.tag}</div></div>`;
+    }).join('')}</div>`;
+  }).join('');
+}
+
+/* ---------- 交互 ---------- */
+function go(p, el){
+  document.querySelectorAll('.page').forEach(e=>e.classList.remove('on'));
+  $('#p-'+p).classList.add('on');
+  document.querySelectorAll('.nvb').forEach(e=>e.classList.remove('on'));
+  (el||document.querySelector(`.nvb[data-p="${p}"]`)).classList.add('on');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function buildTabs(){
+  $('#tabs').innerHTML = Object.entries(LBL).map(([k,v]) => {
+    const a = DATA.agg?.[k]||{}, c = colOf(a.score||0);
+    return `<div class="tab ${k===CUR?'on':''}" onclick="CUR='${k}';buildTabs();renderHero();renderHeroQuote()"
+      style="${k===CUR?`border-bottom:2px solid ${c}`:''}">${v.split(' ')[0]}
+      <small style="color:${c}">${a.label||'—'} ${a.score!==undefined?a.score.toFixed(0):''}</small></div>`;
+  }).join('');
+}
+$('#nfilters').addEventListener('click', e => {
+  if(!e.target.classList.contains('fbtn')) return;
+  document.querySelectorAll('#nfilters .fbtn').forEach(b=>b.classList.remove('on'));
+  e.target.classList.add('on'); NFILTER = e.target.dataset.f; renderNews();
+});
+
+/* ---------- 设置 ---------- */
+const LS = 'dk_radar_keys';
+function openSet(){
+  const k = JSON.parse(localStorage.getItem(LS)||'{}');
+  ['juhe','itick','llm','base','model'].forEach(x => { const e=$('#m_'+x); if(e) e.value = k[x]||''; });
+  $('#mask').classList.add('on');
+}
+function closeSet(){ $('#mask').classList.remove('on'); }
+function saveSet(){
+  const k = {};
+  ['juhe','itick','llm','base','model'].forEach(x => { const e=$('#m_'+x)||$('#k_'+x); if(e) k[x]=e.value.trim(); });
+  localStorage.setItem(LS, JSON.stringify(k));
+  alert('已保存到本机浏览器。\n\n注意：这份静态原型无法自己调用这些 API（需要后端中转），\nKey 会随页面传给后端。正式部署请把 Key 放服务端环境变量。\n\n点「重新拉取」后，页面会用新的档位标识重新渲染。');
+  location.reload();
+}
+function clearSet(){
+  localStorage.removeItem(LS);
+  alert('已清空，回到纯免费档。'); location.reload();
+}
+
+/* ---------- 启动 ---------- */
+badges(); buildTabs(); renderHero(); renderHeroQuote(); renderNews(); renderFx();
+</script>
+</body>
+</html>
