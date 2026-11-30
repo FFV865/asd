@@ -106,13 +106,7 @@ def judge_all(picks):
                             'drivers': d.get('drivers') or [],
                             'chain': d.get('chain') or '',
                             'reverse_risk': d.get('reverse_risk') or '',
-                        }
-                    results[id(n)] = {
-                        'gold': mk(g), 'oil': mk(o), 'fx': mk(f),
-                        'confidence': float(v.get('confidence') or 0.7),
-                        'hits': (g.get('drivers') or [])[:4],
-                        'engine': 'AI'}
-                    ai_done.add(id(n))
+    }
     try:
         results[id(n)] = {
             'gold': mk(g), 'oil': mk(o), 'fx': mk(f),
@@ -121,7 +115,7 @@ def judge_all(picks):
             'engine': 'AI'}
         ai_done.add(id(n))
     except Exception as e:
-        _log(f"AI 调用报错: {e}")
+    _log(f"AI 调用报错: {e}")                
     _log(f' AI 成功 {len(ai_done)}/{len(picks)} 条')
     # 未覆盖的（未开 AI / AI 失败）走本地规则引擎
     fb = 0
