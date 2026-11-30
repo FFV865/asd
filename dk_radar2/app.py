@@ -113,8 +113,8 @@ def judge_all(picks):
                         'hits': (g.get('drivers') or [])[:4],
                         'engine': 'AI'}
                     ai_done.add(id(n))
-                except Exception:
-                    pass
+except Exception as e:
+    _log(f"AI 调用报错: {e}")
         _log(f'  AI 成功 {len(ai_done)}/{len(picks)} 条')
     # 未覆盖的（未开 AI / AI 失败）走本地规则引擎
     fb = 0
