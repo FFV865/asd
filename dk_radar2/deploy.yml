@@ -35,7 +35,7 @@ jobs:
           LLM_KEY:       ${{ secrets.LLM_KEY }}        # 大模型 Key（OpenAI 兼容）
           LLM_BASE:      ${{ secrets.LLM_BASE }}       # 如 https://api.deepseek.com/v1
           LLM_MODEL:     ${{ secrets.LLM_MODEL }}      # 如 deepseek-chat
-        run: python app.py
+        run: cd dk_radar2 && python app.py
 
       - name: 提交更新
         run: |
