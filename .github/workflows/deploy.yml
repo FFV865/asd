@@ -1,0 +1,47 @@
+# ============================================================
+# 多空雷达 · 云端自动更新配置
+# 目标：每小时自动采集一次，生成静态 HTML；手机浏览器打开即最新。
+# 选用 GitHub Actions —— 完全免费（公开仓库无限时长，私有仓库每月 2000 分钟），
+# 不需要买服务器、不需要备案、不需要域名。
+# ============================================================
+name: 多空雷达-每小时更新
+
+on:
+  schedule:
+    # UTC 时间，北京时间 = UTC+8。下面为北京时间 8:00-23:00 每整点跑一次
+    - cron: '0 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15 * * *'
+  workflow_dispatch:      # 允许在网页上手动点一下立刻跑
+
+permissions:
+  contents: write         # 允许把生成的 HTML 提交回仓库
+
+concurrency:
+  group: radar-update
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 生成数据
+        env:
+          # ↓↓↓ 想升级稳定档，在仓库 Settings → Secrets → Actions 里加这几项即可
+          JUHE_KEY:      ${{ secrets.JUHE_KEY }}       # 聚合数据 7×24 财经快讯
+          ITICK_KEY:     ${{ secrets.ITICK_KEY }}      # iTick 外汇/贵金属/原油实时
+          TINYSHARE_KEY: ${{ secrets.TINYSHARE_KEY }}  # 天行数据 外汇（备用）
+          LLM_KEY:       ${{ secrets.LLM_KEY }}        # 大模型 Key（OpenAI 兼容）
+          LLM_BASE:      ${{ secrets.LLM_BASE }}       # 如 https://api.deepseek.com/v1
+          LLM_MODEL:     ${{ secrets.LLM_MODEL }}      # 如 deepseek-chat
+        run: cd dk_radar2 && python app.py
+
+      - name: 提交更新
+        run: |
+          git config user.name  "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "无变化，跳过" && exit 0
+          git commit -m "自动更新 $(date -u -d '+8 hours' '+%Y-%m-%d %H:%M') 北京时间"
+          git push
