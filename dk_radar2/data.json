@@ -1,34 +1,33 @@
 {
- "updated": "2026-12-01 00:19:50",
+ "updated": "2026-12-01 02:47:50",
  "mode": {
   "news": "FREE",
   "quote": "FREE",
-  "llm": "FREE"
+  "llm": "PAID"
  },
  "source": {
-  "news": "FREE:美联储/CNBC市场/中新网财经/欧洲央行/OilPrice/美国能源署EIA",
+  "news": "FREE:美联储/CNBC市场/OilPrice/美国能源署EIA/欧洲央行/凤凰财经",
   "quote": "FREE"
  },
  "keys": {
   "juhe": false,
   "itick": false,
   "tinyshare": false,
-  "llm_key": false,
+  "llm_key": true,
   "llm_model": true
  },
  "tips": [
   "新闻：免费公开源（中新/新浪/凤凰/和讯/华尔街见闻/央视 + 美联储/欧央行/EIA 等官方源）→ 填 JUHE_KEY 升级商业 7×24 快讯，更稳更全",
-  "行情：免费公开页（低频）→ 填 ITICK_KEY 升级实时源",
-  "研判：本地规则引擎（0 成本）→ 填 LLM_KEY 升级 AI 语义研判"
+  "行情：免费公开页（低频）→ 填 ITICK_KEY 升级实时源"
  ],
  "errors": [
-  "路透商业:URLError",
-  "OPEC公告:HTTPError",
   "和讯股票:URLError",
   "和讯宏观:URLError",
+  "路透商业:URLError",
   "FXStreet:HTTPError",
-  "华尔街见闻:URLError",
+  "OPEC公告:HTTPError",
   "Kitco黄金:HTTPError",
+  "华尔街见闻:URLError",
   "美国财政部:HTTPError"
  ],
  "stats": {
@@ -48,12 +47,12 @@
    "level": "中",
    "n": 4,
    "bull": 0.06,
-   "bear": 0.5,
+   "bear": 0.45,
    "consist": 0.78,
    "drivers": [
     {
      "name": "避险退潮",
-     "v": -0.5,
+     "v": -0.45,
      "pct": 100.0
     },
     {
@@ -66,24 +65,24 @@
   "oil": {
    "reverse_risk": "",
    "momentum": 0.0,
-   "volatility": 2.55,
+   "volatility": 2.58,
    "risk": "中",
    "score": 47.6,
    "label": "偏多",
    "level": "强",
    "n": 2,
-   "bull": 0.13,
+   "bull": 0.12,
    "bear": 0,
    "consist": 1.0,
    "drivers": [
     {
      "name": "运输中断",
-     "v": 0.09,
+     "v": 0.08,
      "pct": 100.0
     },
     {
      "name": "产区风险",
-     "v": 0.04,
+     "v": 0.03,
      "pct": 41.0
     }
    ]
@@ -97,18 +96,18 @@
    "label": "偏多",
    "level": "中",
    "n": 9,
-   "bull": 3.62,
+   "bull": 3.29,
    "bear": 0,
    "consist": 1.0,
    "drivers": [
     {
      "name": "贸易政策",
-     "v": 2.8,
+     "v": 2.54,
      "pct": 100.0
     },
     {
      "name": "美元避险",
-     "v": 1.73,
+     "v": 1.58,
      "pct": 62.0
     }
    ]
@@ -461,6 +460,41 @@
    "engine": "规则"
   },
   {
+   "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+   "source": "CNBC市场",
+   "lang": "en",
+   "link": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
+   "time": "11-30 16:50",
+   "summary": "There have been growing questions about OPEC's stability and cohesion after the United Arab Emirates, previously a core member, exited the group in May. Saudi Arabia's Energy minister pushed back Monday on speculation that OPEC is on the verge of breaking up after a report that Iraq is considering s",
+   "gold": {
+    "dir": 0,
+    "score": 0,
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "strength": "—"
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0,
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "strength": "—"
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0,
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "strength": "—"
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
    "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
    "source": "CNBC市场",
    "lang": "en",
@@ -492,6 +526,111 @@
     "strength": "—"
    },
    "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "Iraq Weighs Freezing OPEC Membership After Saudi Snub",
+   "source": "OilPrice",
+   "lang": "en",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Weighs-Freezing-OPEC-Membership-After-Saudi-Snub.html",
+   "time": "11-30 23:30",
+   "summary": "Iraq's government is weighing whether to freeze its OPEC membership or walk away from the group entirely, after a dispute with Saudi Arabia over an assessment of Iraq's production capacity, three people familiar with the matter told Reuters on Monday. Baghdad favors suspension, said a senior Iraqi e",
+   "gold": {
+    "dir": 0,
+    "score": 0,
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "strength": "—"
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0,
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "strength": "—"
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0,
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "strength": "—"
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "Iraq Seeks 5.9 Million Bpd Oil Production Capacity in OPEC Deals",
+   "source": "OilPrice",
+   "lang": "en",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Seeks-59-Million-Bpd-Oil-Production-Capacity-in-OPEC-Deals.html",
+   "time": "11-30 20:30",
+   "summary": "OPEC’s second-largest producer, Iraq, is in talks with the cartel to have its oil production capacity raised to 5.9 million barrels per day (bpd), Reuters quoted Iraq’s deputy prime minister in charge of energy affairs, Mohsen al-Mandalawi, as saying on Monday. OPEC and the OPEC+ group are currently",
+   "gold": {
+    "dir": 0,
+    "score": 0,
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "strength": "—"
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0,
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "strength": "—"
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0,
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "strength": "—"
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "OPEC+ Deadlocked as Iraq Demands Higher Oil Production Quota",
+   "source": "OilPrice",
+   "lang": "en",
+   "link": "https://oilprice.com/Energy/Energy-General/OPEC-Deadlocked-as-Iraq-Demands-Higher-Oil-Production-Quota.html",
+   "time": "11-30 14:35",
+   "summary": "OPEC+ on Sunday decided to keep its oil production target for the first quarter of next year unchanged but failed to agree on further targets based on the reviewed production capacity of each member. The review, launched earlier this year, aimed at improving the accuracy of production targets, but I",
+   "gold": {
+    "dir": 0,
+    "score": 0,
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "strength": "—"
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0,
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "strength": "—"
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0,
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "strength": "—"
+   },
+   "confidence": 0.35,
    "hits": [],
    "engine": "规则"
   },
@@ -776,111 +915,6 @@
    "engine": "规则"
   },
   {
-   "title": "Iraq Weighs Freezing OPEC Membership After Saudi Snub",
-   "source": "OilPrice",
-   "lang": "en",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Weighs-Freezing-OPEC-Membership-After-Saudi-Snub.html",
-   "time": "11-30 23:30",
-   "summary": "Iraq's government is weighing whether to freeze its OPEC membership or walk away from the group entirely, after a dispute with Saudi Arabia over an assessment of Iraq's production capacity, three people familiar with the matter told Reuters on Monday. Baghdad favors suspension, said a senior Iraqi e",
-   "gold": {
-    "dir": 0,
-    "score": 0,
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "strength": "—"
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0,
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "strength": "—"
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0,
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "strength": "—"
-   },
-   "confidence": 0.35,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "Iraq Seeks 5.9 Million Bpd Oil Production Capacity in OPEC Deals",
-   "source": "OilPrice",
-   "lang": "en",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Seeks-59-Million-Bpd-Oil-Production-Capacity-in-OPEC-Deals.html",
-   "time": "11-30 20:30",
-   "summary": "OPEC’s second-largest producer, Iraq, is in talks with the cartel to have its oil production capacity raised to 5.9 million barrels per day (bpd), Reuters quoted Iraq’s deputy prime minister in charge of energy affairs, Mohsen al-Mandalawi, as saying on Monday. OPEC and the OPEC+ group are currently",
-   "gold": {
-    "dir": 0,
-    "score": 0,
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "strength": "—"
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0,
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "strength": "—"
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0,
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "strength": "—"
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "OPEC+ Deadlocked as Iraq Demands Higher Oil Production Quota",
-   "source": "OilPrice",
-   "lang": "en",
-   "link": "https://oilprice.com/Energy/Energy-General/OPEC-Deadlocked-as-Iraq-Demands-Higher-Oil-Production-Quota.html",
-   "time": "11-30 14:35",
-   "summary": "OPEC+ on Sunday decided to keep its oil production target for the first quarter of next year unchanged but failed to agree on further targets based on the reviewed production capacity of each member. The review, launched earlier this year, aimed at improving the accuracy of production targets, but I",
-   "gold": {
-    "dir": 0,
-    "score": 0,
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "strength": "—"
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0,
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "strength": "—"
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0,
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "strength": "—"
-   },
-   "confidence": 0.35,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
    "title": "金观平：中国经济优势正被重新定义",
    "source": "央视要闻",
    "lang": "zh",
@@ -1091,6 +1125,41 @@
    "engine": "规则"
   },
   {
+   "title": "Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas",
+   "source": "OilPrice",
+   "lang": "en",
+   "link": "https://oilprice.com/Energy/Crude-Oil/Iraq-Threatens-to-Quit-OPEC-After-Fresh-Dispute-Over-Oil-Production-Quotas.html",
+   "time": "12-01 02:00",
+   "summary": "Reuters cites several unnamed officials on Monday to say that Iraq is considering suspending its OPEC membership, or even mulling an exit from the group altogether, triggered by a fresh clash with Saudi Arabia over a production capacity review. Iraq wants its quota immediately revised higher, despit",
+   "gold": {
+    "dir": 0,
+    "score": 0,
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "strength": "—"
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0,
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "strength": "—"
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0,
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "strength": "—"
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
    "title": "5 Oil Stocks to Watch as OPEC+ Leaves 2027 Wide Open",
    "source": "OilPrice",
    "lang": "en",
@@ -1246,41 +1315,6 @@
    "hits": [
     "出口管制"
    ],
-   "engine": "规则"
-  },
-  {
-   "title": "打造创新支柱，促进亚太共同繁荣（亚太合作启新程）",
-   "source": "央视国际",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/11/27/ARTIaXAfKfvcmpYXIFFLEIBS261127.shtml",
-   "time": "11-27 20:47",
-   "summary": "“建设亚太共同体，要坚持开拓创新”“促进亚太共同繁荣，要激发创新增长动力”，在亚太经合组织（APEC）第三十三次领导人非正式会议及相关活动上，习近平主席多次强调“创新”的重要性，倡导“积极构建科技创新伙伴关系，深化数字经济、人工智能合作，促进绿色低碳转型，不断将创新优势转化为增长动能，为亚太经济增长提供强劲动力”。 “建设亚太共同体，要坚持开拓创新”“促进亚太共同繁荣，要激发创新增长动力”，在亚太经合组织（APEC）第三十三次领导人非正式会议及相关活动上，习近平主席多次强调“创新”的重要性，倡导“积极构建科技创新伙伴关系，深化数字经济、人工智能合作，促进绿色低碳转型，不断将创新优势转化为增长动",
-   "gold": {
-    "dir": 0,
-    "score": 0,
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "strength": "—"
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0,
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "strength": "—"
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0,
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "strength": "—"
-   },
-   "confidence": 0.47,
-   "hits": [],
    "engine": "规则"
   },
   {
@@ -1539,41 +1573,6 @@
    "confidence": 0.47,
    "hits": [],
    "engine": "规则"
-  },
-  {
-   "title": "英国就业和养老金部因“网络事件”中断部分线上服务",
-   "source": "央视国际",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/11/28/ARTISxCf7xsezFkOP3YB5IK0261128.shtml",
-   "time": "11-28 10:23",
-   "summary": "英国就业和养老金部27日发布消息称，由于发现影响系统的“网络事件”，该部门中断部分线上服务。",
-   "gold": {
-    "dir": 0,
-    "score": 0,
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "strength": "—"
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0,
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "strength": "—"
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0,
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "strength": "—"
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
   }
  ],
  "fx": [
@@ -1581,48 +1580,48 @@
    "group": "主要直盘",
    "code": "EURUSD",
    "name": "欧元/美元",
-   "price": 1.0948,
-   "chg": 0.116,
-   "usd_bear": true,
+   "price": 1.0916,
+   "chg": -0.173,
+   "usd_bear": false,
    "src": "公开汇率(日频)",
-   "tag": "美元承压"
+   "tag": "美元偏强"
   },
   {
    "group": "主要直盘",
    "code": "GBPUSD",
    "name": "英镑/美元",
-   "price": 1.3101,
-   "chg": 0.023,
-   "usd_bear": true,
+   "price": 1.3078,
+   "chg": -0.153,
+   "usd_bear": false,
    "src": "公开汇率(日频)",
-   "tag": "基本持平"
+   "tag": "美元偏强"
   },
   {
    "group": "主要直盘",
    "code": "USDJPY",
    "name": "美元/日元",
-   "price": 159.555,
-   "chg": -0.004,
-   "usd_bear": true,
+   "price": 159.672,
+   "chg": 0.069,
+   "usd_bear": false,
    "src": "公开汇率(日频)",
-   "tag": "基本持平"
+   "tag": "美元偏强"
   },
   {
    "group": "主要直盘",
    "code": "USDCHF",
    "name": "美元/瑞郎",
-   "price": 0.8359,
-   "chg": -0.071,
-   "usd_bear": true,
+   "price": 0.8392,
+   "chg": 0.318,
+   "usd_bear": false,
    "src": "公开汇率(日频)",
-   "tag": "美元承压"
+   "tag": "美元偏强"
   },
   {
    "group": "主要直盘",
    "code": "USDCAD",
    "name": "美元/加元",
    "price": 1.4263,
-   "chg": 0.11,
+   "chg": 0.107,
    "usd_bear": false,
    "src": "公开汇率(日频)",
    "tag": "美元偏强"
@@ -1631,28 +1630,28 @@
    "group": "主要直盘",
    "code": "AUDUSD",
    "name": "澳元/美元",
-   "price": 0.6652,
-   "chg": 0.06,
-   "usd_bear": true,
+   "price": 0.6631,
+   "chg": -0.251,
+   "usd_bear": false,
    "src": "公开汇率(日频)",
-   "tag": "美元承压"
+   "tag": "美元偏强"
   },
   {
    "group": "主要直盘",
    "code": "NZDUSD",
    "name": "纽元/美元",
-   "price": 0.5466,
-   "chg": 0.009,
-   "usd_bear": true,
+   "price": 0.5449,
+   "chg": -0.29,
+   "usd_bear": false,
    "src": "公开汇率(日频)",
-   "tag": "基本持平"
+   "tag": "美元偏强"
   },
   {
    "group": "人民币",
    "code": "USDCNY",
    "name": "在岸人民币",
-   "price": 6.6559,
-   "chg": -0.013,
+   "price": 6.6545,
+   "chg": -0.033,
    "usd_bear": true,
    "src": "公开汇率(日频)",
    "tag": "基本持平"
@@ -1661,8 +1660,8 @@
    "group": "人民币",
    "code": "USDHKD",
    "name": "港元",
-   "price": 7.8299,
-   "chg": 0.001,
+   "price": 7.8311,
+   "chg": 0.015,
    "usd_bear": false,
    "src": "公开汇率(日频)",
    "tag": "基本持平"
@@ -1671,8 +1670,8 @@
    "group": "新兴市场/商品货币",
    "code": "USDSGD",
    "name": "新加坡元",
-   "price": 1.2903,
-   "chg": -0.036,
+   "price": 1.2902,
+   "chg": -0.043,
    "usd_bear": true,
    "src": "公开汇率(日频)",
    "tag": "基本持平"
@@ -1681,61 +1680,61 @@
    "group": "新兴市场/商品货币",
    "code": "USDKRW",
    "name": "韩元",
-   "price": 1334.51,
-   "chg": 0.057,
+   "price": 1329.21,
+   "chg": -0.34,
+   "usd_bear": true,
+   "src": "公开汇率(日频)",
+   "tag": "美元承压"
+  },
+  {
+   "group": "新兴市场/商品货币",
+   "code": "USDINR",
+   "name": "印度卢比",
+   "price": 92.572,
+   "chg": -0.439,
+   "usd_bear": true,
+   "src": "公开汇率(日频)",
+   "tag": "美元承压"
+  },
+  {
+   "group": "新兴市场/商品货币",
+   "code": "USDZAR",
+   "name": "南非兰特",
+   "price": 17.377,
+   "chg": 0.094,
    "usd_bear": false,
    "src": "公开汇率(日频)",
    "tag": "美元偏强"
   },
   {
    "group": "新兴市场/商品货币",
-   "code": "USDINR",
-   "name": "印度卢比",
-   "price": 92.971,
-   "chg": -0.01,
-   "usd_bear": true,
-   "src": "公开汇率(日频)",
-   "tag": "基本持平"
-  },
-  {
-   "group": "新兴市场/商品货币",
-   "code": "USDZAR",
-   "name": "南非兰特",
-   "price": 17.334,
-   "chg": -0.154,
-   "usd_bear": true,
-   "src": "公开汇率(日频)",
-   "tag": "美元承压"
-  },
-  {
-   "group": "新兴市场/商品货币",
    "code": "USDBRL",
    "name": "巴西雷亚尔",
-   "price": 5.557,
-   "chg": -0.028,
-   "usd_bear": true,
+   "price": 5.566,
+   "chg": 0.151,
+   "usd_bear": false,
    "src": "公开汇率(日频)",
-   "tag": "基本持平"
+   "tag": "美元偏强"
   },
   {
    "group": "新兴市场/商品货币",
    "code": "USDMXN",
    "name": "墨西哥比索",
-   "price": 19.655,
-   "chg": 0.024,
+   "price": 19.695,
+   "chg": 0.23,
    "usd_bear": false,
    "src": "公开汇率(日频)",
-   "tag": "基本持平"
+   "tag": "美元偏强"
   },
   {
    "group": "新兴市场/商品货币",
    "code": "USDTRY",
    "name": "土耳其里拉",
-   "price": 50.73,
-   "chg": -0.135,
-   "usd_bear": true,
+   "price": 50.81,
+   "chg": 0.024,
+   "usd_bear": false,
    "src": "公开汇率(日频)",
-   "tag": "美元承压"
+   "tag": "基本持平"
   }
  ],
  "series": {
@@ -1744,196 +1743,196 @@
    1.0973,
    1.0935,
    1.0948,
-   1.0948
+   1.0916
   ],
   "USDJPY": [
    159.1875,
    159.3245,
    159.5617,
    159.5554,
-   159.5554
+   159.6715
   ],
   "USDCNY": [
    6.6609,
    6.6551,
    6.6567,
    6.6559,
-   6.6559
+   6.6545
   ],
   "GBPUSD": [
    1.3112,
    1.3121,
    1.3098,
    1.3101,
-   1.3101
+   1.3078
   ]
  },
  "quotes": {
   "XAU": {
-   "price": 3640.63,
+   "price": 3635.4,
    "prev_close": 3654.4912418290146,
    "high": 3704.27,
    "low": 3608.49,
-   "time": "00:19:00",
+   "time": "02:47:00",
    "src": "新浪外盘"
   },
   "XAG": {
-   "price": 43.17,
+   "price": 43.09,
    "prev_close": 43.72,
    "high": 44.97,
    "low": 42.68,
-   "time": "00:19:00",
+   "time": "02:47:00",
    "src": "新浪外盘"
   },
   "CL": {
-   "price": 84.04,
+   "price": 82.826,
    "prev_close": 83.08,
    "high": 84.85,
    "low": 82.71,
-   "time": "00:19:41",
+   "time": "02:47:31",
    "src": "新浪外盘"
   },
   "OIL": {
-   "price": 91.792,
+   "price": 90.796,
    "prev_close": 90.84,
    "high": 92.42,
    "low": 90.2,
-   "time": "00:19:39",
+   "time": "02:47:31",
    "src": "新浪外盘"
   },
   "EURUSD": {
-   "price": 1.0947992710169574,
+   "price": 1.0916407402900548,
    "prev_close": 1.0935331011266824,
-   "high": 1.0947992710169574,
-   "low": 1.0935331011266824,
+   "high": 1.0935331011266824,
+   "low": 1.0916407402900548,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "GBPUSD": {
-   "price": 1.3101385187183485,
+   "price": 1.3078264112064926,
    "prev_close": 1.3098365766677083,
-   "high": 1.3101385187183485,
-   "low": 1.3098365766677083,
+   "high": 1.3098365766677083,
+   "low": 1.3078264112064926,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDJPY": {
-   "price": 159.55539624,
+   "price": 159.67150868,
    "prev_close": 159.56166744,
-   "high": 159.56166744,
-   "low": 159.55539624,
+   "high": 159.67150868,
+   "low": 159.56166744,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDCHF": {
-   "price": 0.8359476,
+   "price": 0.83919998,
    "prev_close": 0.83653801,
-   "high": 0.83653801,
-   "low": 0.8359476,
+   "high": 0.83919998,
+   "low": 0.83653801,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDCAD": {
-   "price": 1.42629909,
+   "price": 1.4262542,
    "prev_close": 1.42472922,
-   "high": 1.42629909,
+   "high": 1.4262542,
    "low": 1.42472922,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "AUDUSD": {
-   "price": 0.6652085738200914,
+   "price": 0.663140061295097,
    "prev_close": 0.6648087301406009,
-   "high": 0.6652085738200914,
-   "low": 0.6648087301406009,
+   "high": 0.6648087301406009,
+   "low": 0.663140061295097,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "NZDUSD": {
-   "price": 0.5465746478367619,
+   "price": 0.5449392756454622,
    "prev_close": 0.5465247322990695,
-   "high": 0.5465746478367619,
-   "low": 0.5465247322990695,
+   "high": 0.5465247322990695,
+   "low": 0.5449392756454622,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDCNY": {
-   "price": 6.65586869,
+   "price": 6.6545122,
    "prev_close": 6.65671838,
    "high": 6.65671838,
-   "low": 6.65586869,
+   "low": 6.6545122,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDHKD": {
-   "price": 7.82994544,
+   "price": 7.83106921,
    "prev_close": 7.82985751,
-   "high": 7.82994544,
+   "high": 7.83106921,
    "low": 7.82985751,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDSGD": {
-   "price": 1.29032157,
+   "price": 1.29022353,
    "prev_close": 1.29078421,
    "high": 1.29078421,
-   "low": 1.29032157,
+   "low": 1.29022353,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDKRW": {
-   "price": 1334.50716515,
+   "price": 1329.21075933,
    "prev_close": 1333.75134289,
-   "high": 1334.50716515,
-   "low": 1333.75134289,
+   "high": 1333.75134289,
+   "low": 1329.21075933,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDINR": {
-   "price": 92.97114885,
+   "price": 92.57222491,
    "prev_close": 92.9800148,
    "high": 92.9800148,
-   "low": 92.97114885,
+   "low": 92.57222491,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDZAR": {
-   "price": 17.33387995,
+   "price": 17.37689389,
    "prev_close": 17.3605693,
-   "high": 17.3605693,
-   "low": 17.33387995,
+   "high": 17.37689389,
+   "low": 17.3605693,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDTRY": {
-   "price": 50.7282197,
+   "price": 50.80899262,
    "prev_close": 50.79697288,
-   "high": 50.79697288,
-   "low": 50.7282197,
+   "high": 50.80899262,
+   "low": 50.79697288,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDBRL": {
-   "price": 5.55656069,
+   "price": 5.56647144,
    "prev_close": 5.55810162,
-   "high": 5.55810162,
-   "low": 5.55656069,
+   "high": 5.56647144,
+   "low": 5.55810162,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDMXN": {
-   "price": 19.65463759,
+   "price": 19.69495726,
    "prev_close": 19.64982862,
-   "high": 19.65463759,
+   "high": 19.69495726,
    "low": 19.64982862,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "XAU_DAILY": {
-   "price": 3654.509939353408,
+   "price": 3661.5095525122715,
    "prev_close": 3654.4912418290146,
-   "high": 3654.509939353408,
-   "low": 3654.509939353408,
+   "high": 3661.5095525122715,
+   "low": 3661.5095525122715,
    "src": "公开汇率(日频)"
   }
  }
