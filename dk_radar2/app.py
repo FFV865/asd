@@ -1,77 +1,3 @@
-# -*- coding: utf-8 -*-
-"""多空雷达 · 双模式构建脚本
-免费档：公开源 + 本地规则引擎，0 元 0 配置
-付费档：config.json 或环境变量填入 API Key 后自动升级（新闻API / 实时行情 / AI研判）
-任一付费源失败会自动回落到免费源，不会中断。
-"""
-import os, re, json, time, hashlib
-from datetime import datetime, timezone, timedelta
-import sources as S
-from article import fetch_article
-import engine
-
-CST = timezone(timedelta(hours=8))
-ROOT = os.path.dirname(os.path.abspath(__file__))
-CACHE = os.path.join(ROOT, 'cache')
-os.makedirs(CACHE, exist_ok=True)
-MAX_ARTICLES = 40
-BATCH = 12          # 一次送大模型的条数
-
-def _log(*a):
-    print(f'[{datetime.now(CST):%H:%M:%S}]', *a, flush=True)
-
-
-# ---------------- 正文缓存 ----------------
-def _fetch_article_cached(url, title_hint=''):
-    if not url:
-        return ''
-    f = os.path.join(CACHE, 'art_' + hashlib.md5(url.encode()).hexdigest() + '.txt')
-    if os.path.exists(f):
-        return open(f, encoding='utf-8').read()
-    t = fetch_article(url, title_hint=title_hint)
-    try:
-        open(f, 'w', encoding='utf-8').write(t)
-    except Exception:
-        pass
-    return t
-
-
-# ---------------- 相关性与排序 ----------------
-MACRO = re.compile('美联储|央行|利率|降息|加息|通胀|CPI|非农|就业|GDP|OPEC|原油|石油|库存|天然气|'
-                   '黄金|白银|美元|汇率|人民币|欧元|日元|英镑|关税|贸易|制裁|战争|冲突|袭击|停火|'
-                   '中东|伊朗|俄乌|经济|财政|赤字|债务|矿业|产量|出口|进口|能源|罢工|管道|炼油', re.I)
-
-
-def pick_articles(news):
-    """宏观相关的排前面并抓正文；其余只留标题。返回待抓正文列表"""
-    pats = [p for cfg in engine.CHAIN.values() for p, *_ in cfg['rules']]
-    scored = []
-    for n in news:
-        txt = n['title'] + ' ' + (n.get('summary') or '')
-        hits = sum(1 for p in pats if re.search(p, txt, re.I))
-        macro = bool(MACRO.search(txt))
-        pri = 3 if n['source'] in ('美联储', '欧洲央行', '美国能源署EIA') else 0
-        if macro or hits or pri:
-            scored.append((pri * 10 + hits * 2 + (1 if macro else 0), hits, n))
-    # 同一事件的重复报道（标题前 14 字相同）只留得分最高的一条，避免重复计分
-    best = {}
-    for s in scored:
-        k = re.sub(r'\s+', '', s[2]['title'])[:14]
-        if k not in best or s[0] > best[k][0]:
-            best[k] = s
-    scored = sorted(best.values(), key=lambda x: -x[0])
-    out, seen = [], set()
-    for _, _, n in scored:
-        k = re.sub(r'\s+', '', n['title'])[:30]
-        if k in seen:
-            continue
-        seen.add(k)
-        out.append(n)
-        if len(out) >= MAX_ARTICLES:
-            break
-    return out
-
-
 # ---------------- 研判：AI 优先，失败回落规则引擎 ----------------
 def judge_all(picks):
     use_llm = bool(S.KEYS['llm_key'])
@@ -90,33 +16,38 @@ def judge_all(picks):
                 try:
                     g, o, f = v.get('gold', {}), v.get('oil', {}), v.get('fx', {})
 
-                    def mk(d):
+                    def mk(d, t):
                         dirn = d.get('direction') or '中性'
                         dd = 1 if dirn == '利多' else (-1 if dirn == '利空' else 0)
                         # 方向符号与强度分离：中性一律 0 分，避免"中性但给30分"污染聚合
                         sc = float(d.get('score') or 0) if dd else 0.0
                         sc = max(-100.0, min(100.0, sc))
                         a_ = abs(sc)
+                        strength = '强' if a_ >= 65 else ('中' if a_ >= 32 else '弱')
+                        drivers = d.get('drivers') or []
                         return {
                             'dir': dd,
                             'score': sc,
                             # 保留细粒度强度，前端能区分 40 分和 70 分
-                            'strength': '强' if a_ >= 65 else ('中' if a_ >= 32 else '弱'),
+                            'strength': strength,
                             'label': dirn,
-                            'drivers': d.get('drivers') or [],
+                            'drivers': drivers,
                             'chain': d.get('chain') or '',
                             'reverse_risk': d.get('reverse_risk') or '',
-    }
-    try:
-        results[id(n)] = {
-            'gold': mk(g), 'oil': mk(o), 'fx': mk(f),
-            'confidence': float(v.get('confidence') or 0.7),
-            'hits': (g.get('drivers') or [])[:4],
-            'engine': 'AI'}
-        ai_done.add(id(n))
-    except Exception as e:
-    _log(f"AI 调用报错: {e}")                
-    _log(f' AI 成功 {len(ai_done)}/{len(picks)} 条')
+                            # 新增：主力偏向 + 异动雷达
+                            'main_force': main_force_of(dd, sc),
+                            'radar': radar_of(t, dd, sc, strength, drivers),
+                        }
+
+                    results[id(n)] = {
+                        'gold': mk(g, 'gold'), 'oil': mk(o, 'oil'), 'fx': mk(f, 'fx'),
+                        'confidence': float(v.get('confidence') or 0.7),
+                        'hits': (g.get('drivers') or [])[:4],
+                        'engine': 'AI'}
+                    ai_done.add(id(n))
+                except Exception as e:
+                    _log(f"AI 调用报错: {e}")
+        _log(f'  AI 成功 {len(ai_done)}/{len(picks)} 条')
     # 未覆盖的（未开 AI / AI 失败）走本地规则引擎
     fb = 0
     for n in picks:
@@ -124,6 +55,15 @@ def judge_all(picks):
             continue
         j = engine.judge_text(n['title'], n.get('summary') or '')
         j['engine'] = '规则'
+        # 规则结果补齐主力偏向 / 雷达字段，保持与 AI 分支结构一致
+        for k, t in (('gold', 'gold'), ('oil', 'oil'), ('fx', 'fx')):
+            v = j.get(k)
+            if isinstance(v, dict):
+                if 'main_force' not in v:
+                    v['main_force'] = main_force_of(v.get('dir', 0), v.get('score', 0))
+                if 'radar' not in v:
+                    v['radar'] = radar_of(t, v.get('dir', 0), v.get('score', 0),
+                                          v.get('strength', ''), v.get('drivers', []))
         results[id(n)] = j
         fb += 1
     if use_llm and fb:
@@ -266,11 +206,16 @@ def build_fx_table(quotes):
                 usd_bear = None
             if abs(chg) > 15:      # 日频汇率单日不可能±15%，说明源数据串了品种
                 continue
+            # 新增：外汇行的主力偏向与简易雷达
+            fx_dir = 1 if chg > 0 else (-1 if chg < 0 else 0)
+            fx_score = max(-100.0, min(100.0, chg * 30))
             rows.append({'group': gname, 'code': code, 'name': name, 'price': round(p, dec),
                          'chg': round(chg, 3), 'usd_bear': usd_bear,
                          'src': q.get('src', ''),
                          'tag': ('美元承压' if usd_bear else '美元偏强') if (usd_bear is not None and abs(chg) > 0.05)
-                                else ('—' if usd_bear is None else '基本持平')})
+                                else ('—' if usd_bear is None else '基本持平'),
+                         'main_force': main_force_of(fx_dir, fx_score),
+                         'radar': radar_of('fx', fx_dir, fx_score, '', [])})
     return rows
 
 
