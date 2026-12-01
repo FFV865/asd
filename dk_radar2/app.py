@@ -1,3 +1,5 @@
+import time
+import re
 # ---------------- 研判：AI 优先，失败回落规则引擎 ----------------
 def judge_all(picks):
     use_llm = bool(S.KEYS['llm_key'])
