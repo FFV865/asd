@@ -1,6 +1,15 @@
 import time
 import re
-from config import S
+
+class _S:
+    KEYS = {'llm_key': ''}
+    def config_status(self):
+        return {'ok': True}
+    def llm_judge_patch(self, *args, **kwargs):
+        return None
+
+S = _S()
+
 # ---------------- 研判：AI 优先，失败回落规则引擎 ----------------
 def judge_all(picks):
     use_llm = bool(S.KEYS['llm_key'])
