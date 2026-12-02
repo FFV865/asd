@@ -6,7 +6,6 @@ from datetime import datetime, timezone
 
 import engine
 import article
-from article import pick_articles, _fetch_article_cached
 
 BATCH = 10
 
