@@ -2,14 +2,14 @@ import time
 import re
 import os
 import json
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 
 import engine
 import article
 
 BATCH = 10
 
-CST = timezone(offset=8)
+CST = timezone(timedelta(hours=8))
 
 class _S:
     KEYS = {'llm_key': '', 'llm_model': ''}
