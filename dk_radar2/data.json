@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04 20:04:08",
+ "updated": "2026-12-04 22:18:33",
  "mode": {
   "news": "FREE",
   "quote": "FREE",
   "llm": "PAID"
  },
  "source": {
-  "news": "FREE:美联储/CNBC市场/OilPrice/欧洲央行/美国能源署EIA/中新网财经",
+  "news": "FREE:美联储/CNBC市场/OilPrice/美国能源署EIA/欧洲央行/中新网财经",
   "quote": "FREE"
  },
  "keys": {
@@ -21,46 +21,114 @@
   "行情：免费公开页（低频）→ 填 ITICK_KEY 升级实时源"
  ],
  "errors": [
-  "路透商业:URLError",
-  "OPEC公告:HTTPError",
   "和讯宏观:URLError",
   "和讯股票:URLError",
   "FXStreet:HTTPError",
+  "OPEC公告:HTTPError",
   "美国财政部:HTTPError",
+  "路透商业:URLError",
   "华尔街见闻:URLError",
   "Kitco黄金:HTTPError"
  ],
  "stats": {
   "quotes": 21,
-  "news": 288,
-  "picked": 288,
-  "judged": 288
+  "news": 292,
+  "picked": 292,
+  "judged": 292
  },
  "agg": {
   "gold": {
    "label": "中性",
-   "score": 0.4,
-   "n": 2
+   "score": 0.6,
+   "n": 3
   },
   "oil": {
    "label": "中性",
-   "score": 1.0,
-   "n": 5
+   "score": 1.2,
+   "n": 6
   },
   "fx": {
    "label": "中性",
-   "score": 0.6,
-   "n": 3
+   "score": 0.9,
+   "n": 5
   }
  },
  "news": [
   {
-   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-   "source": "美联储",
+   "title": "Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
+   "source": "CNBC市场",
    "lang": "en",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-   "time": "12-01 21:00",
-   "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+   "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "time": "12-04 14:14",
+   "summary": "Nonfarm payrolls were expected to grow by 86,000 in November while the unemployment rate held at 4.1%, according to the Dow Jones consensus.",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+   "source": "CNBC市场",
+   "lang": "en",
+   "link": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+   "time": "12-04 14:13",
+   "summary": "Nvidia CEO Jensen Huang was grilled by senators about his affair with a suspected Chinese spy whose company is under investigation for possible chip diversion.",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -123,12 +191,12 @@
    "engine": "规则"
   },
   {
-   "title": "The big November jobs report will be released Friday. Here's what to expect",
+   "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
    "source": "CNBC市场",
    "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-   "time": "12-03 21:28",
-   "summary": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
+   "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+   "time": "12-04 13:45",
+   "summary": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -187,6 +255,74 @@
     }
    },
    "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
+   "source": "CNBC市场",
+   "lang": "en",
+   "link": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+   "time": "12-04 13:39",
+   "summary": "Sen. Kevin Cramer told CNBC that Nvidia CEO Jensen Huang downplayed the risks of doing business with China, as lawmakers scrutinize U.S. chip export controls.",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
    "hits": [],
    "engine": "规则"
   },
@@ -259,12 +395,216 @@
    "engine": "规则"
   },
   {
-   "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+   "title": "The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them",
    "source": "CNBC市场",
    "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
-   "time": "12-03 22:08",
-   "summary": "Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.",
+   "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+   "time": "12-04 13:58",
+   "summary": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+   "source": "CNBC市场",
+   "lang": "en",
+   "link": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
+   "time": "12-04 12:26",
+   "summary": "The pressure is set to continue, with Commerce Secretary Howard Lutnick due to testify under oath before the Senate Banking Committee on Dec. 17.",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+   "source": "CNBC市场",
+   "lang": "en",
+   "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+   "time": "12-04 13:57",
+   "summary": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "Pathstone launches private aviation advisory as wealth managers broaden services for the ultra-rich",
+   "source": "CNBC市场",
+   "lang": "en",
+   "link": "https://www.cnbc.com/2026/12/04/pathstone-launches-private-aviation-advisory-for-ultra-rich-clients.html",
+   "time": "12-04 14:00",
+   "summary": "The race among wealth advisers to become rich clients' one-stop shop is moving to the tarmac.",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -395,278 +735,6 @@
    "engine": "规则"
   },
   {
-   "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-   "source": "CNBC市场",
-   "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-   "time": "12-04 10:35",
-   "summary": "ChatGPT-maker OpenAI is falling behind internal revenue targets for its fourth quarter, according to the WSJ, which could weigh on a potential 2027 IPO.",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
-   "source": "CNBC市场",
-   "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
-   "time": "12-04 00:38",
-   "summary": "Musk told Tesla shareholders that the company isn't quite ready to sell its Cybercab driverless vehicles to the masses.",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.35,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
-   "source": "CNBC市场",
-   "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html",
-   "time": "12-04 11:45",
-   "summary": "Russia has accused European governments of discussing plans to blockade and potentially annex Kaliningrad.",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.35,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-   "source": "CNBC市场",
-   "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-   "time": "12-03 22:50",
-   "summary": "Trump said the pair discussed the economy and the labor market.",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.35,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
    "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
    "source": "CNBC市场",
    "lang": "en",
@@ -735,12 +803,12 @@
    "engine": "规则"
   },
   {
-   "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
+   "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
    "source": "CNBC市场",
    "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
-   "time": "12-04 05:17",
-   "summary": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
+   "link": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
+   "time": "12-04 12:21",
+   "summary": "Musk told Tesla shareholders that the company isn't quite ready to sell its Cybercab driverless vehicles to the masses.",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -803,12 +871,12 @@
    "engine": "规则"
   },
   {
-   "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
+   "title": "Why this venture capitalist is betting on a token for U.S. home prices",
    "source": "CNBC市场",
    "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html",
-   "time": "12-04 06:57",
-   "summary": "U.S. soldiers who survived Iranian attacks described poor military defense and chaotic medical response, contrasting with the Army's claim it did all it could.",
+   "link": "https://www.cnbc.com/2026/12/04/why-this-venture-capitalist-is-betting-on-a-token-for-us-home-prices.html",
+   "time": "12-04 13:25",
+   "summary": "MetaProp, a venture capital firm, is backing a startup called USHP which bills itself as \"the first tokenized liquid index product tracking U.S. home prices.\"",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -871,12 +939,80 @@
    "engine": "规则"
   },
   {
-   "title": "AI, quantum computing and encryption security explained",
+   "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
    "source": "CNBC市场",
    "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
-   "time": "12-04 07:19",
-   "summary": "Cryptography, encryption, post-quantum cryptography — these are all terms you may have come across. Let's break down what's happened and what it all means.",
+   "link": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+   "time": "12-04 10:35",
+   "summary": "ChatGPT-maker OpenAI is falling behind internal revenue targets for its fourth quarter, according to the WSJ, which could weigh on a potential 2027 IPO.",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+   "source": "CNBC市场",
+   "lang": "en",
+   "link": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+   "time": "12-03 22:08",
+   "summary": "Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -939,284 +1075,12 @@
    "engine": "规则"
   },
   {
-   "title": "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
+   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
    "source": "CNBC市场",
    "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/04/max-verstappen-f1-data-driven-ai.html",
-   "time": "12-04 06:55",
-   "summary": "Max Verstappen told CNBC how he balances data, experience and instinct as Formula 1 teams process ever growing amounts of information.",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "Delta's Singapore return raises premium threat to Singapore Airlines, analysts say",
-   "source": "CNBC市场",
-   "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/04/delta-singapore-airlines-premium-threat.html",
-   "time": "12-04 04:14",
-   "summary": "Delta will return to Singapore in 2027 with a Seattle route that analysts say could challenge Singapore Airlines for premium travelers.",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
-   "source": "CNBC市场",
-   "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html",
-   "time": "12-04 06:50",
-   "summary": "President Prabowo Subianto said Indonesia has identified more than $200 billion in new rare earth reserves as it expands its mineral ambitions.",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "Moody's downgrades Nike on prolonged turnaround, weak cash flow",
-   "source": "CNBC市场",
-   "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html",
-   "time": "12-04 02:48",
-   "summary": "Moody's cut Nike's senior unsecured rating to A3 from A2 and kept its outlook negative, citing a prolonged turnaround and pressure in Greater China.",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
-   "source": "CNBC市场",
-   "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
-   "time": "12-03 21:37",
-   "summary": "At Tesla's annual shareholders meeting, Chair Robyn Denholm said the automaker hasn't come to terms with SpaceX on a deal.",
+   "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+   "time": "12-04 13:25",
+   "summary": "Trump said the pair discussed the economy and the labor market.",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -1347,148 +1211,12 @@
    "engine": "规则"
   },
   {
-   "title": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
+   "title": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
    "source": "CNBC市场",
    "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
-   "time": "12-03 23:08",
-   "summary": "YouTube will pay the Academy of Motion Picture Arts and Sciences a lower yearly average than what Disney currently pays for the awards show media rights.",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
-   "source": "CNBC市场",
-   "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html",
-   "time": "12-04 06:19",
-   "summary": "The leader of a Vietnamese streaming piracy ring was sentenced to 10 years in prison after taking in nearly $13 million in USDT, or Tether, for seven years.",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-   "source": "CNBC市场",
-   "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-   "time": "12-03 18:01",
-   "summary": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
+   "link": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html",
+   "time": "12-04 12:50",
+   "summary": "Russia has accused European governments of discussing plans to blockade and potentially annex Kaliningrad.",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -1551,12 +1279,556 @@
    "engine": "规则"
   },
   {
-   "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+   "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
    "source": "CNBC市场",
    "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
-   "time": "12-04 01:49",
-   "summary": "Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies, Nasdaq said.",
+   "link": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html",
+   "time": "12-04 06:57",
+   "summary": "U.S. soldiers who survived Iranian attacks described poor military defense and chaotic medical response, contrasting with the Army's claim it did all it could.",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
+   "source": "CNBC市场",
+   "lang": "en",
+   "link": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html",
+   "time": "12-04 06:50",
+   "summary": "President Prabowo Subianto said Indonesia has identified more than $200 billion in new rare earth reserves as it expands its mineral ambitions.",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "AI, quantum computing and encryption security explained",
+   "source": "CNBC市场",
+   "lang": "en",
+   "link": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
+   "time": "12-04 07:19",
+   "summary": "Cryptography, encryption, post-quantum cryptography — these are all terms you may have come across. Let's break down what's happened and what it all means.",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "Delta's Singapore return raises premium threat to Singapore Airlines, analysts say",
+   "source": "CNBC市场",
+   "lang": "en",
+   "link": "https://www.cnbc.com/2026/12/04/delta-singapore-airlines-premium-threat.html",
+   "time": "12-04 04:14",
+   "summary": "Delta will return to Singapore in 2027 with a Seattle route that analysts say could challenge Singapore Airlines for premium travelers.",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "UK Approves 16 Battery and Pumped Hydro Storage Projects",
+   "source": "OilPrice",
+   "lang": "en",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/UK-Approves-16-Battery-and-Pumped-Hydro-Storage-Projects.html",
+   "time": "12-04 21:30",
+   "summary": "The UK’s energy watchdog, Ofgem, and the UK government on Friday approved 16 battery and pumped hydro projects under a Long Duration Electricity Storage scheme aimed at boosting renewable energy supply when it is most needed.   The scheme will increase energy security as it would add capacity of 7.6",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "Oil Markets Torn Between Tanker Attacks and Record U.S. Production",
+   "source": "OilPrice",
+   "lang": "en",
+   "link": "https://oilprice.com/Energy/Energy-General/Oil-Markets-Torn-Between-Tanker-Attacks-and-Record-US-Production.html",
+   "time": "12-04 20:30",
+   "summary": "January WTI crude oil futures are higher for the week, but the market has given back much of its early gain. Reports of tanker attacks near the Strait of Hormuz brought buyers back, while rising U.S. inventories and record production gave sellers a reason to press on Thursday. At 23:44 GMT Thursday,",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "Saudi Arabia’s Oil Infrastructure Faces a Growing Houthi Threat",
+   "source": "OilPrice",
+   "lang": "en",
+   "link": "https://oilprice.com/Energy/Energy-General/Saudi-Arabias-Oil-Infrastructure-Faces-a-Growing-Houthi-Threat.html",
+   "time": "12-04 20:30",
+   "summary": "Politics, Geopolitics & Conflict Saudi Arabia is shooting down most of what the Houthis fire and still cannot protect its oil infrastructure. Two Houthi strikes got through at Ras Tanura, the kingdom's largest refinery, one hitting the refinery and one the export terminal. A projectile hit the Red S",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "Winter Threatens to Sever Iran’s Caspian Lifeline",
+   "source": "OilPrice",
+   "lang": "en",
+   "link": "https://oilprice.com/Energy/Energy-General/Winter-Threatens-to-Sever-Irans-Caspian-Lifeline.html",
+   "time": "12-04 20:30",
+   "summary": "The Caspian is now the only sea route left for Iran-Russia trade, and winter is about to cut that in half when ice closes in on Astrakhan and Olya, Russia's two Volga ports, from December to the end of April. Caspian shipping usually plunges 60%-70% over the season, and the Caspian now carries nearl",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "Macquarie Sees 3 Million Bpd Global Oil Surplus in 2027",
+   "source": "OilPrice",
+   "lang": "en",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Macquarie-Sees-3-Million-Bpd-Global-Oil-Surplus-in-2027.html",
+   "time": "12-04 20:30",
+   "summary": "Global oil supply could outstrip demand by some 3 million barrels per day (bpd) next year, Macquarie Group said, joining other banks and analysts in forecasting a considerable glut in 2027.    The higher supply will push oil prices lower, according to Macquarie, which now sees Brent Crude prices ave",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -2299,284 +2571,12 @@
    "engine": "规则"
   },
   {
-   "title": "Renewables Really Do Lower Electricity Prices. The Bill Is Hiding It",
-   "source": "OilPrice",
+   "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+   "source": "欧洲央行",
    "lang": "en",
-   "link": "https://oilprice.com/Alternative-Energy/Solar-Energy/Renewables-Really-Do-Lower-Electricity-Prices-The-Bill-Is-Hiding-It.html",
-   "time": "12-04 04:00",
-   "summary": "For years, the debate over renewable electricity costs has been trapped between two sets of numbers. Supporters point to the spectacular decline in the cost of solar panels and wind turbines. Critics point to electricity bills, grid expansion, subsidies, balancing costs and the growing number of hou",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.35,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "Trump Expands U.S. Influence in the Caucasus With Landmark Deals",
-   "source": "OilPrice",
-   "lang": "en",
-   "link": "https://oilprice.com/Geopolitics/Asia/Trump-Expands-US-Influence-in-the-Caucasus-With-Landmark-Deals.html",
-   "time": "12-04 03:00",
-   "summary": "The United States has taken significant steps in recent days to bolster its strategic presence in the Caucasus, signing agreements with Azerbaijan providing for enhanced security and economic cooperation, while also finalizing the structure of the entity that will build the TRIPP trade corridor in A",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "Dangote Eyes Third Megarefinery as European Refiners Retreat",
-   "source": "OilPrice",
-   "lang": "en",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Eyes-Third-Megarefinery-as-European-Refiners-Retreat.html",
-   "time": "12-04 02:31",
-   "summary": "Nigeria’s Dangote Group is exploring plans to build a 700,000-barrel-per-day (bpd) oil refinery and petrochemicals complex in Egypt, accelerating its expansion across Africa just days after completing the continent’s largest-ever initial public offering. The Nigerian conglomerate is in preliminary d",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "Czech Refiner Takes Its Tax Battle to Brussels",
-   "source": "OilPrice",
-   "lang": "en",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/Czech-Refiner-Takes-Its-Tax-Battle-to-Brussels.html",
-   "time": "12-04 02:30",
-   "summary": "The Czech Republic’s only oil refiner has taken its windfall tax fight to Brussels, arguing that a proposed levy would leave it paying millions while foreign competitors selling fuel in the same market get off without paying a crown. Orlen Unipetrol, owned by Poland’s Orlen, said Thursday it has ask",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.35,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "Energy Industry Faces a Costly Encryption Reset After NSA's AI Warning",
-   "source": "OilPrice",
-   "lang": "en",
-   "link": "https://oilprice.com/Energy/Energy-General/Energy-Industry-Faces-a-Costly-Encryption-Reset-After-NSAs-AI-Warning.html",
-   "time": "12-04 02:00",
-   "summary": "Eight of the biggest names in technology signed a joint statement on Wednesday backing a U.S. push to move encryption onto new standards, and none of them has said what set it off. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed U.S. government guidance urging organ",
+   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+   "time": "12-04 21:00",
+   "summary": "",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -3047,6 +3047,1386 @@
    "engine": "规则"
   },
   {
+   "title": "2026年中国电子竞技产业报告在北京发布",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10743073.shtml",
+   "time": "12-04 22:12",
+   "summary": "中新网北京12月4日电 (陈昊星)由中国音像与数字出版协会主办，中国音像与数字出版协会电子竞技工作委员会、中国音像与数字出版协会电竞产业研究专家委员会承办的2026年度中国电竞产业年会大会于12月4日在北京市石景山区举办。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "中国自然资源部：持续推动人工智能更好服务资源安全保障",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10743069.shtml",
+   "time": "12-04 22:09",
+   "summary": "中新社北京12月4日电 (记者 阮煜琳)中国自然资源部科技发展司司长冯文利4日在北京举行的新闻发布会上表示，将持续推动人工智能(AI)更好服务资源安全保障、要素合理配置、生态保护修复和灾害风险防范，培育自然资源新质生产力。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "金观平：“波澜不惊”凸显能源安全底气",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10743070.shtml",
+   "time": "12-04 21:52",
+   "summary": "自今年2月底中东地缘冲突升级、霍尔木兹海峡航运受阻以来，国际能源供应链遭遇巨大冲击。全球超四分之一海运原油、约两成液化天然气的流通受阻，国际油价单日振幅一度超过40%。在此背景下，我国油气市场愈显“波澜不惊”，供应持续稳定，价格温和可控，有效保障了居民生活和工农业生产用能。",
+   "gold": {
+    "dir": 1,
+    "score": 58.0,
+    "strength": "中",
+    "label": "利多",
+    "drivers": [
+     "避险溢价"
+    ],
+    "chain": "风险事件 → 避险资金流入黄金 → 金价↑",
+    "reverse_risk": "",
+    "main_force": "主力偏多",
+    "radar": {
+     "level": "A",
+     "bomb": false,
+     "long_pct": 79.0,
+     "short_pct": 21.0,
+     "strength": "中",
+     "drivers": [
+      "避险溢价"
+     ],
+     "text": "A级异动 · 多79.0% / 空21.0%"
+    }
+   },
+   "oil": {
+    "dir": 1,
+    "score": 58.0,
+    "strength": "中",
+    "label": "利多",
+    "drivers": [
+     "产区风险",
+     "运输中断"
+    ],
+    "chain": "物流受阻 → 实际可交付量↓ → 油价↑",
+    "reverse_risk": "",
+    "main_force": "主力偏多",
+    "radar": {
+     "level": "A",
+     "bomb": false,
+     "long_pct": 79.0,
+     "short_pct": 21.0,
+     "strength": "中",
+     "drivers": [
+      "产区风险",
+      "运输中断"
+     ],
+     "text": "A级异动 · 多79.0% / 空21.0%"
+    }
+   },
+   "fx": {
+    "dir": 1,
+    "score": 39.0,
+    "strength": "中",
+    "label": "利多",
+    "drivers": [
+     "美元避险"
+    ],
+    "chain": "风险厌恶 → 美元融资需求与避险流入 → 美元指数↑",
+    "reverse_risk": "",
+    "main_force": "主力偏多",
+    "radar": {
+     "level": "A",
+     "bomb": false,
+     "long_pct": 69.5,
+     "short_pct": 30.5,
+     "strength": "中",
+     "drivers": [
+      "美元避险"
+     ],
+     "text": "A级异动 · 多69.5% / 空30.5%"
+    }
+   },
+   "confidence": 0.95,
+   "hits": [
+    "避险溢价"
+   ],
+   "engine": "规则"
+  },
+  {
+   "title": "第四届岳商大会开幕 发布12个“迎回建”标志性项目",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10743055.shtml",
+   "time": "12-04 21:37",
+   "summary": "中新网岳阳12月4日电 (冯军)第四届岳商大会4日在湖南岳阳开幕。大会宣读了民营经济高质量发展表彰通报，表彰先进集体50个、先进个人99名；发布第三批14位“岳阳企业家绿卡”名单和2024—2026年12个“迎老乡、回故乡、建家乡”标志性项目，涵盖跨境电商、重卡换电、医疗器械、高空风能发电装备等领域。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "今年前10月我国服务贸易保持较快增长",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10743058.shtml",
+   "time": "12-04 21:36",
+   "summary": "商务部数据显示，今年前10个月我国服务贸易保持较快增长。其中知识密集型服务出口表现突出，占服务出口总额超五成。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "青海“十五五”强化盐湖知识产权布局 赋能世界级盐湖产业基地建设",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10743043.shtml",
+   "time": "12-04 21:29",
+   "summary": "中新网西宁12月4日电(祁增蓓)在4日召开的青海省“开局起步‘十五五’”主题系列新闻发布会知识产权保护和运用专场上，中国科学院青海盐湖研究所党委委员、副所长冯海涛表示，“十五五”期间，青海将通过全链条知识产权布局，助力世界级盐湖产业基地建设，推动钾、锂等国家战略资源开发向高端化、智能化、绿色化迈进。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "中国建筑业加速绿色出海 海南开辟新“出海口”",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10743028.shtml",
+   "time": "12-04 21:09",
+   "summary": "中新社海口12月4日电 (记者 王子谦)全球基建市场绿色低碳转型浪潮涌动，中国建筑业出海正迎来新变局。4日在海口举办的第一届海南绿色低碳发展论坛上，建筑业如何高质量绿色出海为业界所热议。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "湖南工艺设计“链”上未来产业 200余项创新设计成果展示",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10743030.shtml",
+   "time": "12-04 21:09",
+   "summary": "中新网长沙12月4日电 (付敬懿)穿越者1号亚轨道载人飞船模型、节点式人智协同的未来概念载具、飞行汽车、太空旅行舱......工艺设计如何参与定义未来产业？12月4日，湖南创新设计展亮相2026国际工业设计博览会，探讨产业未来发展的可能。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "海南自贸港打通“新三样”货物海运通道",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10743025.shtml",
+   "time": "12-04 21:01",
+   "summary": "中新网海南洋浦12月4日电 (符泽 储秀泽)海南洋浦国际集装箱码头4日迎来首批船载集装箱式锂离子电池储能系统，标志着海南自贸港打通“新三样”高附加值货物海运通道。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "北京中关村2025年营业收入突破10万亿元",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10743022.shtml",
+   "time": "12-04 21:00",
+   "summary": "中新社北京12月4日电 (记者 陈杭)位于北京的中关村国家自主创新示范区(下称“中关村”)是中国第一个国家级高新区、国家自主创新示范区。2025年中关村营业收入突破10万亿元(人民币，下同)，贡献了全部国家高新区营收的18.6%。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "【好评中国】在市井烟火升腾中读懂消费引擎的时代力量",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10743020.shtml",
+   "time": "12-04 20:53",
+   "summary": "消费一头连着宏观经济大盘，一头连着千家万户烟火，是拉动经济增长的主引擎。观察当前消费，有一个直观场景：逛商场，服装、家电等门店客流偏少，热门餐饮、数码产品体验店却排起长队，人气火热。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "中国电网迎公平开放监管新规",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10743017.shtml",
+   "time": "12-04 20:51",
+   "summary": "中新社北京12月4日电 (记者 王梦瑶)中国国家发改委、国家能源局4日对外公布《电网公平开放监管办法》(下称：监管办法)，意味着电网公平开放监管步入“硬约束”时代。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "2026国际工业设计博览会在湖南长沙开幕",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10743013.shtml",
+   "time": "12-04 20:49",
+   "summary": "中新网长沙12月4日电 (付敬懿)以“设计聚智，新质筑能”为主题的2026国际工业设计博览会4日在湖南长沙开幕，300多家境内外优秀企业参展，集中展示全球工业设计领域最新发展成果，呈现国际工业设计发展前沿趋势。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "东西部协作电商大集在津启幕 甘肃武威特色农产品集中亮相",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10743012.shtml",
+   "time": "12-04 20:49",
+   "summary": "中新网天津12月4日电 (孙翼飞)4日，“天马故里 武味入津”东西部协作消费帮扶电商大集第一期在天津市蓟州区鼓楼广场启幕。活动集展示展销、直播带货、品鉴推介、产销对接于一体，为甘肃省武威市特色农产品搭建起走进天津、辐射京津冀的直通桥梁。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "郑州传感产业向“新”而行 链接人工智能新赛道",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10743007.shtml",
+   "time": "12-04 20:49",
+   "summary": "中新网郑州12月4日电 (记者 韩章云 范晓恒)一平方厘米的方寸之间，密密麻麻排布上百个传感触点，即使一根羽毛轻轻拂过，这层“电子皮肤”也能精准捕捉到这种微弱力道。近日，记者在位于河南郑州高新区的汉威科技集团股份有限公司(以下简称汉威科技集团)展馆看到，一枚小小的传感器，让机器人有了“触觉”。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "重庆何以初步构建起空天信息全产业链条？",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742996.shtml",
+   "time": "12-04 20:46",
+   "summary": "中新网重庆12月4日电 (记者 刘贤)空天信息产业国际生态大会4日在重庆开幕。记者从会上获悉，当前，重庆空天信息产业已初步构建起涵盖原材料、核心零部件及模组、卫星及低空飞行器终端制造、地面基础设施、系统集成及运营服务的全产业链条，集聚企业350余家。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "广州海关签发关区首份《未再加工证明》",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742994.shtml",
+   "time": "12-04 20:27",
+   "summary": "中新网广州12月4日电 (许青青 关悦)国际转口贸易再添“省钱利器”。据广州海关4日介绍，广州海关所属南沙海关3日签发了广州海关关区首份《未再加工证明》，证明一批原产自越南的袜子，在广州南沙综合保税区(下称“南沙综保区”)存储期间未进行二次加工，经广州南沙口岸中转至马来西亚。凭借该证明及相应的优惠原产地证据资料，该批货物在目的国进口时可申请享受相应的优惠关税税率。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 1,
+    "score": 50.0,
+    "strength": "中",
+    "label": "利多",
+    "drivers": [
+     "贸易政策"
+    ],
+    "chain": "关税推升进口价格+避险 → 短线美元偏强，但中期扰动增长，方向不稳定",
+    "reverse_risk": "",
+    "main_force": "主力偏多",
+    "radar": {
+     "level": "A",
+     "bomb": false,
+     "long_pct": 75.0,
+     "short_pct": 25.0,
+     "strength": "中",
+     "drivers": [
+      "贸易政策"
+     ],
+     "text": "A级异动 · 多75.0% / 空25.0%"
+    }
+   },
+   "confidence": 0.65,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "甘肃320余种农产品实现出海",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742989.shtml",
+   "time": "12-04 20:26",
+   "summary": "中新社兰州12月4日电 (记者 冯志军)记者4日从兰州海关获悉，甘肃农产品出口品类已达320余种，覆盖“牛羊菜果薯药粮种”八大特色产业，水果制品、种子种苗、中药材、畜禽产品等多元并进。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "海外旅行商新疆逐雪盼深化合作",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742993.shtml",
+   "time": "12-04 20:19",
+   "summary": "中新社乌鲁木齐12月4日电 (记者 苟继鹏)2026-2027新疆冰雪主题海外推广活动4日在乌鲁木齐市举行，来自澳大利亚、新西兰、加拿大的30多名旅行商代表走进新疆，考察冰雪文旅资源。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "甘肃规模最大TIR卡班在兰州新区首发 拓丝路陆路通道",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742986.shtml",
+   "time": "12-04 20:16",
+   "summary": "中新社兰州12月4日电 (记者 闫姣)兰州新区综合保税区卡班(TIR)运营中心首发仪式4日举行。首批货值1000余万元(人民币，下同)的货物搭乘数十辆国际公路运输货车启程发往中亚，这也是甘肃省迄今为止单次集结规模最大的跨境公路卡班。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
    "title": "2026 CVCA年会暨PE/VC高峰论坛在北京举办",
    "source": "中新网财经",
    "lang": "zh",
@@ -3115,12 +4495,12 @@
    "engine": "规则"
   },
   {
-   "title": "吉林发力“人工智能+” 2030年产业规模欲达千亿元",
-   "source": "中新网财经",
+   "title": "“我的铁路风景”主题宣传“家国季”活动圆满结束",
+   "source": "央视要闻",
    "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742965.shtml",
-   "time": "12-04 19:53",
-   "summary": "中新网长春12月4日电 (高龙安 金乔)吉林省发展和改革委员会副主任易环宇4日在长春表示，吉林省正在推动人工智能全方位赋能千行百业，到2030年，欲实现在用算力规模60000P(FP16)、垂直领域大模型30个、典型应用场景100个、人工智能产业规模1000亿元。",
+   "link": "https://news.cctv.com/2026/12/04/ARTINlWL5LnbptIF6lcYPpui261204.shtml",
+   "time": "12-04 21:22",
+   "summary": "11月30日，由中宣部文明创建局、中央网信办网络传播局、广电总局宣传司、文化和旅游部资源开发司、中国文联国内联络部、中国作协创作联络部、中国国家铁路集团有限公司党组宣传部联合举办的“我的铁路风景”主题宣传“家国季”活动圆满结束。活动自9月24日启动，共征集原创作品32万余个，遴选展示2.2万余个，取得了良好的传播效果。",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -3183,1168 +4563,12 @@
    "engine": "规则"
   },
   {
-   "title": "国内海拔最高特高压带电作业在川完成",
-   "source": "中新网财经",
+   "title": "焦点访谈｜从“执行得了”到“执行得好” 宪法精神在司法实践中丰富发展",
+   "source": "央视要闻",
    "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742958.shtml",
-   "time": "12-04 19:51",
-   "summary": "中新网成都12月4日电(刘忠俊 高珩瑞 李晨萌)国网四川省电力公司4日发布消息，在四川省甘孜藏族自治州康定市雅拉乡的高山上，国网四川送变电公司已顺利完成川渝1000千伏特高压交流工程甘天Ⅰ线带电消缺作业。这是国内首次在海拔3000米以上完成1000千伏特高压交流等电位带电作业，也是目前国内海拔最高的一次。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "中国物流业景气指数连续7个月保持在扩张区间",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742960.shtml",
-   "time": "12-04 19:51",
-   "summary": "中新社北京12月4日电 (记者 阮煜琳)中国物流与采购联合会4日发布数据显示，2026年11月份中国物流业景气指数为50.9%，较上月回落0.3个百分点，连续7个月保持在扩张区间。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "证监会就证券市场内幕交易案行政处罚实施规则公开征求意见",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742957.shtml",
-   "time": "12-04 19:39",
-   "summary": "中新网北京12月4日电 (记者 陈康亮)据中国证监会4日消息，证监会起草了《证券市场内幕交易案件行政处罚实施规则(征求意见稿)》(下称《规则》)，现向社会公开征求意见。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "证监会就利用未公开信息交易案行政处罚实施规则公开征求意见",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742956.shtml",
-   "time": "12-04 19:38",
-   "summary": "中新网北京12月4日电 (记者 陈康亮)据中国证监会4日消息，证监会起草了《利用未公开信息交易案件行政处罚实施规则(征求意见稿)》(下称《规则》)，现向社会公开征求意见。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "河北石家庄多元演艺形态带火冬日夜经济",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742951.shtml",
-   "time": "12-04 19:35",
-   "summary": "中新社石家庄12月4日电 (王夏菲)冬日傍晚六点半，河北石家庄文化艺术园区“织音1953”的南大门亮起灯光。“门卫”摇着铃铛出现，游客陆续汇聚，队伍顺着园区道路向内延伸，参与其中的人化身“时光歌谣”沉浸式演绎里的“工友”。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "侨智聚力破卡点 福州市集中签约10个科技“揭榜挂帅”项目",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742950.shtml",
-   "time": "12-04 19:27",
-   "summary": "中新网福州12月4日电 (记者 闫旭)福州市2026年科技重大“揭榜挂帅”项目集中签约仪式3日在第四届中国侨智发展大会开幕式上举行，10个技术攻关项目登台签约。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "中国空天信息产业加速迈向规模化应用 中外嘉宾论道产业发展新方向",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742927.shtml",
-   "time": "12-04 18:34",
-   "summary": "中新网重庆12月4日电 (记者 刘相琳)空天信息产业国际生态大会3日至4日在重庆举行。会议期间，来自国内外的专家学者及业内人士，围绕空天信息产业的发展大势、技术前沿与创新路径展开交流讨论。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "中国两部门发文划定涉企收费违法红线",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742920.shtml",
-   "time": "12-04 18:26",
-   "summary": "中新社北京12月4日电 (记者 刘亮)记者4日获悉，中国国家市场监督管理总局、财政部近日联合印发《涉企收费违法行为处理办法》(下称：办法)。这是中国首部系统规制涉企收费违法行为的部门规章，明确了涉企收费违法红线，标志着涉企收费治理从专项整治向常态化长效监管的重大转变。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "“先鉴定后发货”规范珠宝玉石线上消费，抖音电商质检中心服务升级",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742919.shtml",
-   "time": "12-04 18:24",
-   "summary": "消费者下单后，商品先送到质检中心，检测合格才出证发货——抖音电商在珠宝玉石品类推行的“先鉴后发”，把质量校验环节前移到了发货之前。据12月3日，在广州举行的抖音电商质检中心开放日消息，该平台质检中心日均质检约28万单；今年以来，累计拦截不合格商品超过百万单。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "金锣火腿肠被指食用时发现已发霉，监管部门介入调查",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742918.shtml",
-   "time": "12-04 18:19",
-   "summary": "中新网北京12月4日电(李雅祺)据《都市现场》12月3日报道，江西南昌一名消费者日前在某超市购买金锣火腿肠，食用时发现半截火腿肠已经大面积发霉。金锣南昌区域负责人付经理称，如果消费者身体不适，需要三甲医院出具书面证明，证实不适系食用该火腿肠所致，公司才会承担相应责任。后经市场监管部门现场协调，金锣厂家与消费者方女士达成调解协议，赔付800元。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "保险业探索“人机协同”服务模式",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742916.shtml",
-   "time": "12-04 18:15",
-   "summary": "中新网北京12月4日电 (陶思阅)12月3日，保险行业智能体“知客”及家庭风险管理专家人才培养计划在北京发布，保险行业专家、高校学者等参加发布会并讨论推动保险垂直领域内“AI与人协同服务”模式创新方法。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "2026深圳全球招商大会洽谈金额超7000亿元",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742892.shtml",
-   "time": "12-04 18:10",
-   "summary": "中新社深圳12月4日电 (记者 索有为)以“开放汇全球 创新共繁荣”为主题的2026深圳全球招商大会4日在深圳国际交流中心举行。大会洽谈项目超330个、涉及投资额超7000亿元人民币。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "500余家产业链主体山西太原共探中药供应链协同发展新路径",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742894.shtml",
-   "time": "12-04 18:10",
-   "summary": "中新网太原12月4日电 (记者 杨静 范丽芳)2026中药供应链博览会4日在山西太原启幕。展会以“政策驱动·标准引领·全链协同·产业升级”为主题，汇聚国医大师、中医药专家、中药龙头企业及产业链配套企业负责人，以及多国驻华使节、境外机构代表、海外采购商等。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "三亚为企业全生命周期护航 推动重大产业项目加速落地",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742889.shtml",
-   "time": "12-04 17:58",
-   "summary": "中新网三亚12月4日电 (张月和)三亚市人民政府副秘书长谢贻发3日表示，三亚把重大产业项目作为推动经济高质量发展的重要支撑，以企业全生命周期护航行动为总牵引，构建起项目从签约、落地、建设到投产的全过程高效衔接、闭环管理机制。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "复旦大学等探索构建从实验室到全球市场资本矩阵",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742882.shtml",
-   "time": "12-04 17:43",
-   "summary": "中新网上海12月4日电 (记者 陈静)以“开放、融合、共生”为主题的2026年复旦科创大会(下称：大会)3日在沪举行。复旦科创海外投资基金当日正式成立。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "强制性国家标准《城镇燃气经营安全重大隐患判定准则》发布",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742876.shtml",
-   "time": "12-04 17:41",
-   "summary": "中新网北京12月4日电 (记者 刘文文)近日，由住房城乡建设部组织编制、国家标准化管理委员会批准的强制性国家标准《城镇燃气经营安全重大隐患判定准则》(GB 48763-2026)正式发布。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "人民币对美元中间价报6.7050 创四年多新高",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742864.shtml",
-   "time": "12-04 17:05",
-   "summary": "中新社北京12月4日电 (陶思阅)中国央行授权中国外汇交易中心12月4日公布，当日银行间外汇市场人民币汇率中间价为1美元对人民币6.7050元，升至2022年7月11日以来最高点。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "全球媒体聚焦｜外媒和机构积极评价中国经济韧性与机遇",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742843.shtml",
-   "time": "12-04 17:04",
-   "summary": "近日，多国媒体与国际金融机构纷纷发文，高度评价中国经济的强劲韧性与高质量发展成效。文章普遍认为，中国在科技创新、产业升级及高水平对外开放方面持续发力，不仅为自身发展注入内生动力，也为全球经济稳定与多边合作带来确定性机遇。",
+   "link": "https://news.cctv.com/2026/12/04/ARTI85WPyVOT2e05T6AzxD5j261204.shtml",
+   "time": "12-04 21:20",
+   "summary": "一份判决书盖上法院的印章，纸面上的权利能不能变成现实，靠的就是司法执行的“最后一公里”。",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -4407,12 +4631,896 @@
    "engine": "规则"
   },
   {
-   "title": "中小银行掀大额存单发行潮 行业竞争格局生变",
-   "source": "中新网财经",
+   "title": "网聚文明 辽韵焕新——辽宁网络文明建设的鲜活实践",
+   "source": "央视要闻",
    "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742854.shtml",
-   "time": "12-04 16:56",
-   "summary": "每经记者｜涂颖浩",
+   "link": "https://news.cctv.com/2026/12/04/ARTICfYziLq6dqo91n76BLn6261204.shtml",
+   "time": "12-04 21:16",
+   "summary": "从一场场“破圈”传播的模范故事，到一次次刷屏网络的凡人善举，再到一项项既有力度又有温度的治理行动，网络文明早已走出文件概念，融入这片黑土地的日常。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "烟火入名录 滋味连世界（记者手记）",
+   "source": "央视要闻",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/04/ARTIP1ReJR5NJeHmTV7xh79n261204.shtml",
+   "time": "12-04 21:13",
+   "summary": "12月1日15时24分，在福建厦门召开的联合国教科文组织保护非物质文化遗产政府间委员会第21届常会上，中国申报的“中餐——中国人关于食物烹饪及享用的知识和实践”顺利通过评审，正式列入人类非物质文化遗产代表作名录。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "143条，刻进岁月山河！",
+   "source": "央视要闻",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/04/ARTIR403a5gZhvQodzR2tzyS261204.shtml",
+   "time": "12-04 21:11",
+   "summary": "1982年12月4日，第五届全国人民代表大会第五次会议通过了现行的《中华人民共和国宪法》。44年的发展历程证明，现行宪法是推动国家发展进步、人民创造幸福生活、中华民族实现伟大复兴的根本法治保证。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "新疆克孜勒苏州乌恰县发生3.1级地震，震源深度17千米",
+   "source": "央视要闻",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/04/ARTIJ0XX88wTUWJsBDVietCG261204.shtml",
+   "time": "12-04 21:08",
+   "summary": "中国地震台网正式测定：12月04日20时56分在新疆克孜勒苏州乌恰县（北纬39.71度，东经74.00度）发生3.1级地震，震源深度17千米。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "【文化中国行】至味是中餐",
+   "source": "央视要闻",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/04/ARTIuZLOLvLo73Ic2uQizK60261204.shtml",
+   "time": "12-04 20:40",
+   "summary": "中餐，不只是舌尖上的滋味，更蕴藏着中华民族的生活智慧与文化密码。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "各地各部门举办国家宪法日系列宣传教育活动",
+   "source": "央视要闻",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/04/ARTItWFLGddHRVEW9k6oCApA261204.shtml",
+   "time": "12-04 20:40",
+   "summary": "2026年12月4日是第十三个国家宪法日。连日来，各地各部门开展多种形式的宪法宣传教育活动，普及宪法法律知识。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "【赓续长征精神 奋进复兴征程】陕西：深耕红色沃土 走好新的长征路",
+   "source": "央视要闻",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/04/ARTIdUBxiHcjlSPWIfkTQP6l261204.shtml",
+   "time": "12-04 20:40",
+   "summary": "陕西是红军长征的落脚点，长征胜利之后，中国革命在这里开启新的篇章。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "织密全域物流网 让生活更便捷",
+   "source": "央视要闻",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/04/ARTIweL0OdXDXMH1VZ9sXIwv261204.shtml",
+   "time": "12-04 20:40",
+   "summary": "四通八达的物流网，串起城乡、连通全球。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "11月份中国物流业景气指数继续保持扩张",
+   "source": "央视要闻",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/04/ARTI0mS88rC9EZPAp3hRzDzy261204.shtml",
+   "time": "12-04 20:39",
+   "summary": "中国物流与采购联合会12月4日发布，11月份中国物流业景气指数为50.9%，连续7个月保持在扩张区间。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "宪法浸润、平安志愿、藏蓝守护 北京警方“平安有我”主题宣传走进校园",
+   "source": "央视要闻",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/04/ARTIOUxCIvo6aEfzguVbfiPR261204.shtml",
+   "time": "12-04 20:39",
+   "summary": "在国家宪法日、国际志愿者日来临之际，为深入弘扬宪法精神，传播志愿服务精神，普及安全知识，在公安部新闻宣传局指导下，北京市公安局联合中国少年儿童新闻出版总社等单位，走进北京景山学校京西实验学校，开展“宪法浸润、平安志愿、藏蓝守护——平安有我”进校园主题宣传活动，为广大青少年送上一堂兼具温度、深度、趣味的法治公开课。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "微视频｜“这就是好样的！” 致敬法治“燃灯者”",
+   "source": "央视要闻",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/04/ARTIDXgzRq03DFqro96nCkhm261204.shtml",
+   "time": "12-04 20:35",
+   "summary": "”是赞许，更是嘱托，激励一代代政法人躬身作答。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "关注秸秆利用丨“秸”尽其用，如何让农民更受益",
+   "source": "央视要闻",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/04/ARTIPNKhS19NlJULmh8W5Vwf261204.shtml",
+   "time": "12-04 20:18",
+   "summary": "今年中央一号文件提出，“提升秸秆综合利用能力”。与2025年的“支持秸秆综合利用”相比，这一变化折射出治理理念的再度升级。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "五味调和，中餐里的中国世界观",
+   "source": "央视要闻",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/04/ARTIwvsTAJa1R1EuByESm7sW261204.shtml",
+   "time": "12-04 20:15",
+   "summary": "12月1日，“中餐——中国人关于食物烹饪及享用的知识和实践”成功申遗。所谓“五味调和”，即酸、甜、苦、辣、咸在比例、次序与火候中各显其性，又相融相生、彼此成就。一个“五”字，囊括人与自然，串联起中餐千年烟火，承载着中国人兼容万物、周全平衡，执中而行的思维方式。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "守护万物共生的雨林秘境（美丽中国行·探访海南热带雨林国家公园）",
+   "source": "央视要闻",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/04/ARTI3ZVZswIzRKaYaCYKTo1e261204.shtml",
+   "time": "12-04 20:08",
+   "summary": "海南长臂猿、海南坡鹿、海南孔雀雉、坡垒、美花兰、陆均松……万千珍稀物种，在热带雨林里生息繁衍。清晨，海南热带雨林国家公园霸王岭片区，高亢的猿鸣穿透层层林冠，几公里外都能听见。",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -8691,348 +9799,8 @@
    "engine": "规则"
   },
   {
-   "title": "翻开医疗“大账本” 读懂这张越织越密、层层托底医疗保障网如何守护百姓健康",
-   "source": "央视要闻",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/04/ARTI2lyjXuS5VmsyRqkFyg8j261204.shtml",
-   "time": "12-04 10:35",
-   "summary": "医疗保障是民生底盘的重要一环。2026年，城乡居民医保人均财政补助继续提高，新版医保目录落地，医疗保障机制持续发力。各地不断推动分级诊疗、医联体建设，统筹医保报销政策优化，让慢病患者就近就医、大病患者减负无忧，把健康保障红利送到群众身边。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "“绣”出自强增收路、“橙”意满满助残 打造残疾人创业就业鲜活样板",
-   "source": "央视要闻",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/04/ARTIkFOGpjinto3xGFWcsbaQ261204.shtml",
-   "time": "12-04 10:35",
-   "summary": "近年来，各地积极探索多元化助残就业路径，从非遗传承到烘焙手作，越来越多的残疾人通过技能培训掌握一技之长，在社会的关爱与支持下走出家门、融入社会，用勤劳的双手闯出一条自立自强之路。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.35,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "观察解读·着眼未来，基础教育将有哪些变化？↓",
-   "source": "央视要闻",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/04/ARTI3qwXmMG8JeO6uhhmm6wY261204.shtml",
-   "time": "12-04 10:34",
-   "summary": "12月2日，中共中央办公厅、国务院办公厅发布《关于深入推进基础教育高质量发展的意见》（以下简称《意见》），立足2035年建成教育强国，系统回答了新时代基础教育“办什么、怎么办、为谁办”的问题。基础教育，包括学前教育、小学教育、初中教育和普通高中教育四个学段。着眼未来，基础教育将发生哪些变化？",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "平等共享温暖同行 特殊儿童青少年就学机会大幅增加",
-   "source": "央视要闻",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/04/ARTIFpsJO2UxaMDmSi36FY7N261204.shtml",
-   "time": "12-04 10:34",
-   "summary": "2026年12月3日是第35个国际残疾人日。记者从教育部获悉，近年来，我国特殊教育不断完善政策机制、强化资源保障、提升育人质量，保障残疾儿童青少年平等享有受教育权利。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "本月将有4次冷空气！在这些时间→",
-   "source": "央视要闻",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/04/ARTI5TEaFNFW83PpX8zasif2261204.shtml",
-   "time": "12-04 10:20",
-   "summary": "国家气候中心副主任高荣3日在中国气象局召开的新闻发布会上介绍，最新监测显示，赤道中东太平洋海温仍在高位波动，厄尔尼诺事件处于峰值期。11月厄尔尼诺海温指数约为3.3℃，预计12月持续处于峰值状态。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
    "title": "菲律宾副总统莎拉·杜特尔特首次出席弹劾审理",
-   "source": "央视要闻",
+   "source": "央视国际",
    "lang": "zh",
    "link": "https://news.cctv.com/2026/12/04/ARTISAfty3PF257EVfPHbYCW261204.shtml",
    "time": "12-04 10:18",
@@ -9099,76 +9867,8 @@
    "engine": "规则"
   },
   {
-   "title": "教育部：我国基础教育总体达到世界高收入国家平均水平",
-   "source": "央视要闻",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/04/ARTIm3qrdopeilyoZhmmd48E261204.shtml",
-   "time": "12-04 10:17",
-   "summary": "今天（4日），教育部召开新闻发布会，教育部副总督学、基础教育司司长田祖荫介绍，目前我国有中小学幼儿园43万所、在校生2.2亿人、教师1577万人，在党中央坚强领导和各地、各部门、社会各界共同努力下，我国已建成世界上规模最大且有质量的基础教育体系，中国特色社会主义教育底色更加鲜明，总体达到世界高收入国家平均水平。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
    "title": "俄外长：网传的英法领导人通话记录“是真实的”",
-   "source": "央视要闻",
+   "source": "央视国际",
    "lang": "zh",
    "link": "https://news.cctv.com/2026/12/04/ARTIwtyLCGAQOxMGYJUmKBEv261204.shtml",
    "time": "12-04 10:07",
@@ -9235,144 +9935,8 @@
    "engine": "规则"
   },
   {
-   "title": "国务院安委会印发《国家消防工作“十五五”规划》",
-   "source": "央视要闻",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/04/ARTIttH3Aqgcpg8QfhocpZl4261204.shtml",
-   "time": "12-04 10:06",
-   "summary": "近期，国务院安全生产委员会印发《国家消防工作“十五五”规划》（以下简称《规划》），对“十五五”时期消防事业高质量发展的总体要求、重点任务、政策措施等作出全面安排，持续提升全社会抗御火灾能力和综合应急救援水平。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.35,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "【2026打卡中国】“中餐”申遗成功后 海外博主品味如皋早茶 读懂舌尖上的中国智慧",
-   "source": "央视要闻",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/04/ARTI2bIrTxjig2OLVsvkqGRs261204.shtml",
-   "time": "12-04 10:03",
-   "summary": "近日，恰逢“中餐”申遗成功，来自白俄罗斯的网红博主沉浸式体验独具地方特色的如皋早茶，在氤氲烟火间感受中华饮食文化的独特韵味。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
    "title": "当中国味道融入秘鲁日常",
-   "source": "央视要闻",
+   "source": "央视国际",
    "lang": "zh",
    "link": "https://news.cctv.com/2026/12/04/ARTIQfk8WcdN9fwug2YFw0E4261204.shtml",
    "time": "12-04 10:02",
@@ -9439,76 +10003,8 @@
    "engine": "规则"
   },
   {
-   "title": "黑山汉学家：“中餐”申遗成功提供人类学研究新视角",
-   "source": "央视要闻",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/04/ARTI5R5hCPoQBmRwrNjC2GTV261204.shtml",
-   "time": "12-04 10:00",
-   "summary": "黑山汉学发展委员会主席、汉学家耶莱娜·斯捷普切维奇日前接受新华社记者采访时表示，“中餐”申遗成功体现了国际社会对中国饮食文化及其蕴含丰富文化价值的认可，也为国际人类学研究提供了新视角。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.35,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
    "title": "全球瞭望｜卢旺达媒体：中国发展实践为世界提供有益启示",
-   "source": "央视要闻",
+   "source": "央视国际",
    "lang": "zh",
    "link": "https://news.cctv.com/2026/12/04/ARTIKN3Rvw6C17IBNlTcf71o261204.shtml",
    "time": "12-04 09:59",
@@ -9576,7 +10072,7 @@
   },
   {
    "title": "开通这五年，中老铁路见证的幸福故事",
-   "source": "央视要闻",
+   "source": "央视国际",
    "lang": "zh",
    "link": "https://news.cctv.com/2026/12/04/ARTIllAB6nX7AgKtqN6zckje261204.shtml",
    "time": "12-04 09:58",
@@ -14379,6 +14875,414 @@
    "engine": "规则"
   },
   {
+   "title": "翻开医疗“大账本” 读懂这张越织越密、层层托底医疗保障网如何守护百姓健康",
+   "source": "央视国内",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/04/ARTI2lyjXuS5VmsyRqkFyg8j261204.shtml",
+   "time": "12-04 10:35",
+   "summary": "医疗保障是民生底盘的重要一环。2026年，城乡居民医保人均财政补助继续提高，新版医保目录落地，医疗保障机制持续发力。各地不断推动分级诊疗、医联体建设，统筹医保报销政策优化，让慢病患者就近就医、大病患者减负无忧，把健康保障红利送到群众身边。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "“绣”出自强增收路、“橙”意满满助残 打造残疾人创业就业鲜活样板",
+   "source": "央视国内",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/04/ARTIkFOGpjinto3xGFWcsbaQ261204.shtml",
+   "time": "12-04 10:35",
+   "summary": "近年来，各地积极探索多元化助残就业路径，从非遗传承到烘焙手作，越来越多的残疾人通过技能培训掌握一技之长，在社会的关爱与支持下走出家门、融入社会，用勤劳的双手闯出一条自立自强之路。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "观察解读·着眼未来，基础教育将有哪些变化？↓",
+   "source": "央视国内",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/04/ARTI3qwXmMG8JeO6uhhmm6wY261204.shtml",
+   "time": "12-04 10:34",
+   "summary": "12月2日，中共中央办公厅、国务院办公厅发布《关于深入推进基础教育高质量发展的意见》（以下简称《意见》），立足2035年建成教育强国，系统回答了新时代基础教育“办什么、怎么办、为谁办”的问题。基础教育，包括学前教育、小学教育、初中教育和普通高中教育四个学段。着眼未来，基础教育将发生哪些变化？",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "平等共享温暖同行 特殊儿童青少年就学机会大幅增加",
+   "source": "央视国内",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/04/ARTIFpsJO2UxaMDmSi36FY7N261204.shtml",
+   "time": "12-04 10:34",
+   "summary": "2026年12月3日是第35个国际残疾人日。记者从教育部获悉，近年来，我国特殊教育不断完善政策机制、强化资源保障、提升育人质量，保障残疾儿童青少年平等享有受教育权利。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "教育部：我国基础教育总体达到世界高收入国家平均水平",
+   "source": "央视国内",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/04/ARTIuewYsjr4Oq3jX1qzvinv261204.shtml",
+   "time": "12-04 10:07",
+   "summary": "教育部今天（12月4日）召开新闻发布会。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "国务院安委会印发《国家消防工作“十五五”规划》",
+   "source": "央视国内",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/04/ARTIttH3Aqgcpg8QfhocpZl4261204.shtml",
+   "time": "12-04 10:06",
+   "summary": "近期，国务院安全生产委员会印发《国家消防工作“十五五”规划》（以下简称《规划》），对“十五五”时期消防事业高质量发展的总体要求、重点任务、政策措施等作出全面安排，持续提升全社会抗御火灾能力和综合应急救援水平。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
    "title": "“全球生态治理领域高效务实的合作范本”——访国际红树林中心秘书长鲍达明",
    "source": "央视国内",
    "lang": "zh",
@@ -15395,618 +16299,6 @@
     }
    },
    "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "中国航展｜陆军10架参展直升机已全部就位 国产C909灭火机亮相",
-   "source": "央视国内",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/04/ARTI9AezDrmQYmMdeuUkqaNY261203.shtml",
-   "time": "12-04 00:11",
-   "summary": "第十六届中国国际航空航天博览会将于12月7日至13日在广东珠海市举办。3日，又有多型参展装备陆续飞抵珠海金湾机场，并开展各项准备工作及适应性训练。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "微短剧专项治理为行业发展“划红线” 部署八个方面重点治理举措",
-   "source": "央视国内",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/04/ARTII24YbMzCIqS7qHTAaKbC261204.shtml",
-   "time": "12-04 00:08",
-   "summary": "近些年，微短剧正在加速走进大众生活，产业规模也快速壮大，一些争议和乱象也时有发生。就在12月1日，国家广播电视总局召开微短剧专项治理推进会，部署重点治理举措。这次会议部署的举措，是要解决当前行业发展的哪些焦点问题？整个行业又该如何高质量发展呢？",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "焦点访谈｜钢铁动脉联通山海 中老铁路开通五周年交出亮眼答卷",
-   "source": "央视国内",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/03/ARTIcjOOdXDBhQlW56B31poP261203.shtml",
-   "time": "12-03 21:56",
-   "summary": "12月3日，中老铁路迎来开通运营五周年。五年来，这个共建 “一带一路” 的标志性工程，不断释放通道效能，成为联通两国、辐射区域的发展路、幸福路、友谊路。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "【讲习所·美美与共】习近平：非物质文化遗产是文明绵延赓续的重要见证",
-   "source": "央视国内",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/03/ARTIP2Z5Cfpn0lOxTT47pR5j261203.shtml",
-   "time": "12-03 20:50",
-   "summary": "“非物质文化遗产是文明绵延赓续的重要见证，是人类文化多样性和创造力的生动体现。”近年来，习近平主席在国内外多个重要场合身体力行地推动非物质文化遗产的保护、传承与传播……",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.35,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "国务院新闻办举行“新征程上的奋斗者”中外记者见面会",
-   "source": "央视国内",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/03/ARTIxoCL27wpn0oij6xdzgRA261203.shtml",
-   "time": "12-03 20:47",
-   "summary": "国务院新闻办公室12月3日举行“新征程上的奋斗者”中外记者见面会，5位农业农村领域代表围绕“科技兴农强农的责任担当”与中外记者见面交流。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "中老铁路开通五年 “黄金大通道”效应持续显现",
-   "source": "央视国内",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/03/ARTIE2uPJc35bweoRR59Tldq261203.shtml",
-   "time": "12-03 20:47",
-   "summary": "中老铁路开通运营五年来，客货运量稳步增长，带动沿线文旅、物流产业提质升级，“黄金大通道”效应持续显现。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.35,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "我国国际安全执法合作取得扎实成效",
-   "source": "央视国内",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/03/ARTIDQf9rMsJf1uIeu7YZRt9261203.shtml",
-   "time": "12-03 20:47",
-   "summary": "12月3日，国际刑警组织第94届全体大会在香港闭幕。国际刑警组织全体大会是全球规模最大的警务执法部门领导人年度会晤，中方在大会上再次向世界传递积极参与全球安全治理的坚定立场。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "我国机械工业持续向新向优 量质齐升",
-   "source": "央视国内",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/03/ARTIsdOkeG3hUqBFmYlr8Ail261203.shtml",
-   "time": "12-03 20:46",
-   "summary": "记者12月3日从中国机械工业联合会获悉，今年以来，我国机械工业行业运行稳中有进，产业发展持续向新向优，产品产量及行业高质量发展实现双跃升。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "中央军委印发《关于加强和改进选人用人工作的若干措施》",
-   "source": "央视国内",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/03/ARTIAo5X9OcFcfmBRhY3FiQC261203.shtml",
-   "time": "12-03 20:46",
-   "summary": "中央军委日前印发《关于加强和改进选人用人工作的若干措施》（以下简称《若干措施》）。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.35,
    "hits": [],
    "engine": "规则"
   },
@@ -19688,320 +19980,320 @@
    "group": "主要直盘",
    "code": "EURUSD",
    "name": "欧元/美元",
-   "price": 1.0836,
-   "chg": 0.0,
+   "price": 1.081,
+   "chg": -0.237,
    "usd_bear": false,
    "src": "公开汇率(日频)",
-   "tag": "基本持平",
-   "main_force": "主力观望",
+   "tag": "美元偏强",
+   "main_force": "主力小幅流出",
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 50.0,
-    "short_pct": 50.0,
+    "long_pct": 46.4,
+    "short_pct": 53.6,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多50.0% / 空50.0%"
+    "text": "普通级异动 · 多46.4% / 空53.6%"
    }
   },
   {
    "group": "主要直盘",
    "code": "GBPUSD",
    "name": "英镑/美元",
-   "price": 1.3012,
-   "chg": 0.0,
+   "price": 1.2963,
+   "chg": -0.374,
    "usd_bear": false,
    "src": "公开汇率(日频)",
-   "tag": "基本持平",
-   "main_force": "主力观望",
+   "tag": "美元偏强",
+   "main_force": "主力小幅流出",
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 50.0,
-    "short_pct": 50.0,
+    "long_pct": 44.4,
+    "short_pct": 55.6,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多50.0% / 空50.0%"
+    "text": "普通级异动 · 多44.4% / 空55.6%"
    }
   },
   {
    "group": "主要直盘",
    "code": "USDJPY",
    "name": "美元/日元",
-   "price": 160.853,
-   "chg": 0.0,
+   "price": 160.893,
+   "chg": 0.025,
    "usd_bear": false,
    "src": "公开汇率(日频)",
    "tag": "基本持平",
-   "main_force": "主力观望",
+   "main_force": "主力小幅流入",
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 50.0,
-    "short_pct": 50.0,
+    "long_pct": 50.4,
+    "short_pct": 49.6,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多50.0% / 空50.0%"
+    "text": "普通级异动 · 多50.4% / 空49.6%"
    }
   },
   {
    "group": "主要直盘",
    "code": "USDCHF",
    "name": "美元/瑞郎",
-   "price": 0.8495,
-   "chg": 0.0,
+   "price": 0.853,
+   "chg": 0.418,
    "usd_bear": false,
    "src": "公开汇率(日频)",
-   "tag": "基本持平",
-   "main_force": "主力观望",
+   "tag": "美元偏强",
+   "main_force": "主力小幅流入",
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 50.0,
-    "short_pct": 50.0,
+    "long_pct": 56.3,
+    "short_pct": 43.7,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多50.0% / 空50.0%"
+    "text": "普通级异动 · 多56.3% / 空43.7%"
    }
   },
   {
    "group": "主要直盘",
    "code": "USDCAD",
    "name": "美元/加元",
-   "price": 1.4239,
-   "chg": 0.0,
+   "price": 1.4273,
+   "chg": 0.24,
    "usd_bear": false,
    "src": "公开汇率(日频)",
-   "tag": "基本持平",
-   "main_force": "主力观望",
+   "tag": "美元偏强",
+   "main_force": "主力小幅流入",
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 50.0,
-    "short_pct": 50.0,
+    "long_pct": 53.6,
+    "short_pct": 46.4,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多50.0% / 空50.0%"
+    "text": "普通级异动 · 多53.6% / 空46.4%"
    }
   },
   {
    "group": "主要直盘",
    "code": "AUDUSD",
    "name": "澳元/美元",
-   "price": 0.6642,
-   "chg": 0.0,
+   "price": 0.6619,
+   "chg": -0.351,
    "usd_bear": false,
    "src": "公开汇率(日频)",
-   "tag": "基本持平",
-   "main_force": "主力观望",
+   "tag": "美元偏强",
+   "main_force": "主力小幅流出",
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 50.0,
-    "short_pct": 50.0,
+    "long_pct": 44.7,
+    "short_pct": 55.3,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多50.0% / 空50.0%"
+    "text": "普通级异动 · 多44.7% / 空55.3%"
    }
   },
   {
    "group": "主要直盘",
    "code": "NZDUSD",
    "name": "纽元/美元",
-   "price": 0.5427,
-   "chg": 0.0,
+   "price": 0.5386,
+   "chg": -0.755,
    "usd_bear": false,
    "src": "公开汇率(日频)",
-   "tag": "基本持平",
-   "main_force": "主力观望",
+   "tag": "美元偏强",
+   "main_force": "主力小幅流出",
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 50.0,
-    "short_pct": 50.0,
+    "long_pct": 38.7,
+    "short_pct": 61.3,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多50.0% / 空50.0%"
+    "text": "普通级异动 · 多38.7% / 空61.3%"
    }
   },
   {
    "group": "人民币",
    "code": "USDCNY",
    "name": "在岸人民币",
-   "price": 6.6611,
-   "chg": 0.0,
-   "usd_bear": false,
+   "price": 6.6606,
+   "chg": -0.007,
+   "usd_bear": true,
    "src": "公开汇率(日频)",
    "tag": "基本持平",
-   "main_force": "主力观望",
+   "main_force": "主力小幅流出",
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 50.0,
-    "short_pct": 50.0,
+    "long_pct": 49.9,
+    "short_pct": 50.1,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多50.0% / 空50.0%"
+    "text": "普通级异动 · 多49.9% / 空50.1%"
    }
   },
   {
    "group": "人民币",
    "code": "USDHKD",
    "name": "港元",
-   "price": 7.8347,
-   "chg": 0.0,
-   "usd_bear": false,
+   "price": 7.8342,
+   "chg": -0.006,
+   "usd_bear": true,
    "src": "公开汇率(日频)",
    "tag": "基本持平",
-   "main_force": "主力观望",
+   "main_force": "主力小幅流出",
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 50.0,
-    "short_pct": 50.0,
+    "long_pct": 49.9,
+    "short_pct": 50.1,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多50.0% / 空50.0%"
+    "text": "普通级异动 · 多49.9% / 空50.1%"
    }
   },
   {
    "group": "新兴市场/商品货币",
    "code": "USDSGD",
    "name": "新加坡元",
-   "price": 1.2944,
-   "chg": 0.0,
+   "price": 1.2948,
+   "chg": 0.028,
    "usd_bear": false,
    "src": "公开汇率(日频)",
    "tag": "基本持平",
-   "main_force": "主力观望",
+   "main_force": "主力小幅流入",
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 50.0,
-    "short_pct": 50.0,
+    "long_pct": 50.4,
+    "short_pct": 49.6,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多50.0% / 空50.0%"
+    "text": "普通级异动 · 多50.4% / 空49.6%"
    }
   },
   {
    "group": "新兴市场/商品货币",
    "code": "USDKRW",
    "name": "韩元",
-   "price": 1325.83,
-   "chg": 0.0,
-   "usd_bear": false,
+   "price": 1315.4,
+   "chg": -0.787,
+   "usd_bear": true,
    "src": "公开汇率(日频)",
-   "tag": "基本持平",
-   "main_force": "主力观望",
+   "tag": "美元承压",
+   "main_force": "主力小幅流出",
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 50.0,
-    "short_pct": 50.0,
+    "long_pct": 38.2,
+    "short_pct": 61.8,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多50.0% / 空50.0%"
+    "text": "普通级异动 · 多38.2% / 空61.8%"
    }
   },
   {
    "group": "新兴市场/商品货币",
    "code": "USDINR",
    "name": "印度卢比",
-   "price": 93.003,
-   "chg": 0.0,
+   "price": 93.054,
+   "chg": 0.054,
    "usd_bear": false,
    "src": "公开汇率(日频)",
-   "tag": "基本持平",
-   "main_force": "主力观望",
+   "tag": "美元偏强",
+   "main_force": "主力小幅流入",
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 50.0,
-    "short_pct": 50.0,
+    "long_pct": 50.8,
+    "short_pct": 49.2,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多50.0% / 空50.0%"
+    "text": "普通级异动 · 多50.8% / 空49.2%"
    }
   },
   {
    "group": "新兴市场/商品货币",
    "code": "USDZAR",
    "name": "南非兰特",
-   "price": 17.366,
-   "chg": 0.0,
+   "price": 17.389,
+   "chg": 0.13,
    "usd_bear": false,
    "src": "公开汇率(日频)",
-   "tag": "基本持平",
-   "main_force": "主力观望",
+   "tag": "美元偏强",
+   "main_force": "主力小幅流入",
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 50.0,
-    "short_pct": 50.0,
+    "long_pct": 51.9,
+    "short_pct": 48.1,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多50.0% / 空50.0%"
+    "text": "普通级异动 · 多51.9% / 空48.1%"
    }
   },
   {
    "group": "新兴市场/商品货币",
    "code": "USDBRL",
    "name": "巴西雷亚尔",
-   "price": 5.592,
-   "chg": 0.0,
+   "price": 5.66,
+   "chg": 1.223,
    "usd_bear": false,
    "src": "公开汇率(日频)",
-   "tag": "基本持平",
-   "main_force": "主力观望",
+   "tag": "美元偏强",
+   "main_force": "主力偏多",
    "radar": {
-    "level": "普通",
+    "level": "A",
     "bomb": false,
-    "long_pct": 50.0,
-    "short_pct": 50.0,
-    "strength": "弱",
+    "long_pct": 68.3,
+    "short_pct": 31.7,
+    "strength": "中",
     "drivers": [],
-    "text": "普通级异动 · 多50.0% / 空50.0%"
+    "text": "A级异动 · 多68.3% / 空31.7%"
    }
   },
   {
    "group": "新兴市场/商品货币",
    "code": "USDMXN",
    "name": "墨西哥比索",
-   "price": 19.536,
-   "chg": 0.0,
+   "price": 19.719,
+   "chg": 0.936,
    "usd_bear": false,
    "src": "公开汇率(日频)",
-   "tag": "基本持平",
-   "main_force": "主力观望",
+   "tag": "美元偏强",
+   "main_force": "主力小幅流入",
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 50.0,
-    "short_pct": 50.0,
+    "long_pct": 64.0,
+    "short_pct": 36.0,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多50.0% / 空50.0%"
+    "text": "普通级异动 · 多64.0% / 空36.0%"
    }
   },
   {
    "group": "新兴市场/商品货币",
    "code": "USDTRY",
    "name": "土耳其里拉",
-   "price": 50.86,
-   "chg": 0.0,
+   "price": 50.97,
+   "chg": 0.231,
    "usd_bear": false,
    "src": "公开汇率(日频)",
-   "tag": "基本持平",
-   "main_force": "主力观望",
+   "tag": "美元偏强",
+   "main_force": "主力小幅流入",
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 50.0,
-    "short_pct": 50.0,
+    "long_pct": 53.5,
+    "short_pct": 46.5,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多50.0% / 空50.0%"
+    "text": "普通级异动 · 多53.5% / 空46.5%"
    }
   }
  ],
@@ -20010,193 +20302,193 @@
    1.0916,
    1.0861,
    1.0836,
-   1.0836
+   1.081
   ],
   "USDJPY": [
    159.6715,
    160.0666,
    160.8528,
-   160.8528
+   160.893
   ],
   "USDCNY": [
    6.6545,
    6.6645,
    6.6611,
-   6.6611
+   6.6606
   ],
   "GBPUSD": [
    1.3078,
    1.3019,
    1.3012,
-   1.3012
+   1.2963
   ]
  },
  "quotes": {
   "XAU": {
-   "price": 3657.15,
+   "price": 3716.68,
    "prev_close": 3661.0229557122398,
    "high": 3754.16,
    "low": 3630.55,
-   "time": "20:03:00",
+   "time": "22:17:00",
    "src": "新浪外盘"
   },
   "XAG": {
-   "price": 43.73,
+   "price": 45.22,
    "prev_close": 45.9,
    "high": 46.09,
    "low": 43.1,
-   "time": "20:03:00",
+   "time": "22:17:00",
    "src": "新浪外盘"
   },
   "CL": {
-   "price": 82.224,
+   "price": 82.248,
    "prev_close": 84.36,
    "high": 84.58,
-   "low": 82.16,
-   "time": "20:03:27",
+   "low": 82.02,
+   "time": "22:18:01",
    "src": "新浪外盘"
   },
   "OIL": {
-   "price": 90.523,
+   "price": 90.501,
    "prev_close": 92.94,
    "high": 93.17,
-   "low": 90.46,
-   "time": "20:03:27",
+   "low": 90.4,
+   "time": "22:17:56",
    "src": "新浪外盘"
   },
   "EURUSD": {
-   "price": 1.083601420839855,
+   "price": 1.081032054816541,
    "prev_close": 1.083601420839855,
    "high": 1.083601420839855,
-   "low": 1.083601420839855,
+   "low": 1.081032054816541,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "GBPUSD": {
-   "price": 1.3011690418314787,
+   "price": 1.296297710221021,
    "prev_close": 1.3011690418314787,
    "high": 1.3011690418314787,
-   "low": 1.3011690418314787,
+   "low": 1.296297710221021,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDJPY": {
-   "price": 160.85282224,
+   "price": 160.8930344,
    "prev_close": 160.85282224,
-   "high": 160.85282224,
+   "high": 160.8930344,
    "low": 160.85282224,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDCHF": {
-   "price": 0.8494902,
+   "price": 0.85303854,
    "prev_close": 0.8494902,
-   "high": 0.8494902,
+   "high": 0.85303854,
    "low": 0.8494902,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDCAD": {
-   "price": 1.42392101,
+   "price": 1.42734074,
    "prev_close": 1.42392101,
-   "high": 1.42392101,
+   "high": 1.42734074,
    "low": 1.42392101,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "AUDUSD": {
-   "price": 0.6641852175590486,
+   "price": 0.6618567244067385,
    "prev_close": 0.6641852175590486,
    "high": 0.6641852175590486,
-   "low": 0.6641852175590486,
+   "low": 0.6618567244067385,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "NZDUSD": {
-   "price": 0.5426550973251103,
+   "price": 0.5385558458042446,
    "prev_close": 0.5426550973251103,
    "high": 0.5426550973251103,
-   "low": 0.5426550973251103,
+   "low": 0.5385558458042446,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDCNY": {
-   "price": 6.66107918,
+   "price": 6.66058507,
    "prev_close": 6.66107918,
    "high": 6.66107918,
-   "low": 6.66107918,
+   "low": 6.66058507,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDHKD": {
-   "price": 7.83466468,
+   "price": 7.83421768,
    "prev_close": 7.83466468,
    "high": 7.83466468,
-   "low": 7.83466468,
+   "low": 7.83421768,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDSGD": {
-   "price": 1.29443016,
+   "price": 1.29478752,
    "prev_close": 1.29443016,
-   "high": 1.29443016,
+   "high": 1.29478752,
    "low": 1.29443016,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDKRW": {
-   "price": 1325.83269989,
+   "price": 1315.39603736,
    "prev_close": 1325.83269989,
    "high": 1325.83269989,
-   "low": 1325.83269989,
+   "low": 1315.39603736,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDINR": {
-   "price": 93.00318569,
+   "price": 93.05367931,
    "prev_close": 93.00318569,
-   "high": 93.00318569,
+   "high": 93.05367931,
    "low": 93.00318569,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDZAR": {
-   "price": 17.36646317,
+   "price": 17.38898539,
    "prev_close": 17.36646317,
-   "high": 17.36646317,
+   "high": 17.38898539,
    "low": 17.36646317,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDTRY": {
-   "price": 50.85738509,
+   "price": 50.97467121,
    "prev_close": 50.85738509,
-   "high": 50.85738509,
+   "high": 50.97467121,
    "low": 50.85738509,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDBRL": {
-   "price": 5.5919639,
+   "price": 5.66033555,
    "prev_close": 5.5919639,
-   "high": 5.5919639,
+   "high": 5.66033555,
    "low": 5.5919639,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDMXN": {
-   "price": 19.53573031,
+   "price": 19.71851361,
    "prev_close": 19.53573031,
-   "high": 19.53573031,
+   "high": 19.71851361,
    "low": 19.53573031,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "XAU_DAILY": {
-   "price": 3661.0229557122398,
+   "price": 3735.4578625411273,
    "prev_close": 3661.0229557122398,
-   "high": 3661.0229557122398,
-   "low": 3661.0229557122398,
+   "high": 3735.4578625411273,
+   "low": 3735.4578625411273,
    "src": "公开汇率(日频)"
   }
  }
