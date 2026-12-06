@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06 10:52:03",
+ "updated": "2026-12-06 11:56:01",
  "mode": {
   "news": "FREE",
   "quote": "FREE",
   "llm": "PAID"
  },
  "source": {
-  "news": "FREE:美联储/CNBC市场/美国能源署EIA/OilPrice/欧洲央行/中新网财经",
+  "news": "FREE:CNBC市场/美联储/OilPrice/美国能源署EIA/中新网财经/凤凰财经",
   "quote": "FREE"
  },
  "keys": {
@@ -21,14 +21,14 @@
   "行情：免费公开页（低频）→ 填 ITICK_KEY 升级实时源"
  ],
  "errors": [
+  "OPEC公告:HTTPError",
+  "路透商业:URLError",
   "FXStreet:HTTPError",
   "和讯宏观:URLError",
   "和讯股票:URLError",
-  "路透商业:URLError",
-  "Kitco黄金:HTTPError",
-  "美国财政部:HTTPError",
   "华尔街见闻:URLError",
-  "OPEC公告:HTTPError"
+  "美国财政部:HTTPError",
+  "Kitco黄金:HTTPError"
  ],
  "stats": {
   "quotes": 21,
@@ -44,8 +44,8 @@
   },
   "oil": {
    "label": "中性",
-   "score": 0.6,
-   "n": 5
+   "score": 0.8,
+   "n": 6
   },
   "fx": {
    "label": "中性",
@@ -54,74 +54,6 @@
   }
  },
  "news": [
-  {
-   "title": "Federal Reserve Board announces approval of application by First Bancorp",
-   "source": "美联储",
-   "lang": "en",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-   "time": "12-04 21:30",
-   "summary": "Federal Reserve Board announces approval of application by First Bancorp",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.35,
-   "hits": [],
-   "engine": "规则"
-  },
   {
    "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
    "source": "CNBC市场",
@@ -1619,6 +1551,74 @@
    "engine": "规则"
   },
   {
+   "title": "Federal Reserve Board announces approval of application by First Bancorp",
+   "source": "美联储",
+   "lang": "en",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+   "time": "12-04 21:30",
+   "summary": "Federal Reserve Board announces approval of application by First Bancorp",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
    "title": "Russia Nears a Second Gas Route to China as Europe Closes Its Market",
    "source": "OilPrice",
    "lang": "en",
@@ -2639,12 +2639,12 @@
    "engine": "规则"
   },
   {
-   "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
-   "source": "欧洲央行",
-   "lang": "en",
-   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
-   "time": "12-04 21:00",
-   "summary": "",
+   "title": "二手平台卖闲置要交税？官方给说法了！",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743624.shtml",
+   "time": "12-06 11:19",
+   "summary": "最近你有没有刷到这个聊天截图？闲鱼、转转这些二手平台的交易记录，都同步到个税App里了，卖个旧手机、旧包包，几百到上万的收入都要交税，不少人心里直打鼓：我就转手点家里闲置的旧东西，难不成还要掏一笔税钱？",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -2707,12 +2707,12 @@
    "engine": "规则"
   },
   {
-   "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-   "source": "欧洲央行",
-   "lang": "en",
-   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-   "time": "12-04 16:15",
-   "summary": "",
+   "title": "以星航运美西电商快线ZX3首航厦门港",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743587.shtml",
+   "time": "12-06 11:09",
+   "summary": "中新网厦门12月6日电 (吴冠标 卢颖臻)“以星梅丽娜”轮5日靠泊厦门港海天码头，预计于6日离泊，标志着由以星航运运营的美西电商快线ZX3首航厦门港。",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -2770,7 +2770,75 @@
      "text": "普通级异动 · 多50.0% / 空50.0%"
     }
    },
-   "confidence": 0.35,
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "我国海上风电装机容量突破5000万千瓦 占全球比重超过一半",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743603.shtml",
+   "time": "12-06 10:51",
+   "summary": "中新网12月6日电 据国家能源局微信公众号消息，根据国家能源局统计数据，截至2026年10月底，我国海上风电累计装机容量达到5127万千瓦，新增装机容量和累计装机容量连续5年位居全球首位，累计装机已占全球比重超过一半。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
    "hits": [],
    "engine": "规则"
   },
@@ -4067,12 +4135,216 @@
    "engine": "规则"
   },
   {
-   "title": "近500名海内外客商齐聚安徽阜阳洽谈合作",
-   "source": "中新网财经",
+   "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+   "source": "欧洲央行",
+   "lang": "en",
+   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+   "time": "12-04 21:00",
+   "summary": "",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+   "source": "欧洲央行",
+   "lang": "en",
+   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+   "time": "12-04 16:15",
+   "summary": "",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "各地加大关爱探访力度做实做细救助工作 保障困难群众温暖过冬",
+   "source": "央视要闻",
    "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743410.shtml",
-   "time": "12-05 19:38",
-   "summary": "中新网安徽阜阳12月5日电 (记者 张强)12月5日，以“新质启新程·合作赢未来”为主题的2026阜阳投资贸易洽谈会(简称“阜洽会”)在阜阳会展中心开幕，近500名海内外嘉宾客商、专家学者相聚颍淮之畔。",
+   "link": "https://news.cctv.com/2026/12/06/ARTIJw0padKBNbIuz9ZEhQyg261206.shtml",
+   "time": "12-06 11:30",
+   "summary": "入冬以来，各地加大关爱探访力度，做实做细各项救助工作。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "《跨境赌博防治条例》为“跨境赌博”划线 构建跨部门协同防控体系 一起了解↓",
+   "source": "央视要闻",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/06/ARTIY5MpG0sn4uSyzd6G95Ga261206.shtml",
+   "time": "12-06 11:19",
+   "summary": "先问您两个问题：出国旅游，在境外打打牌、赢点小钱，算不算跨境赌博？在家拿手机给境外赌场下注，又算不算？答案就在国务院近日公布的《跨境赌博防治条例》里。条例明年1月1日起施行，专门给“跨境赌博”划了一条线：线内线外，后果不同。",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -4135,12 +4407,12 @@
    "engine": "规则"
   },
   {
-   "title": "2026年电子信息行业发展大会在江苏盐城举行",
-   "source": "中新网财经",
+   "title": "6名以色列团结党议员将加入正直党",
+   "source": "央视要闻",
    "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743409.shtml",
-   "time": "12-05 19:35",
-   "summary": "中新网盐城12月5日电(记者 谷华)12月5日，以“聚力柔性电子驱动产业跃升”为主题的2026年电子信息行业发展大会在江苏盐城举行，大会聚焦电子信息制造业全产业链创新，推动电子信息产业智能化、绿色化、融合化发展。",
+   "link": "https://news.cctv.com/2026/12/06/ARTIgTUFTmvZ9Xv2O35PB1jk261206.shtml",
+   "time": "12-06 11:17",
+   "summary": "当地时间12月5日晚，以色列正直党发表声明说，团结党6名议员已商定，打算尽快加入正直党，并与受命组建新政府的以色列正直党领导人埃森科特一道行动。届时，正直党在议会中的席位将由21席增至27席，与看守政府总理内塔尼亚胡领导的利库德集团在议会中的席位数持平。",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -4203,12 +4475,12 @@
    "engine": "规则"
   },
   {
-   "title": "国内航线燃油附加费今起上调",
-   "source": "中新网财经",
+   "title": "伊朗称5艘油轮在霍尔木兹海峡东部海域爆炸起火",
+   "source": "央视要闻",
    "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743397.shtml",
-   "time": "12-05 18:33",
-   "summary": "记者从多家航空公司了解到，从12月5日(含)起销售的国内航线客票，燃油附加费将上调。",
+   "link": "https://news.cctv.com/2026/12/06/ARTIGqc0GFTJRfrXqoceJb33261206.shtml",
+   "time": "12-06 11:16",
+   "summary": "伊朗伊斯兰革命卫队海军5日发表声明说，5艘“违规”油轮当天傍晚在霍尔木兹海峡东部海域发生爆炸并起火。",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -4229,22 +4501,26 @@
     }
    },
    "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
+    "dir": 1,
+    "score": 58.0,
+    "strength": "中",
+    "label": "利多",
+    "drivers": [
+     "运输中断"
+    ],
+    "chain": "物流受阻 → 实际可交付量↓ → 油价↑",
     "reverse_risk": "",
-    "main_force": "主力观望",
+    "main_force": "主力偏多",
     "radar": {
-     "level": "普通",
+     "level": "A",
      "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
+     "long_pct": 79.0,
+     "short_pct": 21.0,
+     "strength": "中",
+     "drivers": [
+      "运输中断"
+     ],
+     "text": "A级异动 · 多79.0% / 空21.0%"
     }
    },
    "fx": {
@@ -4266,7 +4542,7 @@
      "text": "普通级异动 · 多50.0% / 空50.0%"
     }
    },
-   "confidence": 0.47,
+   "confidence": 0.65,
    "hits": [],
    "engine": "规则"
   },
@@ -4617,74 +4893,6 @@
    "link": "https://news.cctv.com/2026/12/06/ARTIr8ojUl0POv9exKOPYLt2261206.shtml",
    "time": "12-06 10:01",
    "summary": "当地时间12月5日晚，中国驻沙特大使馆发布安全提醒。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "我国海上风电装机容量突破5000万千瓦 占全球比重超过一半",
-   "source": "央视要闻",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/06/ARTInKSf2aDYtrKZPvBHMEff261206.shtml",
-   "time": "12-06 10:01",
-   "summary": "根据国家能源局统计数据，截至2026年10月底，我国海上风电累计装机容量达到5127万千瓦，新增装机容量和累计装机容量连续5年位居全球首位，累计装机已占全球比重超过一半。",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -7545,6 +7753,74 @@
    "engine": "规则"
   },
   {
+   "title": "国内航线燃油附加费今起上调",
+   "source": "央视要闻",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/05/ARTIQMrd6cPh1wOorRF7ZKEL261205.shtml",
+   "time": "12-05 19:15",
+   "summary": "记者从多家航空公司了解到，从12月5日（含）起销售的国内航线客票，燃油附加费将上调。800公里以上航线燃油附加每航段为人民币150元。儿童、革命伤残军人、因公致残人民警察、残疾消防救援人员按实际收取标准减半收取。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
    "title": "中国海警局新闻发言人就菲蓄意干扰我海洋调查作业发表谈话",
    "source": "央视要闻",
    "lang": "zh",
@@ -8969,346 +9245,6 @@
     }
    },
    "confidence": 0.35,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "详解·一系列重要进展 | CR450动车组完成设计定型→",
-   "source": "央视要闻",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/05/ARTIeFqrQtfZ9rILgWgOIeP9261205.shtml",
-   "time": "12-05 13:35",
-   "summary": "记者12月5日从国铁集团了解到，近日，由国铁集团承担的国家“十四五”规划重大工程项目之一，CR450动车组经全面评审，完成设计定型。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "动能足、势头强！50%、10%、9，这些“成渝造”成为拉动外贸增长主力军",
-   "source": "央视要闻",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/05/ARTIS113cg5h5wJbDMwxR2pW261205.shtml",
-   "time": "12-05 13:34",
-   "summary": "成渝地区双城经济圈是西部陆海新通道的起点，具有连接西南西北，沟通东亚与东南亚、南亚的独特优势。据海关统计，成渝地区双城经济圈建设六年来，发展动能足、势头强，外贸进出口规模近12万亿元。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "机械工业向“新”、向“智”、向“绿” “老产业”跑出新赛道释放“新活力”",
-   "source": "央视要闻",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/05/ARTIoA02hDnELe3zIa4qNGXb261205.shtml",
-   "time": "12-05 13:34",
-   "summary": "中国机械工业联合会最新数据显示，2026年1至10月份，我国机械工业主要行业增加值全面跑赢工业平均水平。盘点这一年，传统产业加速转型，高端装备不断取得新突破。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "国内能源供应、价格总体平稳 为全球能源市场稳定注入确定性",
-   "source": "央视要闻",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/05/ARTIql7EcUVCDPFGfbRhJIwp261205.shtml",
-   "time": "12-05 13:34",
-   "summary": "12月3日到4日，2026国际能源发展论坛在北京举行。论坛上发布的《世界与中国能源展望报告（2026版）》显示，依托国内产能稳步抬升、能源自给水平持续提高，我国一次能源需求将在2035年达到52亿吨标油的峰值，2060年能源自给率提升至95%。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "前三季度清洁能源发展量质齐升 光伏发电装机超过煤电",
-   "source": "央视要闻",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/05/ARTIp9vmMTtkXvyc6Qqy5yK7261205.shtml",
-   "time": "12-05 13:33",
-   "summary": "我国非化石能源加快增长，正逐步成为能源供应主体。到2035年，煤炭、油气、非化石能源将形成“三足鼎立”格局。到2060年，终端电气化率提升到62%，电力成为终端用能的主要形态。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
    "hits": [],
    "engine": "规则"
   },
@@ -14063,12 +13999,12 @@
    "engine": "规则"
   },
   {
-   "title": "伊朗议长：伊朗与中国在各领域持续深化合作",
-   "source": "央视国际",
+   "title": "详解·一系列重要进展 | CR450动车组完成设计定型→",
+   "source": "央视国内",
    "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/02/ARTIrAnmG7tAfWfIslPIFgXs261202.shtml",
-   "time": "12-02 11:50",
-   "summary": "伊朗伊斯兰议会议长卡利巴夫1日表示，伊朗正在推动发展同中国的全面战略伙伴关系，双方在各领域持续深化合作。卡利巴夫当天在记者会上说，当前伊中关系处于很高水平，双方关系涵盖双边、地区和国际层面。",
+   "link": "https://news.cctv.com/2026/12/05/ARTIeFqrQtfZ9rILgWgOIeP9261205.shtml",
+   "time": "12-05 13:35",
+   "summary": "记者12月5日从国铁集团了解到，近日，由国铁集团承担的国家“十四五”规划重大工程项目之一，CR450动车组经全面评审，完成设计定型。",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -14131,12 +14067,12 @@
    "engine": "规则"
   },
   {
-   "title": "国际随笔丨中餐申遗，一桌菜里的中国与世界",
-   "source": "央视国际",
+   "title": "动能足、势头强！50%、10%、9，这些“成渝造”成为拉动外贸增长主力军",
+   "source": "央视国内",
    "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/02/ARTIHluzlGiwzrlfNUW8T3FZ261202.shtml",
-   "time": "12-02 11:43",
-   "summary": "中餐申遗成功，是对中华民族饮食文化和活态传承的肯定。透过一餐一饭，人们不仅能品尝中国味道，更能感知其中顺应自然、调和五味、珍重团圆的生活智慧，体会不同文明交流互鉴的深厚意涵。",
+   "link": "https://news.cctv.com/2026/12/05/ARTIS113cg5h5wJbDMwxR2pW261205.shtml",
+   "time": "12-05 13:34",
+   "summary": "成渝地区双城经济圈是西部陆海新通道的起点，具有连接西南西北，沟通东亚与东南亚、南亚的独特优势。据海关统计，成渝地区双城经济圈建设六年来，发展动能足、势头强，外贸进出口规模近12万亿元。",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -14194,7 +14130,211 @@
      "text": "普通级异动 · 多50.0% / 空50.0%"
     }
    },
-   "confidence": 0.35,
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "机械工业向“新”、向“智”、向“绿” “老产业”跑出新赛道释放“新活力”",
+   "source": "央视国内",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/05/ARTIoA02hDnELe3zIa4qNGXb261205.shtml",
+   "time": "12-05 13:34",
+   "summary": "中国机械工业联合会最新数据显示，2026年1至10月份，我国机械工业主要行业增加值全面跑赢工业平均水平。盘点这一年，传统产业加速转型，高端装备不断取得新突破。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "国内能源供应、价格总体平稳 为全球能源市场稳定注入确定性",
+   "source": "央视国内",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/05/ARTIql7EcUVCDPFGfbRhJIwp261205.shtml",
+   "time": "12-05 13:34",
+   "summary": "12月3日到4日，2026国际能源发展论坛在北京举行。论坛上发布的《世界与中国能源展望报告（2026版）》显示，依托国内产能稳步抬升、能源自给水平持续提高，我国一次能源需求将在2035年达到52亿吨标油的峰值，2060年能源自给率提升至95%。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "前三季度清洁能源发展量质齐升 光伏发电装机超过煤电",
+   "source": "央视国内",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/05/ARTIp9vmMTtkXvyc6Qqy5yK7261205.shtml",
+   "time": "12-05 13:33",
+   "summary": "我国非化石能源加快增长，正逐步成为能源供应主体。到2035年，煤炭、油气、非化石能源将形成“三足鼎立”格局。到2060年，终端电气化率提升到62%，电力成为终端用能的主要形态。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
    "hits": [],
    "engine": "规则"
   },
@@ -15701,142 +15841,6 @@
    "link": "https://news.cctv.com/2026/12/05/PHOAQNayOs5KkAFwuhcwBFZq261205.shtml",
    "time": "12-05 09:13",
    "summary": "12月4日，第二届“岩腊斗牛”联赛在贵州省安顺市西秀区岩腊苗族布依族乡举行。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "国际领先！CR450动车组完成设计定型",
-   "source": "央视国内",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/05/ARTIFLkVsN21XbSIId9oAZYy261205.shtml",
-   "time": "12-05 09:10",
-   "summary": "记者今天（5日）从国铁集团了解到，国家“十四五”规划重大工程项目之一的CR450动车组经全面评审，近日，CR450动车组完成设计定型。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "2060年我国终端电气化率将达到62%",
-   "source": "央视国内",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/05/ARTIGK1ULOVWuwcUwM3q1amU261205.shtml",
-   "time": "12-05 07:31",
-   "summary": "我国非化石能源加快增长，正逐步成为能源供应主体。到2035年，煤炭、油气、非化石能源将形成“三足鼎立”格局；到2060年，终端电气化率提升到62%，电力成为终端用能的主要形态。",
    "gold": {
     "dir": 0,
     "score": 0.0,
