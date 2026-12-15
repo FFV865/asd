@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-15 15:51:04",
+ "updated": "2026-12-15 17:57:55",
  "mode": {
   "news": "FREE",
   "quote": "FREE",
   "llm": "PAID"
  },
  "source": {
-  "news": "FREE:美联储/CNBC市场/OilPrice/美国能源署EIA/欧洲央行/新浪财经",
+  "news": "FREE:CNBC市场/美联储/美国能源署EIA/欧洲央行/中新网财经/OilPrice",
   "quote": "FREE"
  },
  "keys": {
@@ -21,36 +21,36 @@
   "行情：免费公开页（低频）→ 填 ITICK_KEY 升级实时源"
  ],
  "errors": [
-  "路透商业:URLError",
-  "OPEC公告:HTTPError",
   "FXStreet:HTTPError",
-  "和讯股票:URLError",
+  "路透商业:URLError",
   "和讯宏观:URLError",
+  "和讯股票:URLError",
   "华尔街见闻:URLError",
+  "OPEC公告:HTTPError",
   "Kitco黄金:HTTPError",
   "美国财政部:HTTPError"
  ],
  "stats": {
   "quotes": 21,
-  "news": 293,
-  "picked": 293,
-  "judged": 293
+  "news": 288,
+  "picked": 288,
+  "judged": 288
  },
  "agg": {
   "gold": {
    "label": "中性",
-   "score": 0.2,
-   "n": 7
+   "score": 0.0,
+   "n": 6
   },
   "oil": {
    "label": "中性",
-   "score": 0.8,
-   "n": 4
+   "score": 0.6,
+   "n": 3
   },
   "fx": {
    "label": "中性",
-   "score": 2.9,
-   "n": 15
+   "score": 2.8,
+   "n": 14
   }
  },
  "news": [
@@ -59,8 +59,76 @@
    "source": "CNBC市场",
    "lang": "en",
    "link": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-   "time": "12-15 05:37",
+   "time": "12-15 09:10",
    "summary": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang’s return as CEO.",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
+   "source": "CNBC市场",
+   "lang": "en",
+   "link": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
+   "time": "12-15 09:50",
+   "summary": "Ukrainian President Volodymyr Zelenskyy thanked European leaders for challenging Putin and urged the Trump administration to increase pressure on Moscow.",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -127,7 +195,7 @@
    "source": "CNBC市场",
    "lang": "en",
    "link": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
-   "time": "12-15 05:03",
+   "time": "12-15 08:33",
    "summary": "Despite the enthusiastic announcements from both sides, details around the deal are scant.",
    "gold": {
     "dir": 0,
@@ -195,7 +263,7 @@
    "source": "CNBC市场",
    "lang": "en",
    "link": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
-   "time": "12-15 05:34",
+   "time": "12-15 08:58",
    "summary": "The countries have a trade \"truce\" that had been extended through Jan. 10, though that date is fast approaching.",
    "gold": {
     "dir": 0,
@@ -1483,12 +1551,12 @@
    "engine": "规则"
   },
   {
-   "title": "Options traders see big moves for Oracle's earnings. Here are the trades",
-   "source": "CNBC市场",
+   "title": "ECB selects design for new euro banknotes",
+   "source": "欧洲央行",
    "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/14/options-traders-see-big-moves-for-oracles-earnings-here-are-the-trades.html",
-   "time": "12-14 19:34",
-   "summary": "Options traders see big moves for Monday's earnings. Here are the trades",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+   "time": "12-15 00:40",
+   "summary": "",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -1547,6 +1615,1642 @@
     }
    },
    "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+   "source": "欧洲央行",
+   "lang": "en",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+   "time": "12-14 23:00",
+   "summary": "",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 1,
+    "score": 58.0,
+    "strength": "中",
+    "label": "利多",
+    "drivers": [
+     "欧央行分化"
+    ],
+    "chain": "欧央行转鸽 → 欧美利差扩大 → 美元↑ / EUR/USD↓",
+    "reverse_risk": "",
+    "main_force": "主力偏多",
+    "radar": {
+     "level": "A",
+     "bomb": false,
+     "long_pct": 79.0,
+     "short_pct": 21.0,
+     "strength": "中",
+     "drivers": [
+      "欧央行分化"
+     ],
+     "text": "A级异动 · 多79.0% / 空21.0%"
+    }
+   },
+   "confidence": 0.53,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "紧邻陇海铁路干线的首座黄土险隧贯通",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749148.shtml",
+   "time": "12-15 17:49",
+   "summary": "中新网甘肃天水12月15日电 (戴文昌)随着最后一循环掌子面顺利凿穿，12月15日，由中铁城投、中铁八局承建的天陇铁路社棠隧道实现贯通。该隧道是天陇铁路全线在黄土塬上首座贯通的邻近营业线隧道，紧邻陇海铁路干线，为同类邻线隧道施工积累宝贵实践经验。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "中国首个进口锂离子电池用再生黑粉智能取样设备在青岛投用",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749146.shtml",
+   "time": "12-15 17:48",
+   "summary": "中新网青岛12月15日电 (张孝鹏)青岛海关15日发布消息称，中国首个进口锂离子电池用再生黑粉原料智能取样设备日前在青岛西海岸新区投用。该设备集机械臂、视觉识别和激光定位于一体，能够自动完成再生黑粉的通关检测取样，整个过程不再需要人工干预。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "第五届赣商大会聚焦培育新质生产力 重点推介未来产业",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749135.shtml",
+   "time": "12-15 17:48",
+   "summary": "中新网南昌12月15日电 (记者 吴鹏泉)第五届赣商大会新闻发布会15日在南昌举行。记者从会上获悉，本届大会聚焦培育新质生产力这一条主线，重点推介未来材料、未来能源、未来生物、未来健康、未来显示、未来航空等产业，引导广大赣商抢占金属新材料、脑机接口、具身智能及人形机器人、固态电池、生物制造等产业新赛道。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "冰冻、暴雪持续 交通运输部调度重点地区做好动态管控",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749115.shtml",
+   "time": "12-15 17:44",
+   "summary": "中新网北京12月15日电(记者 张尼)记者从交通运输部获悉，中央气象台12月15日6时继续发布冰冻黄色预警、10时继续发布暴雪黄色预警，交通运输部维持低温雨雪冰冻二级防御响应。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "报告展望2027年趋势 专家称新旧动能转换有望进一步加速",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749109.shtml",
+   "time": "12-15 17:37",
+   "summary": "中新网北京12月15日电 (记者 张素)近日发布的《2027年宏观经济十大趋势展望》报告指出，回顾2026年，中国经济在外部需求保持强劲、内部结构持续调整的格局下总体保持平稳。受益于全球贸易需求回暖及海外科技投资扩张，中国出口实现超预期增长，高技术产品表现尤为亮眼，为经济增长提供有力支撑。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "全球首艘风帆助力甲醇双燃料32.5万吨矿砂船在山东青岛交付",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749107.shtml",
+   "time": "12-15 17:29",
+   "summary": "中新社青岛12月15日电 (张孝鹏)全球首艘风帆助力甲醇双燃料32.5万吨矿砂船“山东智海”轮15日在山东青岛交付，将执行中国至巴西航线远洋矿砂运输任务。该轮搭载5套旋筒风帆，采用甲醇双燃料动力方式，节能减排效果明显。据海试数据初步测算，相对传统能源船舶，该轮每年可节约燃油2000余吨。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "（走进中国乡村）黄河故道“梨香”飘四海",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749104.shtml",
+   "time": "12-15 17:28",
+   "summary": "中新社山东聊城12月15日电 题：黄河故道“梨香”飘四海",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "2026河北生物医药产业发展大会在衡水举办",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749106.shtml",
+   "time": "12-15 17:25",
+   "summary": "中新网衡水12月15日电 (赵丹媚 谌诗雨 王鹏)12月15日，2026河北生物医药产业发展大会在河北衡水举办。来自美国、比利时、马来西亚等11个国家和地区的国际商协会、贸易投资促进机构及国际知名医药企业代表，中国国际商会、企业代表等共200余人参会。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "推进科技产业融合，经济发展不断上“新”",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749088.shtml",
+   "time": "12-15 17:05",
+   "summary": "【好评中国·华章日新】推进科技产业融合，经济发展不断上“新”",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "中国自主设计建造的第一座核电站迎来安全发电35周年",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749096.shtml",
+   "time": "12-15 17:03",
+   "summary": "中新网嘉兴12月15日电(傅飞扬)12月15日，中国自主设计建造的第一座核电站——中核集团中国核电旗下秦山核电迎来安全发电35周年。作为中国机组数量最多、堆型最丰富的核电站，位于浙江省嘉兴市海盐县的秦山核电已安全发电超9650亿千瓦时，相当于减排二氧化碳约8.6亿吨。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "邀请函｜2027年大展望，年度之约，共话未来机遇",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749084.shtml",
+   "time": "12-15 17:01",
+   "summary": "",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "湖南建强涉外知识产权服务平台 护航湘企出海",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749046.shtml",
+   "time": "12-15 17:00",
+   "summary": "中新网长沙12月15日电 (张雪盈)湖南省政府新闻办15日举行新闻发布会透露，今年以来，湖南推动市监、商务、贸促、海关等部门同向发力，着力构建事前预警、事中应对、事后保障的全链条涉外知识产权保护体系，不断增强海外风险防控和纠纷处置能力，护航湘企出海。截至10月，湖南省海关知识产权有效备案1086项，同比增长20%。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "2027年度山西煤炭交易大会开幕",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749086.shtml",
+   "time": "12-15 16:59",
+   "summary": "中新网太原12月15日电 (杨杰英 贾梦琦)2027年度山西煤炭交易大会15日在晋阳湖国际会议中心开幕。国家有关部委、山西省政府、各市政府及行业协会，铁路、港口、重点企业、煤炭交易机构、金融机构，以及省内外能源产品生产、经营、消费、运输等相关企业代表800余人参会。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "建设银行落地首笔供应链贷款数币对公钱包放款业务",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749082.shtml",
+   "time": "12-15 16:53",
+   "summary": "12月12日，建设银行成功落地首笔供应链贷款数字人民币对公钱包放款业务，为核心企业上游供应商提供供应链融资，贷款资金以数字人民币形式直接发放至借款企业对公钱包。该笔业务基于真实供应链采购融资场景，资金即时到账、流程运转顺畅，为数字人民币在贷款领域规模化推广积累了实践经验。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "海南自贸港封关近一年 琼州海峡各项运输数据同步上涨",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749041.shtml",
+   "time": "12-15 16:51",
+   "summary": "中新网海口12月15日电 (吕东星 张俊)海南海事局15日披露，海南自贸港封关运作以来，作为海南连接内地“黄金水道”的琼州海峡，人流、车流、物流持续高位运行，各项运输数据均呈现上涨态势。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "今年前11月经成都航空口岸进出口货物同比增长31.0%",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749063.shtml",
+   "time": "12-15 16:49",
+   "summary": "中新网成都12月15日电 (记者 张浪)15日，成都海关发布统计数据显示，今年1月至11月，经成都航空口岸进出口货物8885.1亿元，同比增长31.0%；进出境人员646.4万人次，增长9.9%。围绕成都国际航空枢纽建设，成都海关持续深化改革、优化监管服务，畅通航空物流通道，提升旅客通关体验，精准服务临空产业发展，推动成都航空口岸物流更畅通、通关更便利、产业更集聚。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "稳的底气，写在账本里",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749081.shtml",
+   "time": "12-15 16:47",
+   "summary": "中国经济微观察",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "今年前11个月上海市进出口总额已超去年全年",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749035.shtml",
+   "time": "12-15 16:35",
+   "summary": "中新社上海12月15日电 (记者 姜煜)上海海关15日发布的统计数据显示，今年前11个月上海市进出口总额已超去年全年。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "钢花起处百花春——辽宁经济向新向优向绿发展观察",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749066.shtml",
+   "time": "12-15 16:30",
+   "summary": "钢花，是辽宁最深的记忆。炉火正旺、铁水奔流，那是工业长子最骄傲的模样。如今，钢花正盛、百花齐发。近年来，辽宁老工业基地把厚重家底盘活、升级，因地制宜发展新质生产力。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "中国冰雪版图，何以热气腾腾",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749059.shtml",
+   "time": "12-15 16:23",
+   "summary": "冰雪微笑曲线｜中国冰雪版图，何以热气腾腾",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "山西启动2027年度电煤中长期合同签约 聚焦能源保供",
+   "source": "中新网财经",
+   "lang": "zh",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749033.shtml",
+   "time": "12-15 16:21",
+   "summary": "中新社太原12月15日电 (记者 杨杰英)2027年度山西煤炭交易大会15日在太原开幕。来自国家有关部委、山西省政府、各市政府及行业协会，铁路、港口、煤炭交易机构、金融机构和煤炭产运需企业等800余名代表参会。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "Oil Tankers Return to Hormuz Transfer Hubs Despite Mounting Risks",
+   "source": "OilPrice",
+   "lang": "en",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Tankers-Return-to-Hormuz-Transfer-Hubs-Despite-Mounting-Risks.html",
+   "time": "12-15 17:45",
+   "summary": "Tankers that last week idled in the Arabian Sea following attacks near Fujairah have resumed their journeys to the shuttle pick-up spots offshore Oman and the UAE outside the Strait of Hormuz, shipping data monitored by Bloomberg showed on Tuesday. The return of at least four tankers en route to Fuj",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "China’s Coal Output Hits Six-Month High as Winter Demand Surges",
+   "source": "OilPrice",
+   "lang": "en",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Coal-Output-Hits-Six-Month-High-as-Winter-Demand-Surges.html",
+   "time": "12-15 16:30",
+   "summary": "China’s coal production hit its highest in six months in November, and natural gas production added 2.6% year-over-year as generation from coal and gas-fired power plants rose to meet winter demand. Chinese coal miners produced 396 million tons last month, a 3% increase from the previous month but a",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
    "hits": [],
    "engine": "规则"
   },
@@ -2435,12 +4139,12 @@
    "engine": "规则"
   },
   {
-   "title": "UK Says Russia Targeted Its Energy Sector in Cyber Attack in June",
-   "source": "OilPrice",
-   "lang": "en",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/UK-Says-Russia-Targeted-Its-Energy-Sector-in-Cyber-Attack-in-June.html",
-   "time": "12-15 00:30",
-   "summary": "The UK on Monday sanctioned Russia’s Federal Security Service (FSB) Centre 16 as Britain said that the chapter was “almost certainly behind an offensive cyber-attack targeting Britain’s energy sector in June, the first known of its kind by the Russian state against the UK.” The UK, alongside Poland,",
+   "title": "“风帆助力”驱动巨轮远洋航行 绿色科技内核让船舶顺利“借东风”",
+   "source": "央视要闻",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/15/ARTIgwVIUFClGEjWH3KDxemD261215.shtml",
+   "time": "12-15 17:39",
+   "summary": "12月15日，全球首艘风帆助力甲醇双燃料矿砂船在山东青岛交付。该船采用旋筒风帆与绿色甲醇双燃料发动机相结合的动力推进方案，未来将执行中国和巴西航线远洋矿砂运输任务。该船全长339.9米、型宽62米，最大装载量达32.5万吨。与普通船舶不同，该船甲板上安装了5套5米乘35米规格的旋筒风帆，这些风帆使用玻璃纤维复合材料打造，经过空气动力学优化设计，能产生辅助推力。",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -2503,12 +4207,12 @@
    "engine": "规则"
   },
   {
-   "title": "OECD Oil Stocks Keep Draining as US Emergency Reserve Falls",
-   "source": "OilPrice",
-   "lang": "en",
-   "link": "https://oilprice.com/Energy/Crude-Oil/OECD-Oil-Stocks-Keep-Draining-as-US-Emergency-Reserve-Falls.html",
-   "time": "12-15 00:00",
-   "summary": "Commercial oil inventories in OECD countries fell by 38.7 million barrels in October to 2.74 billion barrels, OPEC said in its monthly report on Monday. That leaves stocks 205.5 million barrels below the 2015-2019 average and 89.8 million barrels lower than a year earlier. The U.S. Strategic Petrole",
+   "title": "美国立法解禁超音速民航",
+   "source": "央视要闻",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/15/ARTIFoI5ZFglNWtWfVBMvjc7261215.shtml",
+   "time": "12-15 17:24",
+   "summary": "美国国会众议院14日批准《超音速航空现代化法案》，拟解除一项施行50多年的禁令，将允许民用飞机在所产生音爆对地面影响不超标的前提下，在美国陆地上空以超音速飞行。该法案此前已获国会参议院通过，待总统特朗普签署后即可完成立法。",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -2571,12 +4275,284 @@
    "engine": "规则"
   },
   {
-   "title": "ECB selects design for new euro banknotes",
-   "source": "欧洲央行",
-   "lang": "en",
-   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
-   "time": "12-15 00:40",
-   "summary": "",
+   "title": "《生产安全事故隐患排查治理条例》公布 明年1月1日起施行",
+   "source": "央视要闻",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/15/ARTI2LDBxEdmNR2VlQKLQ7zK261215.shtml",
+   "time": "12-15 17:23",
+   "summary": "《生产安全事故隐患排查治理条例》（以下简称《条例》）日前公布，自2027年1月1日起施行。《条例》旨在深入排查治理生产安全事故隐患，提升排查治理质量和效果，推动安全生产治理模式向事前预防转型，防止和减少生产安全事故，保障人民群众生命和财产安全。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "从前11个月“成绩单”看中国经济“稳中有进”向新向优",
+   "source": "央视要闻",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/15/ARTIomXeZXXJDYBpUABLXBSG261215.shtml",
+   "time": "12-15 17:08",
+   "summary": "国家统计局发布的最新数据显示，全年全国粮食产量14447亿斤，比上年增加149.4亿斤，增长1.0%，连续3年稳定在1.4万亿斤以上。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "原四川银监局党委书记、局长王筠权一审被判无期徒刑",
+   "source": "央视要闻",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/15/ARTI4hjWCECdOV596ncOnCSu261215.shtml",
+   "time": "12-15 17:00",
+   "summary": "2026年12月15日，四川省遂宁市中级人民法院一审公开宣判原四川银监局党委书记、局长王筠权受贿案，对被告人王筠权以受贿罪判处无期徒刑，剥夺政治权利终身，并处没收个人全部财产；对查扣在案的王筠权受贿所得财物及孳息依法予以追缴，上缴国库。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "新一代全国产超节点发布 进一步提升我国高端算力供给能力",
+   "source": "央视要闻",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/15/ARTIyf8zpNOJwZvx5ZofRui9261215.shtml",
+   "time": "12-15 16:51",
+   "summary": "记者从国家先进计算产业创新中心了解到，新一代全国产超节点12月15日发布，将促进我国高端算力供给能力进一步提升，为算力网建设提供技术支撑。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "冻雨科普 | 雨落成冰，冻雨有哪些危害？如何防御？",
+   "source": "央视要闻",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/15/ARTIlHAqK3ZkOjAT6HJgL4wm261215.shtml",
+   "time": "12-15 16:26",
+   "summary": "受温度条件影响，这次雨雪过程降水相态比较复杂。有些地方会先下雨，再转雨夹雪，再转纯雪或冰粒，还有一些地方直接出现冻雨。为什么会出现这种情况，我们来听听专家怎么说。",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -2639,84 +4615,12 @@
    "engine": "规则"
   },
   {
-   "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
-   "source": "欧洲央行",
-   "lang": "en",
-   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
-   "time": "12-14 23:00",
-   "summary": "",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 1,
-    "score": 58.0,
-    "strength": "中",
-    "label": "利多",
-    "drivers": [
-     "欧央行分化"
-    ],
-    "chain": "欧央行转鸽 → 欧美利差扩大 → 美元↑ / EUR/USD↓",
-    "reverse_risk": "",
-    "main_force": "主力偏多",
-    "radar": {
-     "level": "A",
-     "bomb": false,
-     "long_pct": 79.0,
-     "short_pct": 21.0,
-     "strength": "中",
-     "drivers": [
-      "欧央行分化"
-     ],
-     "text": "A级异动 · 多79.0% / 空21.0%"
-    }
-   },
-   "confidence": 0.53,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "“十五五”时期北京将创新数智化场景 打造全域智能之城",
-   "source": "中新网财经",
+   "title": "特写：风雪里的震区救援",
+   "source": "央视要闻",
    "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748951.shtml",
-   "time": "12-15 15:44",
-   "summary": "中新社北京12月15日电 (记者 徐婧)“十五五”时期，北京将持续提升城市数智化建设效能和发展水平。到2030年，北京将率先建成国家数据要素市场化配置改革综合示范区，打造国际一流的全域智能之城。",
+   "link": "https://news.cctv.com/2026/12/15/ARTIBBLdfAcVKiAdpidnqRrW261215.shtml",
+   "time": "12-15 16:19",
+   "summary": "12月14日5时13分许，甘肃省白银市会宁县发生5.8级地震。地震发生后，各方救援力量冒着严寒和风雪，第一时间驰援震区，多支专业消防救援队伍与民间救援力量从各地赶来。",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -2779,692 +4683,12 @@
    "engine": "规则"
   },
   {
-   "title": "11月中国一线城市房价同比由降转涨",
-   "source": "中新网财经",
+   "title": "除了产品还有场景，更多人“为感觉买单”（推动消费扩容提质）",
+   "source": "央视要闻",
    "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748947.shtml",
-   "time": "12-15 15:39",
-   "summary": "中新社北京12月15日电 (记者 庞无忌)中国国家统计局15日发布的数据显示，2026年11月份，70个大中城市中，一线城市商品住宅销售价格同比由降转涨；二三线城市同比降幅继续收窄。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "快速行动！建设银行全力做好甘肃白银市会宁县抗震救灾金融服务工作",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748964.shtml",
-   "time": "12-15 15:32",
-   "summary": "12月14日5时13分，甘肃省白银市会宁县发生5.8级地震。地震发生后，建设银行第一时间启动抗震救灾应急机制，积极配合当地政府抢险救援工作部署。建设银行甘肃省分行迅速了解受灾地区情况，统筹做好抗震救灾和金融服务工作，以最快速度、最实举措保障震区金融服务畅通。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "11月中国工业机器人产量同比增长17.2%",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748943.shtml",
-   "time": "12-15 15:23",
-   "summary": "中新社北京12月15日电 (记者 王恩博)中国国家统计局新闻发言人付凌晖在15日举行的国新办新闻发布会上说，今年11月份，中国工业生产稳定增长，装备制造业和高技术制造业支撑明显，工业机器人产量同比增长17.2%，3D打印设备、锂离子电池产量同比分别增长75.3%、27.7%。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "中国国家统计局：人工智能对经济的赋能作用逐步显现",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748942.shtml",
-   "time": "12-15 15:21",
-   "summary": "中新社北京12月15日电 (记者 王恩博)中国国家统计局新闻发言人付凌晖15日在国新办新闻发布会上说，今年以来，人工智能对中国经济的赋能作用逐步显现。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "动态和声音感知能力出圈 GPT-6.3 Astra究竟强在哪？",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748925.shtml",
-   "time": "12-15 15:19",
-   "summary": "原生音视频理解能力“令人震撼”，GPT-6.3 Astra让模型首次学会主动看、主动听",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "（年终特稿）“限定经济”打开消费新空间",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748941.shtml",
-   "time": "12-15 15:18",
-   "summary": "中新社北京12月15日电 题：“限定经济”打开消费新空间",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "A股收评：超3200只个股飘绿，沪指收跌，深指、创业板指收涨",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748954.shtml",
-   "time": "12-15 15:11",
-   "summary": "A股收评：超3200只个股飘绿，沪指收跌，深指、创业板指收涨；燃气、半导体、港口上涨；保险、餐饮旅游、软件下跌；抗量子密码概念大跌",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "二手房交易占比过半，存量活力筑基楼市信心",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748922.shtml",
-   "time": "12-15 15:11",
-   "summary": "2026年中央经济工作会议提出，构建房地产发展新模式是推动经济转型发展的一项重要举措，要求坚定不移控增量、分类施策去库存，完善住房需求支持政策，鼓励地方积极探索城市更新可持续发展模式，推动房地产发展新模式基础制度平稳落地，努力稳住房地产市场。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "前11月中国社会消费商品和服务零售总额同比增长2.5%",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748948.shtml",
-   "time": "12-15 15:11",
-   "summary": "中新社北京12月15日电 (记者 王恩博)中国国家统计局15日公布，1—11月份，全国社会消费商品和服务零售总额同比增长2.5%，其中服务零售额增长4.9%，商品零售额增长0.8%。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "12月15日“农产品批发价格200指数”比昨天上升0.89个点",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748934.shtml",
-   "time": "12-15 14:51",
-   "summary": "中新网12月15日电 据农业农村部网站消息，据农业农村部监测，12月15日“农产品批发价格200指数”为116.90，比昨天上升0.89个点，“菜篮子”产品批发价格指数为117.44，比昨天上升1.04个点。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "大厂砸了千亿为何还缺算力？",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748908.shtml",
-   "time": "12-15 13:44",
-   "summary": "显卡和内存悄悄涨了不少，中端手机普遍贵了几百元",
+   "link": "https://news.cctv.com/2026/12/15/ARTIwdPv5DomZpVC1cp1JNPB261215.shtml",
+   "time": "12-15 16:18",
+   "summary": "机器人互动、致力于优化睡眠体验的健康管理、营造沉浸性公共空间的茶馆，体验消费正以更加多元的形态融入日常生活。",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -3527,12 +4751,12 @@
    "engine": "规则"
   },
   {
-   "title": "新建重庆至万州高速铁路进入运行试验阶段",
-   "source": "中新网财经",
+   "title": "俄罗斯学者：让“全球南方”成为全球经济治理的重要力量",
+   "source": "央视要闻",
    "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748907.shtml",
-   "time": "12-15 13:40",
-   "summary": "中新社重庆12月15日电 (张旭)中国铁路成都局集团有限公司15日发布消息称，当日，55902次检测列车从重庆东站驶出，标志着新建重庆至万州高速铁路(以下简称“渝万高铁”)正式进入运行试验阶段，为后续开通运营奠定坚实基础。",
+   "link": "https://news.cctv.com/2026/12/15/ARTIUA5RVcs43sdbLjeHhNA9261215.shtml",
+   "time": "12-15 16:18",
+   "summary": "莫斯科国立国际关系学院国际问题研究所首席研究员丹尼斯·库兹涅佐夫表示，俄罗斯和中国在G20、金砖国家等多边平台密切协调立场，有助于加强多边主义，推动“全球南方”国家更深入参与全球决策。",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -3595,556 +4819,12 @@
    "engine": "规则"
   },
   {
-   "title": "午后，三大指数全部翻红，科创50指数拉升涨近1%",
-   "source": "中新网财经",
+   "title": "白俄罗斯称俄乌计划15日至16日进行大规模战俘交换",
+   "source": "央视要闻",
    "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748905.shtml",
-   "time": "12-15 13:19",
-   "summary": "15日午后，A股三大指数全部翻红，科创50指数拉升涨近1%，创业板指早盘一度跌超1%。全市超2300只个股上涨。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "今年前11个月民企发债规模同比增长超三成 融资不再“一条腿走路”",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748893.shtml",
-   "time": "12-15 12:58",
-   "summary": "做生意的朋友可能比较关心两件事：钱好不好借，利息高不高。今年有一个明显的变化——企业融资不再只靠银行贷款“一条腿走路”，发债、上市，门路越来越多，这背后是中国金融供给结构的深层调整。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "海南自贸港中欧班列首发",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748888.shtml",
-   "time": "12-15 12:39",
-   "summary": "中新社海口12月15日电 (记者 王子谦)海南自贸港中欧班列(海口—莫斯科)15日在海口首发，海南连接欧亚大陆的铁路物流新通道正式打通。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "11月中国天然气生产增速加快 电力生产由降转增",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748886.shtml",
-   "time": "12-15 12:37",
-   "summary": "中新社北京12月15日电 (记者 王梦瑶)中国国家统计局15日公布，11月份，中国规模以上工业(以下简称规上工业)原油生产稳定增长，天然气生产增速加快，电力生产由降转增。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "（经济观察）封关一年，海南以侨为桥链世界",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748885.shtml",
-   "time": "12-15 12:32",
-   "summary": "中新社海口12月15日电 (记者 符宇群)历史上，一批批海南人下南洋谋生计。如今，许多琼侨后裔返乡谋发展，正成为封关后海南自贸港开放与活力的生动写照。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "从软件开发到AI研发 银行科技岗迭代",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748879.shtml",
-   "time": "12-15 12:11",
-   "summary": "12月，江西裕民银行发布市场化招聘公告，为其总行信息科技部招纳人工智能(AI)研发工程师。在一众传统金融岗位中，这一岗位颇为醒目。岗位职责覆盖从0到1搭建大模型应用平台、智能体研发、场景落地及工程化治理全流程。任职要求为硕士及以上学历，需掌握NLP、Embedding、RAG、模型微调与评测等技术，并熟悉私有化部署、模型输出审计、权限控制与成本监控。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "海南：贷款投建现代设施农业单户最高贴息200万元",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748872.shtml",
-   "time": "12-15 11:50",
-   "summary": "中新网海口12月15日电 (记者 王晓斌)海南第五批现代设施农业建设贷款贴息申报指南近日印发。从事设施种植、设施畜牧、设施渔业及冷链物流烘干等领域的农业经营主体，符合条件的银行贷款可申请贴息，单户当年获得的贴息资金最高不超过200万元。申报窗口为2027年1月4日至1月5日。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "在“稳”与“进”中看中国经济韧性潜力",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748873.shtml",
-   "time": "12-15 11:40",
-   "summary": "记者 班娟娟 汪子旭",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.35,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "明年1月1日起实施 小汽车等五个品目消费税征收环节调整在即",
-   "source": "中新网财经",
-   "lang": "zh",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748870.shtml",
-   "time": "12-15 11:38",
-   "summary": "记者 韦夏怡",
+   "link": "https://news.cctv.com/2026/12/15/ARTIJoQF2D5pZlJoA6yLy0z5261215.shtml",
+   "time": "12-15 15:53",
+   "summary": "当地时间15日，白俄罗斯方面宣布，俄罗斯与乌克兰计划于2026年12月15日至16日开展大规模战俘交换，由白俄罗斯承担相关组织协调与后勤保障工作。",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -4417,74 +5097,6 @@
    "link": "https://news.cctv.com/2026/12/15/ARTI8nlGeu4awdvWvucj56xn261215.shtml",
    "time": "12-15 15:30",
    "summary": "记者从中国气象局获悉，截至目前，我国累计完成3.5万余公里高速公路浓雾、道路结冰风险地图绘制，覆盖23个省（自治区、直辖市），推动提升恶劣天气交通预警处置精准化、制度化、规范化水平，为交通气象精细化服务和公路安全风险管控提供有力支撑。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "白俄罗斯称俄乌计划15日至16日进行大规模战俘交换",
-   "source": "央视要闻",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/15/ARTIq3PRiyypu2O4V7r0wD8s261215.shtml",
-   "time": "12-15 15:30",
-   "summary": "当地时间15日，白俄罗斯方面宣布，俄罗斯与乌克兰计划于2026年12月15日至16日开展大规模战俘交换，由白俄罗斯承担相关组织协调与后勤保障工作。",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -8567,76 +9179,8 @@
    "engine": "规则"
   },
   {
-   "title": "跟着习爷爷学在纪念馆｜第八集 狭路相逢，勇者胜！",
-   "source": "央视要闻",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/15/ARTIqHy75616XPxViW7RZJqI261215.shtml",
-   "time": "12-15 08:35",
-   "summary": "大渡河激流奔涌，两岸高山壁立千仞，唯一的通道，便是那座悬空的铁索桥。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.35,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
    "title": "建设合作伙伴关系，促进世界经济增长！习近平提出这些重要主张",
-   "source": "央视要闻",
+   "source": "央视国际",
    "lang": "zh",
    "link": "https://news.cctv.com/2026/12/15/ARTISEo1Zj0Qr0rAyXgpnF9L261215.shtml",
    "time": "12-15 08:35",
@@ -8703,280 +9247,8 @@
    "engine": "规则"
   },
   {
-   "title": "全力投入救援救治 切实保障群众生活——各地各部门贯彻落实习近平总书记重要指示精神全力开展会宁5.8级地震抢险救灾",
-   "source": "央视要闻",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/15/ARTIPQmVb3V2RJ43kP4rfZ3L261215.shtml",
-   "time": "12-15 08:18",
-   "summary": "落实习近平总书记重要指示精神，相关地方和部门迅速组织力量全力开展抢险救灾，尽最大努力减少人员伤亡，筑牢守护人民生命财产安全的坚实防线。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "文博日历丨一到冬天 这件盘子上的梅花就“开”了",
-   "source": "央视要闻",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/15/ARTIoVsCZ87YIUA2roKbx0BV261215.shtml",
-   "time": "12-15 07:39",
-   "summary": "一到冬天，自然想到了梅，瓷器里的梅花有多美，冰裂纵横处，朵朵梅花开。三个看点带你认识清康熙仿成化款青花冰梅纹盘。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.35,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "这种蔬菜降压降脂还增强免疫力 可惜营养丰富的部分总是被扔掉",
-   "source": "央视要闻",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/15/ARTI5EAsxytENOOQuBoUVDN3261215.shtml",
-   "time": "12-15 07:33",
-   "summary": "芹菜叶往往是每次择菜时被丢掉的部分，因为它的风味过于突出，而且茎和叶炒熟需要的时间相差较大。可芹菜叶不但能吃，部分营养素含量甚至比芹菜茎还要高。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.35,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "壹视界·微视频｜习主席G20峰会讲话高频词中的“中国智慧”",
-   "source": "央视要闻",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/15/ARTIRl63j1UHowdHlpmXrP1a261215.shtml",
-   "time": "12-15 07:30",
-   "summary": "2013年以来，习近平主席多次出席或主持二十国集团领导人峰会，就世界经济与全球治理的共同关切，提出倡议、推动合作、传递信心。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
    "title": "沙特主导联军称挫败胡塞武装针对利雅得的袭击企图",
-   "source": "央视要闻",
+   "source": "央视国际",
    "lang": "zh",
    "link": "https://news.cctv.com/2026/12/15/ARTIJqvnaAuK671n68Npv0oi261215.shtml",
    "time": "12-15 07:26",
@@ -9043,210 +9315,6 @@
     }
    },
    "confidence": 0.65,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
-   "source": "央视要闻",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/15/ARTIPlyXJKnZYyFYl5KISsTq261215.shtml",
-   "time": "12-15 07:20",
-   "summary": "当地时间12月14日上午，国家主席习近平在迈阿密出席二十国集团领导人第二十一次峰会。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "十年阅读推广 涵养浓郁书香（提升公共文化服务水平）",
-   "source": "央视要闻",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/15/ARTIe3KV9Nnj2SUf5x1xFuLm261215.shtml",
-   "time": "12-15 06:30",
-   "summary": "“泾水读书会”是当地“泾水读书”系列阅读活动中的一项，从2016年起，吕改秀师生三代，见证了“泾水读书”系列文化品牌逐渐成形。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "大国外交最前线丨关乎世界经济、全球治理、人民福祉！现场关注习主席重要讲话",
-   "source": "央视要闻",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/15/ARTIdoEr6P6EwskkVxIbCRHE261215.shtml",
-   "time": "12-15 06:16",
-   "summary": "当地时间12月14日上午，国家主席习近平在迈阿密出席二十国集团领导人第二十一次峰会。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
    "hits": [],
    "engine": "规则"
   },
@@ -13619,12 +13687,12 @@
    "engine": "规则"
   },
   {
-   "title": "沙特主导的多国联军称摧毁一处胡塞武装训练营及据点",
-   "source": "央视国际",
+   "title": "跟着习爷爷学在纪念馆｜第八集 狭路相逢，勇者胜！",
+   "source": "央视国内",
    "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/11/ARTI5XVGeyfkhNdgca1i6iqh261211.shtml",
-   "time": "12-11 04:07",
-   "summary": "当地时间12月10日晚，沙特主导的多国联军发言人图尔基·马利基表示，联军已摧毁也门胡塞武装的一处训练营及用于发动袭击的据点。",
+   "link": "https://news.cctv.com/2026/12/15/ARTIqHy75616XPxViW7RZJqI261215.shtml",
+   "time": "12-15 08:35",
+   "summary": "大渡河激流奔涌，两岸高山壁立千仞，唯一的通道，便是那座悬空的铁索桥。",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -13664,83 +13732,71 @@
     }
    },
    "fx": {
-    "dir": 1,
-    "score": 58.0,
-    "strength": "中",
-    "label": "利多",
-    "drivers": [
-     "美元避险"
-    ],
-    "chain": "风险厌恶 → 美元融资需求与避险流入 → 美元指数↑",
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
     "reverse_risk": "",
-    "main_force": "主力偏多",
+    "main_force": "主力观望",
     "radar": {
-     "level": "A",
+     "level": "普通",
      "bomb": false,
-     "long_pct": 79.0,
-     "short_pct": 21.0,
-     "strength": "中",
-     "drivers": [
-      "美元避险"
-     ],
-     "text": "A级异动 · 多79.0% / 空21.0%"
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
     }
    },
-   "confidence": 0.65,
+   "confidence": 0.35,
    "hits": [],
    "engine": "规则"
   },
   {
-   "title": "欧盟第22轮对俄制裁谈判陷入僵局",
-   "source": "央视国际",
+   "title": "全力投入救援救治 切实保障群众生活——各地各部门贯彻落实习近平总书记重要指示精神全力开展会宁5.8级地震抢险救灾",
+   "source": "央视国内",
    "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/11/ARTIRvNn8VwwLXCVoJKAeuvh261211.shtml",
-   "time": "12-11 02:11",
-   "summary": "由于保加利亚等国提出异议，在多轮磋商后，欧盟成员国9日未能就第22轮对俄制裁方案达成一致，相关谈判陷入僵局。",
+   "link": "https://news.cctv.com/2026/12/15/ARTIPQmVb3V2RJ43kP4rfZ3L261215.shtml",
+   "time": "12-15 08:18",
+   "summary": "落实习近平总书记重要指示精神，相关地方和部门迅速组织力量全力开展抢险救灾，尽最大努力减少人员伤亡，筑牢守护人民生命财产安全的坚实防线。",
    "gold": {
-    "dir": 1,
-    "score": 58.0,
-    "strength": "中",
-    "label": "利多",
-    "drivers": [
-     "避险溢价"
-    ],
-    "chain": "风险事件 → 避险资金流入黄金 → 金价↑",
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
     "reverse_risk": "",
-    "main_force": "主力偏多",
+    "main_force": "主力观望",
     "radar": {
-     "level": "A",
+     "level": "普通",
      "bomb": false,
-     "long_pct": 79.0,
-     "short_pct": 21.0,
-     "strength": "中",
-     "drivers": [
-      "避险溢价"
-     ],
-     "text": "A级异动 · 多79.0% / 空21.0%"
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
     }
    },
    "oil": {
-    "dir": 1,
-    "score": 58.0,
-    "strength": "中",
-    "label": "利多",
-    "drivers": [
-     "供给受限"
-    ],
-    "chain": "俄油出口受限 → 全球可贸易量↓ → 油价↑",
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
     "reverse_risk": "",
-    "main_force": "主力偏多",
+    "main_force": "主力观望",
     "radar": {
-     "level": "A",
+     "level": "普通",
      "bomb": false,
-     "long_pct": 79.0,
-     "short_pct": 21.0,
-     "strength": "中",
-     "drivers": [
-      "供给受限"
-     ],
-     "text": "A级异动 · 多79.0% / 空21.0%"
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
     }
    },
    "fx": {
@@ -13762,19 +13818,153 @@
      "text": "普通级异动 · 多50.0% / 空50.0%"
     }
    },
-   "confidence": 0.83,
-   "hits": [
-    "避险溢价"
-   ],
+   "confidence": 0.47,
+   "hits": [],
    "engine": "规则"
   },
   {
-   "title": "英国暂停向厄立特里亚公民发放访客签证",
-   "source": "央视国际",
+   "title": "壹视界·微视频｜习主席G20峰会讲话高频词中的“中国智慧”",
+   "source": "央视国内",
    "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/11/ARTIjmjXOvG1loKKa5MFWjzQ261211.shtml",
-   "time": "12-11 01:27",
-   "summary": "英国内政部10日宣布，暂停向厄立特里亚公民签发访客签证，以此施压厄方配合接收遣返移民。这是英国首次针对单一国家实施全覆盖访客签证暂停措施。",
+   "link": "https://news.cctv.com/2026/12/15/ARTIRl63j1UHowdHlpmXrP1a261215.shtml",
+   "time": "12-15 07:30",
+   "summary": "2013年以来，习近平主席多次出席或主持二十国集团领导人峰会，就世界经济与全球治理的共同关切，提出倡议、推动合作、传递信心。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
+   "source": "央视国内",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/15/ARTIPlyXJKnZYyFYl5KISsTq261215.shtml",
+   "time": "12-15 07:20",
+   "summary": "当地时间12月14日上午，国家主席习近平在迈阿密出席二十国集团领导人第二十一次峰会。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "大国外交最前线丨关乎世界经济、全球治理、人民福祉！现场关注习主席重要讲话",
+   "source": "央视国内",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/15/ARTIdoEr6P6EwskkVxIbCRHE261215.shtml",
+   "time": "12-15 06:16",
+   "summary": "当地时间12月14日上午，国家主席习近平在迈阿密出席二十国集团领导人第二十一次峰会。",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -15203,550 +15393,6 @@
    "link": "https://news.cctv.com/2026/12/14/ARTIgFamVQxQewgoayrHMvit261214.shtml",
    "time": "12-14 19:32",
    "summary": "12月12日，国家主席习近平致电阿达马·巴罗，祝贺他当选连任冈比亚共和国总统。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩",
-   "source": "央视国内",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/14/ARTIkPMfrm9DyFyuZzUevPAB261214.shtml",
-   "time": "12-14 19:30",
-   "summary": "当地时间12月13日晚，国家主席习近平在迈阿密出席二十国集团峰会期间会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "习近平会见德国总理默茨",
-   "source": "央视国内",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/14/ARTI9mJ0nT4jNk8bxYnCscRV261214.shtml",
-   "time": "12-14 19:27",
-   "summary": "当地时间12月13日晚，国家主席习近平在迈阿密出席二十国集团峰会期间会见德国总理默茨。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
-   "source": "央视国内",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/14/ARTIt4ngL8FHztj5mJLnDPJx261214.shtml",
-   "time": "12-14 19:20",
-   "summary": "当地时间12月13日上午，国家主席习近平乘专机抵达迈阿密，应美国总统特朗普邀请，出席二十国集团领导人第二十一次峰会。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "习近平对甘肃白银市会宁县5.8级地震作出重要指示",
-   "source": "央视国内",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/14/ARTIqb1LGnZlEXYabgG9aPeB261214.shtml",
-   "time": "12-14 19:18",
-   "summary": "12月14日5时13分许，甘肃白银市会宁县发生5.8级地震，造成重大人员伤亡。地震发生后，党中央、国务院高度重视。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "国家卫生健康委迅速支持开展会宁5.8级地震医疗救治工作",
-   "source": "央视国内",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/14/ARTIKQ7FIlsugt95hEW7Feqd261214.shtml",
-   "time": "12-14 19:10",
-   "summary": "据国家卫生健康委，12月14日5时13分，甘肃白银市会宁县发生5.8级地震，造成人员伤亡。国家卫生健康委迅速派员赶赴当地，全力支持地震灾区做好伤员医疗救治、心理疏导和卫生防疫等工作。派出创伤、重症、骨科和心理等6个专业共15名国家专家赶赴灾区、进驻收治医院，集结5支国家紧急医学救援队伍待命，尽最大努力减少损失。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "雨雪冰冻天气持续 铁路部门调整列车开行方案",
-   "source": "央视国内",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/14/ARTIbZLff40HwihTM0jxsANJ261214.shtml",
-   "time": "12-14 18:50",
-   "summary": "我国中东部大范围雨雪冰冻天气仍在持续。为确保铁路运输和旅客出行安全，15日，国铁上海局对沪蓉铁路、宁杭高铁、宁安高铁、合福高铁、合杭高铁、合新高铁等线路部分途经列车，采取临时停运、限速运行、区段折返、缩短运行区间等措施。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "两部门调度部署低温雨雪冰冻灾害防范应对工作",
-   "source": "央视国内",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/14/ARTIk9N9Fo88DLXcxlf784zy261214.shtml",
-   "time": "12-14 18:50",
-   "summary": "12月14日，国家防灾减灾救灾委员会办公室、应急管理部继续组织交通运输部、中国气象局、国家能源局等部门和单位以及河南、湖北、湖南等省份专题会商，研判大范围雨雪冰冻天气形势，对重点地区、重点领域防范应对工作再部署、再落实。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "中央财办有关负责同志详解2026年中央经济工作会议精神",
-   "source": "央视国内",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/14/ARTI31BEx0TlU4s12T8IFb7l261214.shtml",
-   "time": "12-14 18:49",
-   "summary": "当前经济形势怎么看？明年经济工作如何推进？聚焦舆论热点关切，中央财办有关负责同志会后第一时间接受中央主要媒体采访，通过十问十答深入解读中央经济工作会议精神。",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -20451,35 +20097,35 @@
  },
  "quotes": {
   "XAU": {
-   "price": 3710.67,
+   "price": 3702.73,
    "prev_close": 3729.7831765145993,
    "high": 3711.66,
    "low": 3652.81,
-   "time": "15:49:00",
+   "time": "17:57:00",
    "src": "新浪外盘"
   },
   "XAG": {
-   "price": 42.94,
+   "price": 42.82,
    "prev_close": 41.93,
    "high": 42.97,
    "low": 41.76,
-   "time": "15:49:00",
+   "time": "17:57:00",
    "src": "新浪外盘"
   },
   "CL": {
-   "price": 77.798,
+   "price": 77.073,
    "prev_close": 77.52,
    "high": 78.05,
-   "low": 76.91,
-   "time": "15:49:56",
+   "low": 76.9,
+   "time": "17:57:13",
    "src": "新浪外盘"
   },
   "OIL": {
-   "price": 84.9,
+   "price": 84.003,
    "prev_close": 84.78,
    "high": 85.24,
-   "low": 84.03,
-   "time": "15:49:52",
+   "low": 83.83,
+   "time": "17:57:18",
    "src": "新浪外盘"
   },
   "EURUSD": {
