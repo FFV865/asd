@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-16 22:48:07",
+ "updated": "2026-12-16 23:38:48",
  "mode": {
   "news": "FREE",
   "quote": "FREE",
   "llm": "PAID"
  },
  "source": {
-  "news": "FREE:美联储/CNBC市场/OilPrice/美国能源署EIA/中新网财经/欧洲央行",
+  "news": "FREE:美联储/CNBC市场/OilPrice/美国能源署EIA/欧洲央行/新浪财经",
   "quote": "FREE"
  },
  "keys": {
@@ -21,20 +21,20 @@
   "行情：免费公开页（低频）→ 填 ITICK_KEY 升级实时源"
  ],
  "errors": [
-  "路透商业:URLError",
-  "FXStreet:HTTPError",
-  "OPEC公告:HTTPError",
-  "华尔街见闻:URLError",
   "和讯宏观:URLError",
   "和讯股票:URLError",
-  "美国财政部:HTTPError",
-  "Kitco黄金:HTTPError"
+  "华尔街见闻:URLError",
+  "路透商业:URLError",
+  "OPEC公告:HTTPError",
+  "FXStreet:HTTPError",
+  "Kitco黄金:HTTPError",
+  "美国财政部:HTTPError"
  ],
  "stats": {
   "quotes": 21,
-  "news": 273,
-  "picked": 273,
-  "judged": 273
+  "news": 271,
+  "picked": 271,
+  "judged": 271
  },
  "agg": {
   "gold": {
@@ -44,12 +44,12 @@
   },
   "oil": {
    "label": "中性",
-   "score": 0.8,
+   "score": 0.9,
    "n": 4
   },
   "fx": {
    "label": "中性",
-   "score": 3.1,
+   "score": 3.2,
    "n": 15
   }
  },
@@ -127,7 +127,7 @@
    "source": "CNBC市场",
    "lang": "en",
    "link": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
-   "time": "12-16 14:38",
+   "time": "12-16 15:18",
    "summary": "Micron will manufacture specialty memory for Apple's cellular modems at its facility in Virginia.",
    "gold": {
     "dir": 0,
@@ -259,12 +259,12 @@
    "engine": "规则"
   },
   {
-   "title": "Supreme Court to hear Trump appeal in $83M E. Jean Carroll case",
+   "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
    "source": "CNBC市场",
    "lang": "en",
    "link": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
-   "time": "12-16 14:45",
-   "summary": "",
+   "time": "12-16 15:28",
+   "summary": "President Trump was found liable for defaming the writer E. Jean Carroll when he denied her allegation that he raped her in a New York City department story.",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -327,12 +327,12 @@
    "engine": "规则"
   },
   {
-   "title": "The mortgage market is 'frozen,' says MBA economist",
+   "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
    "source": "CNBC市场",
    "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/16/the-mortgage-market-is-frozen-says-mba-economist.html",
-   "time": "12-16 12:00",
-   "summary": "Mortgage demand hasn't been moving for several weeks, even as interest rates come down very slightly. Borrowers and buyers alike are finding little incentive.",
+   "link": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
+   "time": "12-16 15:27",
+   "summary": "Homebuilder sentiment in December dropped to a 15-year low, as builders struggle with higher interest rates, economic uncertainty and higher costs.",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -390,7 +390,7 @@
      "text": "普通级异动 · 多50.0% / 空50.0%"
     }
    },
-   "confidence": 0.35,
+   "confidence": 0.47,
    "hits": [],
    "engine": "规则"
   },
@@ -463,12 +463,12 @@
    "engine": "规则"
   },
   {
-   "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+   "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
    "source": "CNBC市场",
    "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
-   "time": "12-16 07:58",
-   "summary": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
+   "link": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+   "time": "12-16 15:20",
+   "summary": "Samsung ups Texas spend to $133 billion for three new U.S. chip plants as Texas fab race heats up.",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -526,75 +526,7 @@
      "text": "普通级异动 · 多50.0% / 空50.0%"
     }
    },
-   "confidence": 0.35,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
-   "source": "CNBC市场",
-   "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
-   "time": "12-16 14:06",
-   "summary": "Apple is tying access to its most advanced AI features to paid iCloud+ subscriptions, creating a new way to monetize AI through its existing services business.",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.35,
+   "confidence": 0.47,
    "hits": [],
    "engine": "规则"
   },
@@ -735,6 +667,210 @@
    "engine": "规则"
   },
   {
+   "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+   "source": "CNBC市场",
+   "lang": "en",
+   "link": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+   "time": "12-16 07:58",
+   "summary": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "WNBA MVP A'ja Wilson says the league needs a ‘player-first’ commissioner",
+   "source": "CNBC市场",
+   "lang": "en",
+   "link": "https://www.cnbc.com/2026/12/16/wnba-mvp-aja-wilson-says-league-needs-a-player-first-commissioner.html",
+   "time": "12-16 15:28",
+   "summary": "The WNBA is searching for a new commissioner. Five-time MVP A'ja Wilson has some ideas.",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
+   "source": "CNBC市场",
+   "lang": "en",
+   "link": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
+   "time": "12-16 14:58",
+   "summary": "Apple is tying access to its most advanced AI features to paid iCloud+ subscriptions, creating a new way to monetize AI through its existing services business.",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
    "title": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
    "source": "CNBC市场",
    "lang": "en",
@@ -809,6 +945,142 @@
    "link": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
    "time": "12-16 10:21",
    "summary": "The G20’s Doral Declaration prioritizes growth and energy security, uses Trump’s term for AI and omits climate change and the war in Ukraine.",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "Property Play: Major technology partnership announced to make buildings healthier",
+   "source": "CNBC市场",
+   "lang": "en",
+   "link": "https://www.cnbc.com/2026/12/16/major-technology-partnership-announced-to-make-buildings-healthier.html",
+   "time": "12-16 15:14",
+   "summary": "The International WELL Building Institute, or IWBI, just announced a new partnership with 50 technology and testing companies to help make spaces healthier.",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
+   "source": "CNBC市场",
+   "lang": "en",
+   "link": "https://www.cnbc.com/investingclub/2026/12/16/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+   "time": "12-16 14:06",
+   "summary": "Futures are largely in the green this morning. Will it hold? Will we finally see some conviction?",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -1143,74 +1415,6 @@
    "engine": "规则"
   },
   {
-   "title": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
-   "source": "CNBC市场",
-   "lang": "en",
-   "link": "https://www.cnbc.com/investingclub/2026/12/16/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html",
-   "time": "12-16 14:06",
-   "summary": "Futures are largely in the green this morning. Will it hold? Will we finally see some conviction?",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
    "title": "H&R Block to pay $5 million in refunds in free tax filing settlement",
    "source": "CNBC市场",
    "lang": "en",
@@ -1347,12 +1551,12 @@
    "engine": "规则"
   },
   {
-   "title": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
-   "source": "CNBC市场",
+   "title": "India’s Crude Oil Imports Slump 16% to Three-Month Low",
+   "source": "OilPrice",
    "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
-   "time": "12-15 16:13",
-   "summary": "Airbus is expanding its factory footprint in North Carolina and will increase production of fuselages for its A350 wide-body airplanes.",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Crude-Oil-Imports-Slump-16-to-Three-Month-Low.html",
+   "time": "12-16 23:30",
+   "summary": "India’s crude oil imports slumped by 16% in November from October, government data showed on Wednesday, as high October crude prices deterred purchases. Total crude oil imports in India dropped to 19.65 million tons, or about 4.8 million barrels per day (bpd) last month, down from the record high of",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -1415,80 +1619,12 @@
    "engine": "规则"
   },
   {
-   "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
-   "source": "CNBC市场",
+   "title": "BP Shares Sink as New CEO Unveils Major Strategic Overhaul",
+   "source": "OilPrice",
    "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
-   "time": "12-15 20:25",
-   "summary": "The platform has listed perpetual futures on 55 stocks, including JPMorgan, McDonald's, Berkshire Hathaway, Nvidia and Apple.",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "Principal’s 401(k) accounts are back online after outage. What to check when you log in",
-   "source": "CNBC市场",
-   "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/15/principal-401k-outage-what-to-check.html",
-   "time": "12-15 19:13",
-   "summary": "Principal says 401(k) access is back after a roughly 12-day outage. Experts say to check payroll contributions and withdrawals, transfers and pending requests.",
+   "link": "https://oilprice.com/Energy/Energy-General/BP-Shares-Sink-as-New-CEO-Unveils-Major-Strategic-Overhaul.html",
+   "time": "12-16 23:00",
+   "summary": "BP’s shares slumped on Tuesday after the energy major laid out plans to double down on its cost-cutting agenda and halve its borrowing in a new strategic overhaul. At a capital markets day in New York, chief executive Meg O’Neill vowed to step up the hydrocarbon giant’s drive to shore up its balance",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -2435,12 +2571,12 @@
    "engine": "规则"
   },
   {
-   "title": "Inside Saudi Arabia’s Plan to Make the Strait of Hormuz Obsolete",
-   "source": "OilPrice",
+   "title": "ECB selects design for new euro banknotes",
+   "source": "欧洲央行",
    "lang": "en",
-   "link": "https://oilprice.com/Energy/Crude-Oil/Inside-Saudi-Arabias-Plan-to-Make-the-Strait-of-Hormuz-Obsolete.html",
-   "time": "12-16 04:00",
-   "summary": "Work on finalising the landmark energy and infrastructure cooperation memoranda of understanding (MoUs) signed on 11 October by Saudi Arabia with Qatar, Kuwait and Egypt has dramatically accelerated following the recent spate of attacks by the Iran-backed Houthis on high-profile targets in the Kingd",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+   "time": "12-15 00:40",
+   "summary": "",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -2498,17 +2634,17 @@
      "text": "普通级异动 · 多50.0% / 空50.0%"
     }
    },
-   "confidence": 0.47,
+   "confidence": 0.35,
    "hits": [],
    "engine": "规则"
   },
   {
-   "title": "Russian Crude at Sea Hits Record 155 Million Barrels",
-   "source": "OilPrice",
+   "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+   "source": "欧洲央行",
    "lang": "en",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/Russian-Crude-at-Sea-Hits-Record-155-Million-Barrels.html",
-   "time": "12-16 04:00",
-   "summary": "Russian crude oil volumes at sea have reached a record 155 million barrels, according to shipping analytics firm Kpler, as refinery disruptions and longer shipping routes leave more Russian oil aboard tankers. The growing volume doesn't necessarily mean Russia is struggling to find buyers. According",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+   "time": "12-14 23:00",
+   "summary": "",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -2548,25 +2684,29 @@
     }
    },
    "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
+    "dir": 1,
+    "score": 58.0,
+    "strength": "中",
+    "label": "利多",
+    "drivers": [
+     "欧央行分化"
+    ],
+    "chain": "欧央行转鸽 → 欧美利差扩大 → 美元↑ / EUR/USD↓",
     "reverse_risk": "",
-    "main_force": "主力观望",
+    "main_force": "主力偏多",
     "radar": {
-     "level": "普通",
+     "level": "A",
      "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
+     "long_pct": 79.0,
+     "short_pct": 21.0,
+     "strength": "中",
+     "drivers": [
+      "欧央行分化"
+     ],
+     "text": "A级异动 · 多79.0% / 空21.0%"
     }
    },
-   "confidence": 0.47,
+   "confidence": 0.53,
    "hits": [],
    "engine": "规则"
   },
@@ -3999,12 +4139,12 @@
    "engine": "规则"
   },
   {
-   "title": "ECB selects design for new euro banknotes",
-   "source": "欧洲央行",
-   "lang": "en",
-   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
-   "time": "12-15 00:40",
-   "summary": "",
+   "title": "优中选优！2027年主要粮油作物优良品种和技术模式发布",
+   "source": "央视要闻",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/16/ARTIg93w2ZtRecwdV8l4TRj0261216.shtml",
+   "time": "12-16 23:13",
+   "summary": "今天，农业农村部印发《2027年国家主要粮油作物优良品种和技术模式》，聚焦水稻、小麦、玉米、大豆、油菜五种主要粮油作物，优中选优遴选出优良品种100个、配套技术模式33项，通过加快品种技术落地应用，为粮油作物大面积单产提升提供有力支撑。",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -4062,17 +4202,17 @@
      "text": "普通级异动 · 多50.0% / 空50.0%"
     }
    },
-   "confidence": 0.35,
+   "confidence": 0.47,
    "hits": [],
    "engine": "规则"
   },
   {
-   "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
-   "source": "欧洲央行",
-   "lang": "en",
-   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
-   "time": "12-14 23:00",
-   "summary": "",
+   "title": "运筹帷幄谋大势 自信从容显担当——中共中央政治局委员、外交部长王毅谈习近平主席赴美国出席二十国集团领导人第二十一次峰会",
+   "source": "央视要闻",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/16/ARTIxVQI2QiYiyWreGfDWSwo261216.shtml",
+   "time": "12-16 23:11",
+   "summary": "2026年12月13日至16日，国家主席习近平应邀赴美国出席二十国集团（G20）领导人第二十一次峰会。行程结束之际，中共中央政治局委员、外交部长王毅向随行记者介绍此访情况。",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -4112,29 +4252,93 @@
     }
    },
    "fx": {
-    "dir": 1,
-    "score": 58.0,
-    "strength": "中",
-    "label": "利多",
-    "drivers": [
-     "欧央行分化"
-    ],
-    "chain": "欧央行转鸽 → 欧美利差扩大 → 美元↑ / EUR/USD↓",
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
     "reverse_risk": "",
-    "main_force": "主力偏多",
+    "main_force": "主力观望",
     "radar": {
-     "level": "A",
+     "level": "普通",
      "bomb": false,
-     "long_pct": 79.0,
-     "short_pct": 21.0,
-     "strength": "中",
-     "drivers": [
-      "欧央行分化"
-     ],
-     "text": "A级异动 · 多79.0% / 空21.0%"
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
     }
    },
-   "confidence": 0.53,
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "习近平圆满结束出席二十国集团领导人第二十一次峰会",
+   "source": "央视要闻",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/16/ARTImiz1qgnZY1G6yVlfLO9P261216.shtml",
+   "time": "12-16 23:03",
+   "summary": "当地时间12月16日上午，国家主席习近平结束出席二十国集团领导人第二十一次峰会，离开迈阿密返回北京。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
    "hits": [],
    "engine": "规则"
   },
@@ -8852,210 +9056,6 @@
    "engine": "规则"
   },
   {
-   "title": "全国用电突破历史度冬极值 电力供应平稳",
-   "source": "央视要闻",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/16/ARTICXjjRuHo8fAkYSs2yGAg261216.shtml",
-   "time": "12-16 09:27",
-   "summary": "国家能源局发布的数据显示，昨天，全国最大电力负荷达到14.53亿千瓦，突破历史度冬极值。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "充电宝乘机新规征求意见 3C认证的旧充电宝还能上飞机吗？",
-   "source": "央视要闻",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/16/ARTIDwLKPks0YQnSzPxw8Z8L261216.shtml",
-   "time": "12-16 09:22",
-   "summary": "坐飞机随身带充电宝，已经是很多旅客出行的习惯。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "超4000万部手机定位信息泄露 这个权限建议用完即关",
-   "source": "央视要闻",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/16/ARTIZRBhg3YEgNmfjY2GHtpY261216.shtml",
-   "time": "12-16 09:20",
-   "summary": "近日，《日经亚洲》一项调查披露：海量日本手机定位数据在海外数据市场上流通贩卖，涉及首相官邸、国会议事堂、内阁官房、防卫省及陆海空自卫队等300余处设施。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
    "title": "乌克兰首都基辅遭弹道导弹袭击 7人死亡",
    "source": "央视国际",
    "lang": "zh",
@@ -13636,6 +13636,74 @@
    "engine": "规则"
   },
   {
+   "title": "全国用电突破历史度冬极值 电力供应平稳",
+   "source": "央视国内",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/16/ARTICXjjRuHo8fAkYSs2yGAg261216.shtml",
+   "time": "12-16 09:27",
+   "summary": "国家能源局发布的数据显示，昨天，全国最大电力负荷达到14.53亿千瓦，突破历史度冬极值。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
    "title": "大国外交最前线丨凝聚共识重温初心！从APEC深圳会议到G20迈阿密峰会",
    "source": "央视国内",
    "lang": "zh",
@@ -14118,142 +14186,6 @@
    "link": "https://news.cctv.com/2026/12/16/ARTIzEIEIyNesaEZATlJZvKH261216.shtml",
    "time": "12-16 02:03",
    "summary": "当地时间12月15日，国家主席习近平将在迈阿密出席二十国集团领导人第二十一次峰会第二阶段和第三阶段会议。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "会宁5.8级地震：伤员救治、群众安置、基础设施修复等各项工作加紧展开",
-   "source": "央视国内",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/16/ARTIWtxkBP96ZxK0Og8xrLVx261215.shtml",
-   "time": "12-16 01:39",
-   "summary": "从12月14日晚到12月15日，伤员救治、群众安置、基础设施修复等各项工作，加紧展开。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "国家统计局：发展新质生产力成为投资重点",
-   "source": "央视国内",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/12/16/ARTIvAwCaO6j6Lzl4K48S5Vj261215.shtml",
-   "time": "12-16 00:18",
-   "summary": "今年前11个月，我国加快建设现代化产业体系，发展新质生产力成为投资重点。",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -18670,74 +18602,6 @@
    "confidence": 0.47,
    "hits": [],
    "engine": "规则"
-  },
-  {
-   "title": "我国首次发现南方猛犸象完整头骨化石",
-   "source": "央视科技",
-   "lang": "zh",
-   "link": "https://news.cctv.com/2026/11/28/ARTIJdU236z6vnvTUdNcmsb4261128.shtml",
-   "time": "11-28 21:53",
-   "summary": "记者28日从青海省自然资源厅获悉，青海省地质调查院团队于2026年8月在青海省海南藏族自治州共和县，发现一具保存完好的南方猛犸象头骨化石。经鉴定，这是我国首次发现南方猛犸象完整头骨标本，为欧亚大陆猛犸象迁徙路径、演化时序对比提供了关键实物证据。",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
   }
  ],
  "fx": [
@@ -18745,28 +18609,28 @@
    "group": "主要直盘",
    "code": "EURUSD",
    "name": "欧元/美元",
-   "price": 1.0767,
-   "chg": 0.103,
-   "usd_bear": true,
+   "price": 1.0704,
+   "chg": -0.484,
+   "usd_bear": false,
    "src": "公开汇率(日频)",
-   "tag": "美元承压",
-   "main_force": "主力小幅流入",
+   "tag": "美元偏强",
+   "main_force": "主力小幅流出",
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 51.5,
-    "short_pct": 48.5,
+    "long_pct": 42.7,
+    "short_pct": 57.3,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多51.5% / 空48.5%"
+    "text": "普通级异动 · 多42.7% / 空57.3%"
    }
   },
   {
    "group": "主要直盘",
    "code": "GBPUSD",
    "name": "英镑/美元",
-   "price": 1.2846,
-   "chg": -0.249,
+   "price": 1.2763,
+   "chg": -0.9,
    "usd_bear": false,
    "src": "公开汇率(日频)",
    "tag": "美元偏强",
@@ -18774,39 +18638,39 @@
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 46.3,
-    "short_pct": 53.7,
+    "long_pct": 36.5,
+    "short_pct": 63.5,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多46.3% / 空53.7%"
+    "text": "普通级异动 · 多36.5% / 空63.5%"
    }
   },
   {
    "group": "主要直盘",
    "code": "USDJPY",
    "name": "美元/日元",
-   "price": 161.782,
-   "chg": -0.059,
-   "usd_bear": true,
+   "price": 162.088,
+   "chg": 0.13,
+   "usd_bear": false,
    "src": "公开汇率(日频)",
-   "tag": "美元承压",
-   "main_force": "主力小幅流出",
+   "tag": "美元偏强",
+   "main_force": "主力小幅流入",
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 49.1,
-    "short_pct": 50.9,
+    "long_pct": 51.9,
+    "short_pct": 48.1,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多49.1% / 空50.9%"
+    "text": "普通级异动 · 多51.9% / 空48.1%"
    }
   },
   {
    "group": "主要直盘",
    "code": "USDCHF",
    "name": "美元/瑞郎",
-   "price": 0.8677,
-   "chg": 0.294,
+   "price": 0.8714,
+   "chg": 0.716,
    "usd_bear": false,
    "src": "公开汇率(日频)",
    "tag": "美元偏强",
@@ -18814,59 +18678,59 @@
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 54.4,
-    "short_pct": 45.6,
+    "long_pct": 60.7,
+    "short_pct": 39.3,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多54.4% / 空45.6%"
+    "text": "普通级异动 · 多60.7% / 空39.3%"
    }
   },
   {
    "group": "主要直盘",
    "code": "USDCAD",
    "name": "美元/加元",
-   "price": 1.4415,
-   "chg": 0.001,
+   "price": 1.4467,
+   "chg": 0.36,
    "usd_bear": false,
    "src": "公开汇率(日频)",
-   "tag": "基本持平",
+   "tag": "美元偏强",
    "main_force": "主力小幅流入",
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 50.0,
-    "short_pct": 50.0,
+    "long_pct": 55.4,
+    "short_pct": 44.6,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多50.0% / 空50.0%"
+    "text": "普通级异动 · 多55.4% / 空44.6%"
    }
   },
   {
    "group": "主要直盘",
    "code": "AUDUSD",
    "name": "澳元/美元",
-   "price": 0.6439,
-   "chg": -0.719,
+   "price": 0.64,
+   "chg": -1.33,
    "usd_bear": false,
    "src": "公开汇率(日频)",
    "tag": "美元偏强",
-   "main_force": "主力小幅流出",
+   "main_force": "主力偏空",
    "radar": {
-    "level": "普通",
+    "level": "A",
     "bomb": false,
-    "long_pct": 39.2,
-    "short_pct": 60.8,
-    "strength": "弱",
+    "long_pct": 30.0,
+    "short_pct": 70.0,
+    "strength": "中",
     "drivers": [],
-    "text": "普通级异动 · 多39.2% / 空60.8%"
+    "text": "A级异动 · 多30.0% / 空70.0%"
    }
   },
   {
    "group": "主要直盘",
    "code": "NZDUSD",
    "name": "纽元/美元",
-   "price": 0.5362,
-   "chg": -0.086,
+   "price": 0.5333,
+   "chg": -0.618,
    "usd_bear": false,
    "src": "公开汇率(日频)",
    "tag": "美元偏强",
@@ -18874,19 +18738,19 @@
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 48.7,
-    "short_pct": 51.3,
+    "long_pct": 40.7,
+    "short_pct": 59.3,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多48.7% / 空51.3%"
+    "text": "普通级异动 · 多40.7% / 空59.3%"
    }
   },
   {
    "group": "人民币",
    "code": "USDCNY",
    "name": "在岸人民币",
-   "price": 6.7008,
-   "chg": 0.142,
+   "price": 6.7116,
+   "chg": 0.303,
    "usd_bear": false,
    "src": "公开汇率(日频)",
    "tag": "美元偏强",
@@ -18894,19 +18758,19 @@
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 52.1,
-    "short_pct": 47.9,
+    "long_pct": 54.5,
+    "short_pct": 45.5,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多52.1% / 空47.9%"
+    "text": "普通级异动 · 多54.5% / 空45.5%"
    }
   },
   {
    "group": "人民币",
    "code": "USDHKD",
    "name": "港元",
-   "price": 7.8348,
-   "chg": 0.022,
+   "price": 7.8352,
+   "chg": 0.026,
    "usd_bear": false,
    "src": "公开汇率(日频)",
    "tag": "基本持平",
@@ -18914,19 +18778,139 @@
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 50.3,
-    "short_pct": 49.7,
+    "long_pct": 50.4,
+    "short_pct": 49.6,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多50.3% / 空49.7%"
+    "text": "普通级异动 · 多50.4% / 空49.6%"
    }
   },
   {
    "group": "新兴市场/商品货币",
    "code": "USDSGD",
    "name": "新加坡元",
-   "price": 1.3001,
-   "chg": 0.094,
+   "price": 1.3036,
+   "chg": 0.362,
+   "usd_bear": false,
+   "src": "公开汇率(日频)",
+   "tag": "美元偏强",
+   "main_force": "主力小幅流入",
+   "radar": {
+    "level": "普通",
+    "bomb": false,
+    "long_pct": 55.4,
+    "short_pct": 44.6,
+    "strength": "弱",
+    "drivers": [],
+    "text": "普通级异动 · 多55.4% / 空44.6%"
+   }
+  },
+  {
+   "group": "新兴市场/商品货币",
+   "code": "USDKRW",
+   "name": "韩元",
+   "price": 1355.38,
+   "chg": 2.284,
+   "usd_bear": false,
+   "src": "公开汇率(日频)",
+   "tag": "美元偏强",
+   "main_force": "主力强多",
+   "radar": {
+    "level": "S",
+    "bomb": false,
+    "long_pct": 84.3,
+    "short_pct": 15.7,
+    "strength": "强",
+    "drivers": [],
+    "text": "S级异动 · 多84.3% / 空15.7%"
+   }
+  },
+  {
+   "group": "新兴市场/商品货币",
+   "code": "USDINR",
+   "name": "印度卢比",
+   "price": 92.136,
+   "chg": -0.032,
+   "usd_bear": true,
+   "src": "公开汇率(日频)",
+   "tag": "基本持平",
+   "main_force": "主力小幅流出",
+   "radar": {
+    "level": "普通",
+    "bomb": false,
+    "long_pct": 49.5,
+    "short_pct": 50.5,
+    "strength": "弱",
+    "drivers": [],
+    "text": "普通级异动 · 多49.5% / 空50.5%"
+   }
+  },
+  {
+   "group": "新兴市场/商品货币",
+   "code": "USDZAR",
+   "name": "南非兰特",
+   "price": 17.704,
+   "chg": 0.673,
+   "usd_bear": false,
+   "src": "公开汇率(日频)",
+   "tag": "美元偏强",
+   "main_force": "主力小幅流入",
+   "radar": {
+    "level": "普通",
+    "bomb": false,
+    "long_pct": 60.1,
+    "short_pct": 39.9,
+    "strength": "弱",
+    "drivers": [],
+    "text": "普通级异动 · 多60.1% / 空39.9%"
+   }
+  },
+  {
+   "group": "新兴市场/商品货币",
+   "code": "USDBRL",
+   "name": "巴西雷亚尔",
+   "price": 5.787,
+   "chg": 0.265,
+   "usd_bear": false,
+   "src": "公开汇率(日频)",
+   "tag": "美元偏强",
+   "main_force": "主力小幅流入",
+   "radar": {
+    "level": "普通",
+    "bomb": false,
+    "long_pct": 54.0,
+    "short_pct": 46.0,
+    "strength": "弱",
+    "drivers": [],
+    "text": "普通级异动 · 多54.0% / 空46.0%"
+   }
+  },
+  {
+   "group": "新兴市场/商品货币",
+   "code": "USDMXN",
+   "name": "墨西哥比索",
+   "price": 19.91,
+   "chg": 0.033,
+   "usd_bear": false,
+   "src": "公开汇率(日频)",
+   "tag": "基本持平",
+   "main_force": "主力小幅流入",
+   "radar": {
+    "level": "普通",
+    "bomb": false,
+    "long_pct": 50.5,
+    "short_pct": 49.5,
+    "strength": "弱",
+    "drivers": [],
+    "text": "普通级异动 · 多50.5% / 空49.5%"
+   }
+  },
+  {
+   "group": "新兴市场/商品货币",
+   "code": "USDTRY",
+   "name": "土耳其里拉",
+   "price": 51.28,
+   "chg": 0.09,
    "usd_bear": false,
    "src": "公开汇率(日频)",
    "tag": "美元偏强",
@@ -18940,126 +18924,6 @@
     "drivers": [],
     "text": "普通级异动 · 多51.4% / 空48.6%"
    }
-  },
-  {
-   "group": "新兴市场/商品货币",
-   "code": "USDKRW",
-   "name": "韩元",
-   "price": 1340.96,
-   "chg": 1.196,
-   "usd_bear": false,
-   "src": "公开汇率(日频)",
-   "tag": "美元偏强",
-   "main_force": "主力偏多",
-   "radar": {
-    "level": "A",
-    "bomb": false,
-    "long_pct": 67.9,
-    "short_pct": 32.1,
-    "strength": "中",
-    "drivers": [],
-    "text": "A级异动 · 多67.9% / 空32.1%"
-   }
-  },
-  {
-   "group": "新兴市场/商品货币",
-   "code": "USDINR",
-   "name": "印度卢比",
-   "price": 91.985,
-   "chg": -0.196,
-   "usd_bear": true,
-   "src": "公开汇率(日频)",
-   "tag": "美元承压",
-   "main_force": "主力小幅流出",
-   "radar": {
-    "level": "普通",
-    "bomb": false,
-    "long_pct": 47.1,
-    "short_pct": 52.9,
-    "strength": "弱",
-    "drivers": [],
-    "text": "普通级异动 · 多47.1% / 空52.9%"
-   }
-  },
-  {
-   "group": "新兴市场/商品货币",
-   "code": "USDZAR",
-   "name": "南非兰特",
-   "price": 17.626,
-   "chg": 0.224,
-   "usd_bear": false,
-   "src": "公开汇率(日频)",
-   "tag": "美元偏强",
-   "main_force": "主力小幅流入",
-   "radar": {
-    "level": "普通",
-    "bomb": false,
-    "long_pct": 53.4,
-    "short_pct": 46.6,
-    "strength": "弱",
-    "drivers": [],
-    "text": "普通级异动 · 多53.4% / 空46.6%"
-   }
-  },
-  {
-   "group": "新兴市场/商品货币",
-   "code": "USDBRL",
-   "name": "巴西雷亚尔",
-   "price": 5.785,
-   "chg": 0.219,
-   "usd_bear": false,
-   "src": "公开汇率(日频)",
-   "tag": "美元偏强",
-   "main_force": "主力小幅流入",
-   "radar": {
-    "level": "普通",
-    "bomb": false,
-    "long_pct": 53.3,
-    "short_pct": 46.7,
-    "strength": "弱",
-    "drivers": [],
-    "text": "普通级异动 · 多53.3% / 空46.7%"
-   }
-  },
-  {
-   "group": "新兴市场/商品货币",
-   "code": "USDMXN",
-   "name": "墨西哥比索",
-   "price": 19.912,
-   "chg": 0.043,
-   "usd_bear": false,
-   "src": "公开汇率(日频)",
-   "tag": "基本持平",
-   "main_force": "主力小幅流入",
-   "radar": {
-    "level": "普通",
-    "bomb": false,
-    "long_pct": 50.6,
-    "short_pct": 49.4,
-    "strength": "弱",
-    "drivers": [],
-    "text": "普通级异动 · 多50.6% / 空49.4%"
-   }
-  },
-  {
-   "group": "新兴市场/商品货币",
-   "code": "USDTRY",
-   "name": "土耳其里拉",
-   "price": 51.25,
-   "chg": 0.044,
-   "usd_bear": false,
-   "src": "公开汇率(日频)",
-   "tag": "基本持平",
-   "main_force": "主力小幅流入",
-   "radar": {
-    "level": "普通",
-    "bomb": false,
-    "long_pct": 50.7,
-    "short_pct": 49.3,
-    "strength": "弱",
-    "drivers": [],
-    "text": "普通级异动 · 多50.7% / 空49.3%"
-   }
   }
  ],
  "series": {
@@ -19068,196 +18932,196 @@
    1.0786,
    1.0756,
    1.0767,
-   1.0767
+   1.0704
   ],
   "USDJPY": [
    161.354,
    161.1556,
    161.8775,
    161.7819,
-   161.7819
+   162.0878
   ],
   "USDCNY": [
    6.6788,
    6.68,
    6.6914,
    6.7008,
-   6.7008
+   6.7116
   ],
   "GBPUSD": [
    1.2925,
    1.2935,
    1.2879,
    1.2846,
-   1.2846
+   1.2763
   ]
  },
  "quotes": {
   "XAU": {
-   "price": 3645.06,
+   "price": 3627.78,
    "prev_close": 3700.5869871078953,
    "high": 3706.06,
    "low": 3625.31,
-   "time": "22:47:00",
+   "time": "23:38:00",
    "src": "新浪外盘"
   },
   "XAG": {
-   "price": 41.98,
+   "price": 41.65,
    "prev_close": 42.76,
    "high": 42.83,
-   "low": 41.71,
-   "time": "22:47:00",
+   "low": 41.65,
+   "time": "23:38:00",
    "src": "新浪外盘"
   },
   "CL": {
-   "price": 77.519,
+   "price": 77.444,
    "prev_close": 75.69,
    "high": 77.83,
    "low": 75.44,
-   "time": "22:47:38",
+   "time": "23:38:15",
    "src": "新浪外盘"
   },
   "OIL": {
-   "price": 85.58,
+   "price": 85.482,
    "prev_close": 83.17,
    "high": 85.82,
    "low": 83.1,
-   "time": "22:47:30",
+   "time": "23:38:13",
    "src": "新浪外盘"
   },
   "EURUSD": {
-   "price": 1.0767378581332405,
+   "price": 1.0704189675500777,
    "prev_close": 1.0756269200074975,
-   "high": 1.0767378581332405,
-   "low": 1.0756269200074975,
+   "high": 1.0756269200074975,
+   "low": 1.0704189675500777,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "GBPUSD": {
-   "price": 1.2846468781288778,
+   "price": 1.2762659358393547,
    "prev_close": 1.287853076672629,
    "high": 1.287853076672629,
-   "low": 1.2846468781288778,
+   "low": 1.2762659358393547,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDJPY": {
-   "price": 161.78189641,
+   "price": 162.08780582,
    "prev_close": 161.87754763,
-   "high": 161.87754763,
-   "low": 161.78189641,
+   "high": 162.08780582,
+   "low": 161.87754763,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDCHF": {
-   "price": 0.8677417,
+   "price": 0.87138971,
    "prev_close": 0.86519655,
-   "high": 0.8677417,
+   "high": 0.87138971,
    "low": 0.86519655,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDCAD": {
-   "price": 1.44152954,
+   "price": 1.4466997,
    "prev_close": 1.44150924,
-   "high": 1.44152954,
+   "high": 1.4466997,
    "low": 1.44150924,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "AUDUSD": {
-   "price": 0.643921649751478,
+   "price": 0.6399568146902138,
    "prev_close": 0.6485837496057341,
    "high": 0.6485837496057341,
-   "low": 0.643921649751478,
+   "low": 0.6399568146902138,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "NZDUSD": {
-   "price": 0.5361711255345553,
+   "price": 0.5333162814340949,
    "prev_close": 0.5366309145621442,
    "high": 0.5366309145621442,
-   "low": 0.5361711255345553,
+   "low": 0.5333162814340949,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDCNY": {
-   "price": 6.70083592,
+   "price": 6.71162997,
    "prev_close": 6.69135889,
-   "high": 6.70083592,
+   "high": 6.71162997,
    "low": 6.69135889,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDHKD": {
-   "price": 7.83484752,
+   "price": 7.83517821,
    "prev_close": 7.83313342,
-   "high": 7.83484752,
+   "high": 7.83517821,
    "low": 7.83313342,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDSGD": {
-   "price": 1.3000665,
+   "price": 1.30355274,
    "prev_close": 1.29885125,
-   "high": 1.3000665,
+   "high": 1.30355274,
    "low": 1.29885125,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDKRW": {
-   "price": 1340.96315829,
+   "price": 1355.38191595,
    "prev_close": 1325.11503579,
-   "high": 1340.96315829,
+   "high": 1355.38191595,
    "low": 1325.11503579,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDINR": {
-   "price": 91.98499044,
+   "price": 92.13594268,
    "prev_close": 92.16564811,
    "high": 92.16564811,
-   "low": 91.98499044,
+   "low": 92.13594268,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDZAR": {
-   "price": 17.62550405,
+   "price": 17.70439831,
    "prev_close": 17.58611253,
-   "high": 17.62550405,
+   "high": 17.70439831,
    "low": 17.58611253,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDTRY": {
-   "price": 51.25258923,
+   "price": 51.27602903,
    "prev_close": 51.22982272,
-   "high": 51.25258923,
+   "high": 51.27602903,
    "low": 51.22982272,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDBRL": {
-   "price": 5.78475604,
+   "price": 5.78743719,
    "prev_close": 5.77214192,
-   "high": 5.78475604,
+   "high": 5.78743719,
    "low": 5.77214192,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDMXN": {
-   "price": 19.91217526,
+   "price": 19.91016319,
    "prev_close": 19.90360262,
-   "high": 19.91217526,
+   "high": 19.91016319,
    "low": 19.90360262,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "XAU_DAILY": {
-   "price": 3713.6452696329284,
+   "price": 3656.784450474888,
    "prev_close": 3700.5869871078953,
-   "high": 3713.6452696329284,
-   "low": 3713.6452696329284,
+   "high": 3656.784450474888,
+   "low": 3656.784450474888,
    "src": "公开汇率(日频)"
   }
  }
