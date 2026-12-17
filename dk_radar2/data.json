@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-17 22:45:20",
+ "updated": "2026-12-17 23:38:18",
  "mode": {
   "news": "FREE",
   "quote": "FREE",
   "llm": "PAID"
  },
  "source": {
-  "news": "FREE:美联储/CNBC市场/OilPrice/美国能源署EIA/欧洲央行/中新网财经",
+  "news": "FREE:美联储/CNBC市场/美国能源署EIA/OilPrice/中新网财经/欧洲央行",
   "quote": "FREE"
  },
  "keys": {
@@ -21,14 +21,14 @@
   "行情：免费公开页（低频）→ 填 ITICK_KEY 升级实时源"
  ],
  "errors": [
-  "FXStreet:HTTPError",
-  "和讯宏观:URLError",
-  "和讯股票:URLError",
-  "OPEC公告:HTTPError",
   "路透商业:URLError",
+  "和讯股票:URLError",
+  "和讯宏观:URLError",
+  "FXStreet:HTTPError",
+  "OPEC公告:HTTPError",
+  "Kitco黄金:HTTPError",
   "华尔街见闻:URLError",
-  "美国财政部:HTTPError",
-  "Kitco黄金:HTTPError"
+  "美国财政部:HTTPError"
  ],
  "stats": {
   "quotes": 21,
@@ -49,11 +49,79 @@
   },
   "fx": {
    "label": "中性",
-   "score": 3.2,
-   "n": 16
+   "score": 3.0,
+   "n": 15
   }
  },
  "news": [
+  {
+   "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+   "source": "CNBC市场",
+   "lang": "en",
+   "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+   "time": "12-17 14:32",
+   "summary": "The policymaker noted there are growing signs that while price increases from energy and tariffs are beginning to wane",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
   {
    "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
    "source": "CNBC市场",
@@ -191,12 +259,12 @@
    "engine": "规则"
   },
   {
-   "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+   "title": "Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains",
    "source": "CNBC市场",
    "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-   "time": "12-17 13:11",
-   "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
+   "link": "https://www.cnbc.com/2026/12/17/chipotle-nonstick-grill-liners.html",
+   "time": "12-17 14:46",
+   "summary": "While Chipotle is getting rid of nonstick grill liners, there's no guarantee other chains that use them will follow suit.",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -255,6 +323,74 @@
     }
    },
    "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "New York City Council votes on delivery bill Amazon has fought for months",
+   "source": "CNBC市场",
+   "lang": "en",
+   "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+   "time": "12-17 14:39",
+   "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
    "hits": [],
    "engine": "规则"
   },
@@ -327,12 +463,148 @@
    "engine": "规则"
   },
   {
-   "title": "New York City Council votes on delivery bill Amazon has fought for months",
+   "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
    "source": "CNBC市场",
    "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-   "time": "12-17 14:39",
-   "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
+   "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+   "time": "12-17 12:00",
+   "summary": "Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+   "source": "CNBC市场",
+   "lang": "en",
+   "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+   "time": "12-17 15:30",
+   "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
+   "source": "CNBC市场",
+   "lang": "en",
+   "link": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
+   "time": "12-17 15:08",
+   "summary": "Daniela Amodei, the co-founder and president of Anthropic, is now the richest self-made woman in America, worth roughly $32 billion.",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -469,142 +741,6 @@
    "link": "https://www.cnbc.com/2026/12/17/proptech-funding-falls-in-2026-but-construction-is-a-clear-winner.html",
    "time": "12-17 14:04",
    "summary": "Venture capital investment in property technology fell sharply in 2026, but construction tech attracted funding support.",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
-   "source": "CNBC市场",
-   "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
-   "time": "12-17 12:00",
-   "summary": "Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.35,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
-   "source": "CNBC市场",
-   "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-   "time": "12-17 14:09",
-   "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -807,7 +943,7 @@
    "source": "CNBC市场",
    "lang": "en",
    "link": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
-   "time": "12-17 12:49",
+   "time": "12-17 15:04",
    "summary": "The trial on the Merck and Moderna vaccine will continue as planned until more data mature for a final readout of the treatment regimen's efficacy.",
    "gold": {
     "dir": 0,
@@ -871,12 +1007,12 @@
    "engine": "规则"
   },
   {
-   "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
+   "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
    "source": "CNBC市场",
    "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
-   "time": "12-17 12:17",
-   "summary": "The European Commission accused TikTok of \"neglecting the harmful impact of its addictive design\" on the well-being of users.",
+   "link": "https://www.cnbc.com/investingclub/2026/12/17/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
+   "time": "12-17 14:04",
+   "summary": "Nvidia is up big premarket, and Micron reports earnings tonight.",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -939,12 +1075,80 @@
    "engine": "规则"
   },
   {
-   "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
+   "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
    "source": "CNBC市场",
    "lang": "en",
-   "link": "https://www.cnbc.com/investingclub/2026/12/17/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
-   "time": "12-17 14:04",
-   "summary": "Nvidia is up big premarket, and Micron reports earnings tonight.",
+   "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+   "time": "12-17 15:09",
+   "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
+   "source": "CNBC市场",
+   "lang": "en",
+   "link": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+   "time": "12-17 12:17",
+   "summary": "The European Commission accused TikTok of \"neglecting the harmful impact of its addictive design\" on the well-being of users.",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -1347,80 +1551,12 @@
    "engine": "规则"
   },
   {
-   "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
-   "source": "CNBC市场",
+   "title": "China-U.S. to Keep Working to Extend Trade Truce",
+   "source": "OilPrice",
    "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
-   "time": "12-16 22:11",
-   "summary": "Users of the online trading platform's desktop version reported issues Wednesday morning. The company confirmed it was aware of the issues in the afternoon.",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.35,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
-   "source": "CNBC市场",
-   "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
-   "time": "12-16 23:18",
-   "summary": "TSMC confirmed on Wednesday that it plans to spend $22.6 billion to expand in Texas.",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/China-US-to-Keep-Working-to-Extend-Trade-Truce.html",
+   "time": "12-17 23:30",
+   "summary": "Chinese and U.S. officials will continue to work toward extending the trade truce that expires in early January, the Chinese Ministry of Commerce said on Thursday, following the leaders’ summit in Miami earlier this week. The trade truce followed a summit between U.S. President Donald Trump and Chin",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -1483,12 +1619,12 @@
    "engine": "规则"
   },
   {
-   "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
-   "source": "CNBC市场",
+   "title": "Deadly Russian Missile Strikes Overshadow Record Ukraine Prisoner Exchange",
+   "source": "OilPrice",
    "lang": "en",
-   "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-   "time": "12-17 13:22",
-   "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
+   "link": "https://oilprice.com/Geopolitics/Europe/Deadly-Russian-Missile-Strikes-Overshadow-Record-Ukraine-Prisoner-Exchange.html",
+   "time": "12-17 23:00",
+   "summary": "A Russian ballistic missile attack on Kyiv killed at least seven people and injured 20 others, including four children, according to Ukrainian officials, as Russia and Ukraine carried out what was described as the largest prisoner exchange since the start of Moscow's full-scale invasion. Kyiv Mayor ",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -2431,418 +2567,6 @@
     }
    },
    "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "Oil Jumps as Drones Hit Tankers Off Iraq for a Second Day",
-   "source": "OilPrice",
-   "lang": "en",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Jumps-as-Drones-Hit-Tankers-Off-Iraq-for-a-Second-Day.html",
-   "time": "12-17 04:00",
-   "summary": "Oil prices rose more than 3% on Wednesday, rebounding from four-month lows after U.S. crude stocks fell unexpectedly and drones struck tankers off Iraq for a second day. As of 15:10 a.m. ET, Brent was up 4.18% at $86.65 a barrel, with West Texas Intermediate (WTI) up 3.60% at $78.82. Both benchmarks",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "China’s $40 Billion Push Into Central Asia Reaches Outer Space",
-   "source": "OilPrice",
-   "lang": "en",
-   "link": "https://oilprice.com/Geopolitics/Asia/Chinas-40-Billion-Push-Into-Central-Asia-Reaches-Outer-Space.html",
-   "time": "12-17 03:00",
-   "summary": "Kazakhstan has contracted with China Great Wall Industry Corp. to develop a telecommunications satellite, dubbed KazSat-3R. The turnkey deal covers satellite development, launch and the construction of ground-based control infrastructure in Kazakhstan. The satellite will provide fixed telecommunicat",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.47,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
-   "source": "欧洲央行",
-   "lang": "en",
-   "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
-   "time": "12-17 22:00",
-   "summary": "",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.35,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "Monetary policy decisions",
-   "source": "欧洲央行",
-   "lang": "en",
-   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-   "time": "12-17 21:15",
-   "summary": "",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.35,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "ECB selects design for new euro banknotes",
-   "source": "欧洲央行",
-   "lang": "en",
-   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
-   "time": "12-15 00:40",
-   "summary": "",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "confidence": 0.35,
-   "hits": [],
-   "engine": "规则"
-  },
-  {
-   "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
-   "source": "欧洲央行",
-   "lang": "en",
-   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
-   "time": "12-14 23:00",
-   "summary": "",
-   "gold": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "oil": {
-    "dir": 0,
-    "score": 0.0,
-    "strength": "—",
-    "label": "中性",
-    "drivers": [],
-    "chain": "",
-    "reverse_risk": "",
-    "main_force": "主力观望",
-    "radar": {
-     "level": "普通",
-     "bomb": false,
-     "long_pct": 50.0,
-     "short_pct": 50.0,
-     "strength": "—",
-     "drivers": [],
-     "text": "普通级异动 · 多50.0% / 空50.0%"
-    }
-   },
-   "fx": {
-    "dir": 1,
-    "score": 58.0,
-    "strength": "中",
-    "label": "利多",
-    "drivers": [
-     "欧央行分化"
-    ],
-    "chain": "欧央行转鸽 → 欧美利差扩大 → 美元↑ / EUR/USD↓",
-    "reverse_risk": "",
-    "main_force": "主力偏多",
-    "radar": {
-     "level": "A",
-     "bomb": false,
-     "long_pct": 79.0,
-     "short_pct": 21.0,
-     "strength": "中",
-     "drivers": [
-      "欧央行分化"
-     ],
-     "text": "A级异动 · 多79.0% / 空21.0%"
-    }
-   },
-   "confidence": 0.53,
    "hits": [],
    "engine": "规则"
   },
@@ -4285,6 +4009,278 @@
    "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750594.shtml",
    "time": "12-17 20:52",
    "summary": "中新网西宁12月17日电 (记者 孙睿)西宁海关17日统计，2026年前11个月，青海省外贸进出口64亿元(人民币，下同)，其中出口54.7亿元、进口9.3亿元。11月当月进出口8亿元，创今年单月最大进出口值，同比增长64.9%，增幅为今年单月最大。",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.47,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+   "source": "欧洲央行",
+   "lang": "en",
+   "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+   "time": "12-17 22:00",
+   "summary": "",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "Monetary policy decisions",
+   "source": "欧洲央行",
+   "lang": "en",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "time": "12-17 21:15",
+   "summary": "",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "ECB selects design for new euro banknotes",
+   "source": "欧洲央行",
+   "lang": "en",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+   "time": "12-15 00:40",
+   "summary": "",
+   "gold": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "oil": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "fx": {
+    "dir": 0,
+    "score": 0.0,
+    "strength": "—",
+    "label": "中性",
+    "drivers": [],
+    "chain": "",
+    "reverse_risk": "",
+    "main_force": "主力观望",
+    "radar": {
+     "level": "普通",
+     "bomb": false,
+     "long_pct": 50.0,
+     "short_pct": 50.0,
+     "strength": "—",
+     "drivers": [],
+     "text": "普通级异动 · 多50.0% / 空50.0%"
+    }
+   },
+   "confidence": 0.35,
+   "hits": [],
+   "engine": "规则"
+  },
+  {
+   "title": "四川乐至县医院外发生伤人事件？警方：造谣传谣者已被依法处罚",
+   "source": "央视要闻",
+   "lang": "zh",
+   "link": "https://news.cctv.com/2026/12/17/ARTIVJ0BHMOXdHOElFXTvkLb261217.shtml",
+   "time": "12-17 22:57",
+   "summary": "今年12月，四川乐至警方在工作中发现有网民通过微信群内发布在乐至县人民医院外医护人员救助一伤者的视频，视频中伤者头部流血，身上有数道砍伤的痕迹。",
    "gold": {
     "dir": 0,
     "score": 0.0,
@@ -19491,8 +19487,8 @@
    "group": "主要直盘",
    "code": "EURUSD",
    "name": "欧元/美元",
-   "price": 1.0704,
-   "chg": -0.587,
+   "price": 1.0678,
+   "chg": -0.83,
    "usd_bear": false,
    "src": "公开汇率(日频)",
    "tag": "美元偏强",
@@ -19500,19 +19496,19 @@
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 41.2,
-    "short_pct": 58.8,
+    "long_pct": 37.5,
+    "short_pct": 62.5,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多41.2% / 空58.8%"
+    "text": "普通级异动 · 多37.5% / 空62.5%"
    }
   },
   {
    "group": "主要直盘",
    "code": "GBPUSD",
    "name": "英镑/美元",
-   "price": 1.2763,
-   "chg": -0.652,
+   "price": 1.277,
+   "chg": -0.599,
    "usd_bear": false,
    "src": "公开汇率(日频)",
    "tag": "美元偏强",
@@ -19520,19 +19516,19 @@
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 40.2,
-    "short_pct": 59.8,
+    "long_pct": 41.0,
+    "short_pct": 59.0,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多40.2% / 空59.8%"
+    "text": "普通级异动 · 多41.0% / 空59.0%"
    }
   },
   {
    "group": "主要直盘",
    "code": "USDJPY",
    "name": "美元/日元",
-   "price": 162.088,
-   "chg": 0.189,
+   "price": 162.116,
+   "chg": 0.207,
    "usd_bear": false,
    "src": "公开汇率(日频)",
    "tag": "美元偏强",
@@ -19540,19 +19536,19 @@
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 52.8,
-    "short_pct": 47.2,
+    "long_pct": 53.1,
+    "short_pct": 46.9,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多52.8% / 空47.2%"
+    "text": "普通级异动 · 多53.1% / 空46.9%"
    }
   },
   {
    "group": "主要直盘",
    "code": "USDCHF",
    "name": "美元/瑞郎",
-   "price": 0.8714,
-   "chg": 0.42,
+   "price": 0.8728,
+   "chg": 0.583,
    "usd_bear": false,
    "src": "公开汇率(日频)",
    "tag": "美元偏强",
@@ -19560,19 +19556,19 @@
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 56.3,
-    "short_pct": 43.7,
+    "long_pct": 58.7,
+    "short_pct": 41.3,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多56.3% / 空43.7%"
+    "text": "普通级异动 · 多58.7% / 空41.3%"
    }
   },
   {
    "group": "主要直盘",
    "code": "USDCAD",
    "name": "美元/加元",
-   "price": 1.4467,
-   "chg": 0.359,
+   "price": 1.4465,
+   "chg": 0.347,
    "usd_bear": false,
    "src": "公开汇率(日频)",
    "tag": "美元偏强",
@@ -19580,19 +19576,19 @@
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 55.4,
-    "short_pct": 44.6,
+    "long_pct": 55.2,
+    "short_pct": 44.8,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多55.4% / 空44.6%"
+    "text": "普通级异动 · 多55.2% / 空44.8%"
    }
   },
   {
    "group": "主要直盘",
    "code": "AUDUSD",
    "name": "澳元/美元",
-   "price": 0.64,
-   "chg": -0.616,
+   "price": 0.6404,
+   "chg": -0.551,
    "usd_bear": false,
    "src": "公开汇率(日频)",
    "tag": "美元偏强",
@@ -19600,19 +19596,19 @@
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 40.8,
-    "short_pct": 59.2,
+    "long_pct": 41.7,
+    "short_pct": 58.3,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多40.8% / 空59.2%"
+    "text": "普通级异动 · 多41.7% / 空58.3%"
    }
   },
   {
    "group": "主要直盘",
    "code": "NZDUSD",
    "name": "纽元/美元",
-   "price": 0.5333,
-   "chg": -0.532,
+   "price": 0.5319,
+   "chg": -0.801,
    "usd_bear": false,
    "src": "公开汇率(日频)",
    "tag": "美元偏强",
@@ -19620,19 +19616,19 @@
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 42.0,
-    "short_pct": 58.0,
+    "long_pct": 38.0,
+    "short_pct": 62.0,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多42.0% / 空58.0%"
+    "text": "普通级异动 · 多38.0% / 空62.0%"
    }
   },
   {
    "group": "人民币",
    "code": "USDCNY",
    "name": "在岸人民币",
-   "price": 6.7116,
-   "chg": 0.161,
+   "price": 6.7161,
+   "chg": 0.228,
    "usd_bear": false,
    "src": "公开汇率(日频)",
    "tag": "美元偏强",
@@ -19640,139 +19636,19 @@
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 52.4,
-    "short_pct": 47.6,
+    "long_pct": 53.4,
+    "short_pct": 46.6,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多52.4% / 空47.6%"
+    "text": "普通级异动 · 多53.4% / 空46.6%"
    }
   },
   {
    "group": "人民币",
    "code": "USDHKD",
    "name": "港元",
-   "price": 7.8352,
-   "chg": 0.004,
-   "usd_bear": false,
-   "src": "公开汇率(日频)",
-   "tag": "基本持平",
-   "main_force": "主力小幅流入",
-   "radar": {
-    "level": "普通",
-    "bomb": false,
-    "long_pct": 50.1,
-    "short_pct": 49.9,
-    "strength": "弱",
-    "drivers": [],
-    "text": "普通级异动 · 多50.1% / 空49.9%"
-   }
-  },
-  {
-   "group": "新兴市场/商品货币",
-   "code": "USDSGD",
-   "name": "新加坡元",
-   "price": 1.3036,
-   "chg": 0.268,
-   "usd_bear": false,
-   "src": "公开汇率(日频)",
-   "tag": "美元偏强",
-   "main_force": "主力小幅流入",
-   "radar": {
-    "level": "普通",
-    "bomb": false,
-    "long_pct": 54.0,
-    "short_pct": 46.0,
-    "strength": "弱",
-    "drivers": [],
-    "text": "普通级异动 · 多54.0% / 空46.0%"
-   }
-  },
-  {
-   "group": "新兴市场/商品货币",
-   "code": "USDKRW",
-   "name": "韩元",
-   "price": 1355.38,
-   "chg": 1.075,
-   "usd_bear": false,
-   "src": "公开汇率(日频)",
-   "tag": "美元偏强",
-   "main_force": "主力偏多",
-   "radar": {
-    "level": "A",
-    "bomb": false,
-    "long_pct": 66.1,
-    "short_pct": 33.9,
-    "strength": "中",
-    "drivers": [],
-    "text": "A级异动 · 多66.1% / 空33.9%"
-   }
-  },
-  {
-   "group": "新兴市场/商品货币",
-   "code": "USDINR",
-   "name": "印度卢比",
-   "price": 92.136,
-   "chg": 0.164,
-   "usd_bear": false,
-   "src": "公开汇率(日频)",
-   "tag": "美元偏强",
-   "main_force": "主力小幅流入",
-   "radar": {
-    "level": "普通",
-    "bomb": false,
-    "long_pct": 52.5,
-    "short_pct": 47.5,
-    "strength": "弱",
-    "drivers": [],
-    "text": "普通级异动 · 多52.5% / 空47.5%"
-   }
-  },
-  {
-   "group": "新兴市场/商品货币",
-   "code": "USDZAR",
-   "name": "南非兰特",
-   "price": 17.704,
-   "chg": 0.448,
-   "usd_bear": false,
-   "src": "公开汇率(日频)",
-   "tag": "美元偏强",
-   "main_force": "主力小幅流入",
-   "radar": {
-    "level": "普通",
-    "bomb": false,
-    "long_pct": 56.7,
-    "short_pct": 43.3,
-    "strength": "弱",
-    "drivers": [],
-    "text": "普通级异动 · 多56.7% / 空43.3%"
-   }
-  },
-  {
-   "group": "新兴市场/商品货币",
-   "code": "USDBRL",
-   "name": "巴西雷亚尔",
-   "price": 5.787,
-   "chg": 0.046,
-   "usd_bear": false,
-   "src": "公开汇率(日频)",
-   "tag": "基本持平",
-   "main_force": "主力小幅流入",
-   "radar": {
-    "level": "普通",
-    "bomb": false,
-    "long_pct": 50.7,
-    "short_pct": 49.3,
-    "strength": "弱",
-    "drivers": [],
-    "text": "普通级异动 · 多50.7% / 空49.3%"
-   }
-  },
-  {
-   "group": "新兴市场/商品货币",
-   "code": "USDMXN",
-   "name": "墨西哥比索",
-   "price": 19.91,
-   "chg": -0.01,
+   "price": 7.8332,
+   "chg": -0.021,
    "usd_bear": true,
    "src": "公开汇率(日频)",
    "tag": "基本持平",
@@ -19780,31 +19656,151 @@
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 49.8,
-    "short_pct": 50.2,
+    "long_pct": 49.7,
+    "short_pct": 50.3,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多49.8% / 空50.2%"
+    "text": "普通级异动 · 多49.7% / 空50.3%"
+   }
+  },
+  {
+   "group": "新兴市场/商品货币",
+   "code": "USDSGD",
+   "name": "新加坡元",
+   "price": 1.3042,
+   "chg": 0.318,
+   "usd_bear": false,
+   "src": "公开汇率(日频)",
+   "tag": "美元偏强",
+   "main_force": "主力小幅流入",
+   "radar": {
+    "level": "普通",
+    "bomb": false,
+    "long_pct": 54.8,
+    "short_pct": 45.2,
+    "strength": "弱",
+    "drivers": [],
+    "text": "普通级异动 · 多54.8% / 空45.2%"
+   }
+  },
+  {
+   "group": "新兴市场/商品货币",
+   "code": "USDKRW",
+   "name": "韩元",
+   "price": 1349.13,
+   "chg": 0.609,
+   "usd_bear": false,
+   "src": "公开汇率(日频)",
+   "tag": "美元偏强",
+   "main_force": "主力小幅流入",
+   "radar": {
+    "level": "普通",
+    "bomb": false,
+    "long_pct": 59.1,
+    "short_pct": 40.9,
+    "strength": "弱",
+    "drivers": [],
+    "text": "普通级异动 · 多59.1% / 空40.9%"
+   }
+  },
+  {
+   "group": "新兴市场/商品货币",
+   "code": "USDINR",
+   "name": "印度卢比",
+   "price": 92.261,
+   "chg": 0.3,
+   "usd_bear": false,
+   "src": "公开汇率(日频)",
+   "tag": "美元偏强",
+   "main_force": "主力小幅流入",
+   "radar": {
+    "level": "普通",
+    "bomb": false,
+    "long_pct": 54.5,
+    "short_pct": 45.5,
+    "strength": "弱",
+    "drivers": [],
+    "text": "普通级异动 · 多54.5% / 空45.5%"
+   }
+  },
+  {
+   "group": "新兴市场/商品货币",
+   "code": "USDZAR",
+   "name": "南非兰特",
+   "price": 17.708,
+   "chg": 0.471,
+   "usd_bear": false,
+   "src": "公开汇率(日频)",
+   "tag": "美元偏强",
+   "main_force": "主力小幅流入",
+   "radar": {
+    "level": "普通",
+    "bomb": false,
+    "long_pct": 57.1,
+    "short_pct": 42.9,
+    "strength": "弱",
+    "drivers": [],
+    "text": "普通级异动 · 多57.1% / 空42.9%"
+   }
+  },
+  {
+   "group": "新兴市场/商品货币",
+   "code": "USDBRL",
+   "name": "巴西雷亚尔",
+   "price": 5.762,
+   "chg": -0.391,
+   "usd_bear": true,
+   "src": "公开汇率(日频)",
+   "tag": "美元承压",
+   "main_force": "主力小幅流出",
+   "radar": {
+    "level": "普通",
+    "bomb": false,
+    "long_pct": 44.1,
+    "short_pct": 55.9,
+    "strength": "弱",
+    "drivers": [],
+    "text": "普通级异动 · 多44.1% / 空55.9%"
+   }
+  },
+  {
+   "group": "新兴市场/商品货币",
+   "code": "USDMXN",
+   "name": "墨西哥比索",
+   "price": 19.974,
+   "chg": 0.311,
+   "usd_bear": false,
+   "src": "公开汇率(日频)",
+   "tag": "美元偏强",
+   "main_force": "主力小幅流入",
+   "radar": {
+    "level": "普通",
+    "bomb": false,
+    "long_pct": 54.7,
+    "short_pct": 45.3,
+    "strength": "弱",
+    "drivers": [],
+    "text": "普通级异动 · 多54.7% / 空45.3%"
    }
   },
   {
    "group": "新兴市场/商品货币",
    "code": "USDTRY",
    "name": "土耳其里拉",
-   "price": 51.28,
-   "chg": 0.046,
+   "price": 51.31,
+   "chg": 0.106,
    "usd_bear": false,
    "src": "公开汇率(日频)",
-   "tag": "基本持平",
+   "tag": "美元偏强",
    "main_force": "主力小幅流入",
    "radar": {
     "level": "普通",
     "bomb": false,
-    "long_pct": 50.7,
-    "short_pct": 49.3,
+    "long_pct": 51.6,
+    "short_pct": 48.4,
     "strength": "弱",
     "drivers": [],
-    "text": "普通级异动 · 多50.7% / 空49.3%"
+    "text": "普通级异动 · 多51.6% / 空48.4%"
    }
   }
  ],
@@ -19814,196 +19810,196 @@
    1.0756,
    1.0767,
    1.0704,
-   1.0704
+   1.0678
   ],
   "USDJPY": [
    161.1556,
    161.8775,
    161.7819,
    162.0878,
-   162.0878
+   162.1161
   ],
   "USDCNY": [
    6.68,
    6.6914,
    6.7008,
    6.7116,
-   6.7116
+   6.7161
   ],
   "GBPUSD": [
    1.2935,
    1.2879,
    1.2846,
    1.2763,
-   1.2763
+   1.277
   ]
  },
  "quotes": {
   "XAU": {
-   "price": 3674.32,
+   "price": 3670.23,
    "prev_close": 3713.6452696329284,
    "high": 3698.78,
    "low": 3652.91,
-   "time": "22:44:00",
+   "time": "23:37:00",
    "src": "新浪外盘"
   },
   "XAG": {
-   "price": 43.41,
+   "price": 43.09,
    "prev_close": 42.37,
    "high": 43.79,
    "low": 42.31,
-   "time": "22:44:00",
+   "time": "23:37:00",
    "src": "新浪外盘"
   },
   "CL": {
-   "price": 80.598,
+   "price": 80.624,
    "prev_close": 77.94,
    "high": 80.76,
    "low": 78.14,
-   "time": "22:44:53",
+   "time": "23:37:41",
    "src": "新浪外盘"
   },
   "OIL": {
-   "price": 88.862,
+   "price": 88.803,
    "prev_close": 86.18,
    "high": 89.15,
    "low": 86.45,
-   "time": "22:44:53",
+   "time": "23:37:39",
    "src": "新浪外盘"
   },
   "EURUSD": {
-   "price": 1.0704189675500777,
+   "price": 1.0677996505027676,
    "prev_close": 1.0767378581332405,
    "high": 1.0767378581332405,
-   "low": 1.0704189675500777,
+   "low": 1.0677996505027676,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "GBPUSD": {
-   "price": 1.2762659358393547,
+   "price": 1.2769500630034392,
    "prev_close": 1.2846468781288778,
    "high": 1.2846468781288778,
-   "low": 1.2762659358393547,
+   "low": 1.2769500630034392,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDJPY": {
-   "price": 162.08780582,
+   "price": 162.1160719,
    "prev_close": 161.78189641,
-   "high": 162.08780582,
+   "high": 162.1160719,
    "low": 161.78189641,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDCHF": {
-   "price": 0.87138971,
+   "price": 0.87279651,
    "prev_close": 0.8677417,
-   "high": 0.87138971,
+   "high": 0.87279651,
    "low": 0.8677417,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDCAD": {
-   "price": 1.4466997,
+   "price": 1.44652488,
    "prev_close": 1.44152954,
-   "high": 1.4466997,
+   "high": 1.44652488,
    "low": 1.44152954,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "AUDUSD": {
-   "price": 0.6399568146902138,
+   "price": 0.6403727686731179,
    "prev_close": 0.643921649751478,
    "high": 0.643921649751478,
-   "low": 0.6399568146902138,
+   "low": 0.6403727686731179,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "NZDUSD": {
-   "price": 0.5333162814340949,
+   "price": 0.5318784882319864,
    "prev_close": 0.5361711255345553,
    "high": 0.5361711255345553,
-   "low": 0.5333162814340949,
+   "low": 0.5318784882319864,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDCNY": {
-   "price": 6.71162997,
+   "price": 6.71612855,
    "prev_close": 6.70083592,
-   "high": 6.71162997,
+   "high": 6.71612855,
    "low": 6.70083592,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDHKD": {
-   "price": 7.83517821,
+   "price": 7.83321656,
    "prev_close": 7.83484752,
-   "high": 7.83517821,
-   "low": 7.83484752,
+   "high": 7.83484752,
+   "low": 7.83321656,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDSGD": {
-   "price": 1.30355274,
+   "price": 1.30419863,
    "prev_close": 1.3000665,
-   "high": 1.30355274,
+   "high": 1.30419863,
    "low": 1.3000665,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDKRW": {
-   "price": 1355.38191595,
+   "price": 1349.1291028,
    "prev_close": 1340.96315829,
-   "high": 1355.38191595,
+   "high": 1349.1291028,
    "low": 1340.96315829,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDINR": {
-   "price": 92.13594268,
+   "price": 92.26054089,
    "prev_close": 91.98499044,
-   "high": 92.13594268,
+   "high": 92.26054089,
    "low": 91.98499044,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDZAR": {
-   "price": 17.70439831,
+   "price": 17.70846561,
    "prev_close": 17.62550405,
-   "high": 17.70439831,
+   "high": 17.70846561,
    "low": 17.62550405,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDTRY": {
-   "price": 51.27602903,
+   "price": 51.30686743,
    "prev_close": 51.25258923,
-   "high": 51.27602903,
+   "high": 51.30686743,
    "low": 51.25258923,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDBRL": {
-   "price": 5.78743719,
+   "price": 5.76212645,
    "prev_close": 5.78475604,
-   "high": 5.78743719,
-   "low": 5.78475604,
+   "high": 5.78475604,
+   "low": 5.76212645,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "USDMXN": {
-   "price": 19.91016319,
+   "price": 19.97402775,
    "prev_close": 19.91217526,
-   "high": 19.91217526,
-   "low": 19.91016319,
+   "high": 19.97402775,
+   "low": 19.91217526,
    "time": "",
    "src": "公开汇率(日频)"
   },
   "XAU_DAILY": {
-   "price": 3656.784450474888,
+   "price": 3680.893073000944,
    "prev_close": 3713.6452696329284,
-   "high": 3656.784450474888,
-   "low": 3656.784450474888,
+   "high": 3680.893073000944,
+   "low": 3680.893073000944,
    "src": "公开汇率(日频)"
   }
  }
